@@ -1,13 +1,12 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
 import { ALL_SENTENCES, CATEGORIES, SENTENCE_MAP, TOPICS } from './data';
-import { getRecommendedFeed, getRelatedSentences } from './utils/recommendation';
+import { getRelatedSentences } from './utils/recommendation';
+import { buildFeed, groupFeedByDate, splitDailyPicks } from './utils/feed';
 import { tokenizeSentenceWithVocab } from './utils/textTokens';
 import {
   createInitialLearningState,
-  getTodayKey,
   getTodayReadCount,
-  getWeeklyActivity,
   recordSentenceRead,
   toggleSavedSentence,
   toggleSavedVocab,
@@ -30,41 +29,41 @@ test('content dataset meets minimum 6 categories, 30 topics, and 150 sentences',
   }
 });
 
-test('recommendation prioritizes selected interest categories and unread sentences', () => {
-  const state = createInitialLearningState();
-  state.preferences = {
-    interestedCategories: ['history'],
-    level: 'beginner',
-    dailyGoal: 10,
-  };
-
-  const feed = getRecommendedFeed(ALL_SENTENCES, state, 'all');
-  assert.equal(feed.length, ALL_SENTENCES.length);
-  // Top card should come from user's selected interest category ('history')
-  assert.equal(feed[0].categoryId, 'history');
-
-  // Mark top card as read; it should move down and no longer be first
-  const updated = recordSentenceRead(state, feed[0].id, feed[0].topicId);
-  const feedAfterRead = getRecommendedFeed(ALL_SENTENCES, updated, 'all');
-  assert.notEqual(feedAfterRead[0].id, feed[0].id);
-
-  // Consecutive items should not repeat the exact same topic
-  for (let i = 1; i < Math.min(20, feedAfterRead.length); i++) {
-    assert.notEqual(feedAfterRead[i].topicId, feedAfterRead[i - 1].topicId);
+test('feed shows followed topics at a suitable difficulty, newest first', () => {
+  const preferences = { interestedCategories: ['history' as const], level: 'beginner' as const };
+  const feed = buildFeed(TOPICS, preferences);
+  assert.ok(feed.length > 0);
+  assert.ok(feed.every((t) => t.categoryId === 'history'));
+  assert.ok(feed.every((t) => t.difficulty !== 'intermediate'));
+  for (let i = 1; i < feed.length; i++) {
+    assert.ok(feed[i - 1].publishedAt >= feed[i].publishedAt);
   }
 });
 
-test('category filter narrows recommended feed and related sentences exclude current', () => {
-  const state = createInitialLearningState();
-  const techFeed = getRecommendedFeed(ALL_SENTENCES, state, 'technology');
-  // Count from the data so adding topics doesn't break the test.
-  const techCount = ALL_SENTENCES.filter((s) => s.categoryId === 'technology').length;
-  assert.equal(techFeed.length, techCount);
-  assert.ok(techFeed.every((s) => s.categoryId === 'technology'));
+test('feed splits off the daily picks and groups the rest by date', () => {
+  const topic = (id: string, publishedAt: string) => ({ ...TOPICS[0], id, publishedAt });
+  const feed = [
+    topic('a', '2026-12-01'),
+    topic('b', '2026-11-30'),
+    topic('c', '2026-11-27'),
+    topic('d', '2026-11-20'),
+    topic('e', '2026-10-01'),
+  ];
+  const groups = groupFeedByDate(feed, '2026-12-01');
+  assert.deepEqual(
+    groups.map((g) => [g.label, g.topics.map((t) => t.id)]),
+    [['今日', ['a']], ['昨日', ['b']], ['今週', ['c']], ['今月', ['d']], ['それ以前', ['e']]]
+  );
+  const { picks, past } = splitDailyPicks(feed, 3);
+  assert.deepEqual(picks.map((t) => t.id), ['a', 'b', 'c']);
+  assert.deepEqual(past.map((t) => t.id), ['d', 'e']);
+});
 
-  const related = getRelatedSentences(techFeed[0], ALL_SENTENCES, 3);
+test('related sentences exclude the current one', () => {
+  const current = ALL_SENTENCES[0];
+  const related = getRelatedSentences(current, ALL_SENTENCES, 3);
   assert.equal(related.length, 3);
-  assert.ok(related.every((r) => r.id !== techFeed[0].id));
+  assert.ok(related.every((r) => r.id !== current.id));
 });
 
 test('tokenizer matches underlined vocabulary words while preserving punctuation', () => {
@@ -76,7 +75,7 @@ test('tokenizer matches underlined vocabulary words while preserving punctuation
   assert.equal(vocabTokens[1].text, 'hearts');
 });
 
-test('learning state tracking updates read count, saved items, and weekly activity', () => {
+test('state tracking updates read count and saved items', () => {
   const fixedDate = new Date('2026-11-26T10:00:00Z');
   let state = createInitialLearningState();
 
@@ -100,9 +99,4 @@ test('learning state tracking updates read count, saved items, and weekly activi
     fixedDate
   );
   assert.equal(state.savedVocab.length, 1);
-
-  const weekly = getWeeklyActivity(state, fixedDate);
-  assert.equal(weekly.length, 7);
-  assert.equal(weekly[6].dateKey, getTodayKey(fixedDate));
-  assert.equal(weekly[6].count, 2);
 });

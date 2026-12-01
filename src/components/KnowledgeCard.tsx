@@ -117,7 +117,7 @@ export function KnowledgeCard({
                 {isRead && (
                   <>
                     <span aria-hidden="true">·</span>
-                    <span className="text-emerald-700 font-medium">読了</span>
+                    <span className="text-emerald-700 font-medium">既読</span>
                   </>
                 )}
               </div>

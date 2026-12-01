@@ -1,6 +1,5 @@
 import {
   CategoryId,
-  DailyGoal,
   DifficultyLevel,
   LearningState,
   SavedVocabItem,
@@ -13,7 +12,6 @@ export const STORAGE_KEY = 'curio_learning_state_v1';
 export const DEFAULT_PREFERENCES: UserPreferences = {
   interestedCategories: ['space-science', 'technology', 'world-culture'],
   level: 'beginner',
-  dailyGoal: 10,
 };
 
 export function createInitialLearningState(): LearningState {
@@ -172,37 +170,6 @@ export function getTodayReadCount(
   return state.dailyReadCounts[getTodayKey(now)] ?? 0;
 }
 
-export interface DayActivity {
-  dateKey: string;
-  labelJa: string;
-  count: number;
-  isToday: boolean;
-}
-
-const WEEKDAY_JA = ['日', '月', '火', '水', '木', '金', '土'];
-
-export function getWeeklyActivity(
-  state: LearningState,
-  now: Date = new Date()
-): DayActivity[] {
-  const todayKey = getTodayKey(now);
-  const days: DayActivity[] = [];
-
-  for (let offset = 6; offset >= 0; offset--) {
-    const d = new Date(now);
-    d.setDate(now.getDate() - offset);
-    const key = getTodayKey(d);
-    days.push({
-      dateKey: key,
-      labelJa: WEEKDAY_JA[d.getDay()],
-      count: state.dailyReadCounts[key] ?? 0,
-      isToday: key === todayKey,
-    });
-  }
-
-  return days;
-}
-
 export function getDifficultyLabel(level: DifficultyLevel): {
   en: string;
   ja: string;
@@ -216,5 +183,3 @@ export function getDifficultyLabel(level: DifficultyLevel): {
       return { en: 'Intermediate', ja: '中級' };
   }
 }
-
-export const DAILY_GOAL_OPTIONS: DailyGoal[] = [5, 10, 20];

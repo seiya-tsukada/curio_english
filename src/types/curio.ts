@@ -11,9 +11,7 @@ export type DifficultyLevel = z.infer<typeof difficultySchema>;
 export type VocabularyItem = z.infer<typeof vocabularySchema>;
 export type UsefulPhrase = z.infer<typeof usefulPhraseSchema>;
 
-export type DailyGoal = 5 | 10 | 20;
-
-export type MainTab = 'discover' | 'topics' | 'learning' | 'profile';
+export type MainTab = 'discover' | 'topics' | 'saved' | 'settings';
 
 export interface SentenceItem {
   id: string;
@@ -56,7 +54,6 @@ export interface CategoryInfo {
 export interface UserPreferences {
   interestedCategories: CategoryId[];
   level: DifficultyLevel;
-  dailyGoal: DailyGoal;
 }
 
 export interface SavedVocabItem {

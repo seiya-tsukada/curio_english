@@ -1,13 +1,10 @@
 import { useMemo, useRef, useState } from 'react';
-import { ArrowRight, Compass } from 'lucide-react';
-import {
-  LearningState,
-  SentenceItem,
-  VocabularyItem,
-} from '../types/curio';
-import { ALL_SENTENCES, TOPICS, TOPIC_MAP } from '../data';
-import { getRecommendedFeed } from '../utils/recommendation';
-import { getTodayReadCount } from '../utils/storage';
+import { ArrowRight, Check, ChevronDown, ChevronUp, Settings } from 'lucide-react';
+import type { LearningState, SentenceItem, VocabularyItem } from '../types/curio';
+import { CATEGORY_MAP, TOPICS, getSentencesByTopic } from '../data';
+import { buildFeed, groupFeedByDate, splitDailyPicks } from '../utils/feed';
+import { getTodayKey } from '../utils/storage';
+import { CategoryImage } from './CategoryImage';
 import { KnowledgeCard } from './KnowledgeCard';
 
 interface DiscoveryFeedProps {
@@ -18,7 +15,10 @@ interface DiscoveryFeedProps {
   onOpenTopic: (topicId: string, startOrder?: number) => void;
   onMarkRead: (sentenceId: string, topicId: string) => void;
   onGoToTopics: () => void;
+  onGoToSettings: () => void;
 }
+
+const PAST_PAGE_SIZE = 20;
 
 export function DiscoveryFeed({
   state,
@@ -28,161 +28,241 @@ export function DiscoveryFeed({
   onOpenTopic,
   onMarkRead,
   onGoToTopics,
+  onGoToSettings,
 }: DiscoveryFeedProps) {
-  const [visibleCount, setVisibleCount] = useState(8);
-  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const [showPast, setShowPast] = useState(false);
+  const [pastCount, setPastCount] = useState(PAST_PAGE_SIZE);
+  const pickRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const todayKey = getTodayKey();
 
   const feed = useMemo(
-    () => getRecommendedFeed(ALL_SENTENCES, state),
-    // Keep feed order stable during active reading; re-rank only when preferences change
-    [state.preferences.interestedCategories, state.preferences.level]
+    () => buildFeed(TOPICS, state.preferences),
+    [state.preferences]
   );
-
-  const visibleFeed = feed.slice(0, visibleCount);
+  const { picks, past } = splitDailyPicks(feed);
+  const readSet = new Set(state.viewedTopicIds);
   const savedSet = new Set(state.savedSentenceIds);
-  const readSet = new Set(state.readSentenceIds);
   const savedWords = state.savedVocab.map((v) => v.word);
-  const todayCount = getTodayReadCount(state);
-  const goalProgress = Math.min(
-    100,
-    Math.round((todayCount / state.preferences.dailyGoal) * 100)
-  );
-
-  // Pick 4 spotlight stories for the desktop right column
-  const spotlightTopics = useMemo(() => {
-    const preferred = TOPICS.filter((t) =>
-      state.preferences.interestedCategories.includes(t.categoryId)
-    );
-    const pool = preferred.length >= 4 ? preferred : TOPICS;
-    return pool.slice(0, 4);
-  }, [state.preferences.interestedCategories]);
+  const unreadPicks = picks.filter((t) => !readSet.has(t.id)).length;
+  const pastGroups = groupFeedByDate(past.slice(0, pastCount), todayKey);
+  const followed = state.preferences.interestedCategories
+    .map((id) => CATEGORY_MAP[id])
+    .filter(Boolean);
 
   return (
     <div className="space-y-4 sm:space-y-6">
       {/* Header */}
-      <div>
+      <div className="flex items-end justify-between gap-3">
         <div className="min-w-0">
           <h1 className="text-xl sm:text-3xl font-bold tracking-tight text-[#13284B]">
-            Discover · 今日の発見
+            Feed · フィード
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 mt-0.5 sm:mt-1">
-            Read a little. Learn a lot. — 気になる1文から世界の知識をのぞいてみよう。
+            フォロー中のトピックから、毎日少しずつ英語の読み物が届きます。
           </p>
         </div>
+        {unreadPicks > 0 && (
+          <span className="shrink-0 rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-semibold text-[#3B66D4] tabular-nums">
+            新着 {unreadPicks}件
+          </span>
+        )}
       </div>
 
-      {/* Feed + sidebar */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
-        {/* Feed Stream */}
         <div className="lg:col-span-8 space-y-5">
-          {visibleFeed.map((sentence, idx) => {
-            const topic = TOPIC_MAP[sentence.topicId];
-            if (!topic) return null;
-            return (
-              <div
-                key={sentence.id}
-                ref={(el) => {
-                  cardRefs.current[idx] = el;
-                }}
-              >
-                <KnowledgeCard
-                  sentence={sentence}
-                  topic={topic}
-                  isSaved={savedSet.has(sentence.id)}
-                  isRead={readSet.has(sentence.id)}
-                  savedWords={savedWords}
-                  onToggleSaveSentence={onToggleSaveSentence}
-                  onToggleSaveWord={onToggleSaveWord}
-                  onOpenSentence={onOpenSentence}
-                  onOpenTopic={onOpenTopic}
-                  onMarkRead={onMarkRead}
-                  onNextCard={
-                    idx < visibleFeed.length - 1
-                      ? () => {
-                          const target = cardRefs.current[idx + 1];
-                          target?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                        }
-                      : undefined
-                  }
-                />
-              </div>
-            );
-          })}
-
-          {visibleCount < feed.length && (
-            <div className="pt-2 flex justify-center">
+          {feed.length === 0 ? (
+            <div className="bg-white rounded-3xl border border-slate-200/80 p-8 text-center">
+              <p className="text-sm font-medium text-[#13284B]">
+                フォロー中のトピックに、今の難しさで読める記事がありません
+              </p>
               <button
                 type="button"
-                onClick={() => setVisibleCount((prev) => Math.min(feed.length, prev + 8))}
-                className="min-h-[44px] px-6 py-2.5 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#13284B] hover:bg-slate-50 transition-colors cursor-pointer shadow-xs"
+                onClick={onGoToSettings}
+                className="mt-4 min-h-[40px] px-5 py-2 rounded-xl bg-[#13284B] text-white text-xs font-semibold cursor-pointer"
               >
-                さらに発見を読む（残り {feed.length - visibleCount} 文）
+                フォローを変更する
               </button>
             </div>
+          ) : (
+            <>
+              {/* Today's picks */}
+              <h2 className="text-sm font-bold text-[#13284B]">
+                今日の{picks.length}本
+              </h2>
+              {picks.map((topic, idx) => {
+                const lead = getSentencesByTopic(topic.id)[0];
+                if (!lead) return null;
+                return (
+                  <div
+                    key={topic.id}
+                    ref={(el) => {
+                      pickRefs.current[idx] = el;
+                    }}
+                  >
+                    <KnowledgeCard
+                      sentence={lead}
+                      topic={topic}
+                      isSaved={savedSet.has(lead.id)}
+                      isRead={readSet.has(topic.id)}
+                      savedWords={savedWords}
+                      onToggleSaveSentence={onToggleSaveSentence}
+                      onToggleSaveWord={onToggleSaveWord}
+                      onOpenSentence={onOpenSentence}
+                      onOpenTopic={onOpenTopic}
+                      onMarkRead={onMarkRead}
+                      onNextCard={
+                        idx < picks.length - 1
+                          ? () =>
+                              pickRefs.current[idx + 1]?.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'center',
+                              })
+                          : undefined
+                      }
+                    />
+                  </div>
+                );
+              })}
+
+              {/* A clear stopping point once today's picks are read */}
+              {unreadPicks === 0 && (
+                <div className="rounded-3xl bg-[#E9F5DF] px-5 py-4 flex items-center gap-3 text-[#1D3B2A]">
+                  <span className="w-9 h-9 rounded-full bg-white/70 flex items-center justify-center shrink-0">
+                    <Check className="w-4 h-4" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="text-sm font-bold">今日の分は読み終わりました</p>
+                    <p className="text-xs mt-0.5">また明日、新しい読み物が届きます。</p>
+                  </div>
+                </div>
+              )}
+
+              {/* Older articles, folded away so the feed never feels like a backlog */}
+              {past.length > 0 && (
+                <div className="pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setShowPast((v) => !v)}
+                    aria-expanded={showPast}
+                    className="w-full min-h-[44px] px-4 py-2.5 rounded-xl bg-white border border-slate-200 text-sm font-semibold text-[#13284B] hover:bg-slate-50 inline-flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <span>
+                      {showPast ? 'これまでの記事を閉じる' : `これまでの記事を見る（${past.length}件）`}
+                    </span>
+                    {showPast ? (
+                      <ChevronUp className="w-4 h-4" aria-hidden="true" />
+                    ) : (
+                      <ChevronDown className="w-4 h-4" aria-hidden="true" />
+                    )}
+                  </button>
+
+                  {showPast && (
+                    <div className="mt-4 bg-white rounded-3xl border border-slate-200/80 overflow-hidden">
+                      {pastGroups.map((group) => (
+                        <section key={group.label} aria-label={group.label}>
+                          <h3 className="px-5 pt-4 pb-2 text-xs font-semibold text-slate-500 bg-slate-50/70 border-t border-slate-100 first:border-t-0">
+                            {group.label}
+                          </h3>
+                          <ul>
+                            {group.topics.map((topic) => {
+                              const isRead = readSet.has(topic.id);
+                              const category = CATEGORY_MAP[topic.categoryId];
+                              return (
+                                <li key={topic.id} className="border-t border-slate-100">
+                                  <button
+                                    type="button"
+                                    onClick={() => onOpenTopic(topic.id, 1)}
+                                    className="w-full px-4 sm:px-5 py-3 text-left flex items-center gap-3 hover:bg-slate-50 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#13284B]"
+                                  >
+                                    <CategoryImage
+                                      categoryId={topic.categoryId}
+                                      alt=""
+                                      className={`w-14 h-14 rounded-xl shrink-0 ${isRead ? 'opacity-50' : ''}`}
+                                    />
+                                    <span className="min-w-0 flex-1">
+                                      <span className="block text-[11px] text-slate-500">
+                                        {category?.nameJa} · {topic.estimatedMinutes}分
+                                        {isRead ? ' · 既読' : ''}
+                                      </span>
+                                      <span
+                                        className={`block text-sm font-semibold mt-0.5 leading-snug truncate ${
+                                          isRead ? 'text-slate-400' : 'text-[#13284B]'
+                                        }`}
+                                      >
+                                        {topic.titleEn}
+                                      </span>
+                                      <span
+                                        className={`block text-xs mt-0.5 truncate ${
+                                          isRead ? 'text-slate-400' : 'text-slate-600'
+                                        }`}
+                                      >
+                                        {topic.titleJa}
+                                      </span>
+                                    </span>
+                                    {!isRead && (
+                                      <span
+                                        className="w-2 h-2 rounded-full bg-[#3B66D4] shrink-0"
+                                        aria-label="未読"
+                                      />
+                                    )}
+                                  </button>
+                                </li>
+                              );
+                            })}
+                          </ul>
+                        </section>
+                      ))}
+                      {pastCount < past.length && (
+                        <div className="p-4 border-t border-slate-100 flex justify-center">
+                          <button
+                            type="button"
+                            onClick={() => setPastCount((n) => n + PAST_PAGE_SIZE)}
+                            className="min-h-[40px] px-5 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-[#13284B] hover:bg-slate-50 cursor-pointer"
+                          >
+                            さらに表示（残り {past.length - pastCount} 件）
+                          </button>
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
+            </>
           )}
         </div>
 
-        {/* Sidebar (desktop only) */}
-        <aside className="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
-          {/* Today's Goal Summary */}
+        {/* Followed topics */}
+        <aside className="lg:col-span-4 lg:sticky lg:top-24">
           <div className="bg-white rounded-3xl border border-slate-200/80 p-5 shadow-xs">
-            <div className="flex items-center justify-between">
-              <h2 className="text-sm font-bold text-[#13284B]">今日のリーディング目標</h2>
-              <span className="text-xs font-semibold text-slate-500 tabular-nums">
-                {todayCount} / {state.preferences.dailyGoal} 文
-              </span>
-            </div>
-            <div className="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden mt-3">
-              <div
-                className="h-full bg-[#13284B] rounded-full transition-all duration-300"
-                style={{ width: `${goalProgress}%` }}
-              />
-            </div>
-            <p className="text-xs text-slate-600 mt-3 leading-relaxed">
-              {todayCount >= state.preferences.dailyGoal
-                ? '今日の目標を達成しました！気になったトピックを気ままに読み進めましょう。'
-                : `あと ${state.preferences.dailyGoal - todayCount} 文で今日の目標クリアです。1文約20秒で読めます。`}
-            </p>
-          </div>
-
-          {/* Spotlight stories */}
-          <div className="bg-white rounded-3xl border border-slate-200/80 p-5 shadow-xs">
-            <div className="flex items-center justify-between mb-3.5">
-              <h2 className="text-sm font-bold text-[#13284B]">
-                5文で読めるミニストーリー
-              </h2>
+            <div className="flex items-center justify-between mb-3">
+              <h2 className="text-sm font-bold text-[#13284B]">フォロー中のトピック</h2>
               <button
                 type="button"
-                onClick={onGoToTopics}
+                onClick={onGoToSettings}
                 className="text-xs font-semibold text-[#3B66D4] hover:underline inline-flex items-center gap-1 cursor-pointer"
               >
-                <span>すべて見る</span>
-                <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+                <Settings className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>変更</span>
               </button>
             </div>
-            <div className="divide-y divide-slate-100">
-              {spotlightTopics.map((topic) => (
-                <button
-                  key={topic.id}
-                  type="button"
-                  onClick={() => onOpenTopic(topic.id, 1)}
-                  className="w-full py-3 first:pt-1 last:pb-1 text-left flex items-start justify-between gap-3 group cursor-pointer"
+            <div className="flex flex-wrap gap-1.5">
+              {followed.map((cat) => (
+                <span
+                  key={cat.id}
+                  className="rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-medium text-[#13284B]"
                 >
-                  <div className="min-w-0">
-                    <p className="text-xs font-semibold text-[#13284B] group-hover:text-[#3B66D4] transition-colors leading-snug">
-                      {topic.titleEn}
-                    </p>
-                    <p className="text-[11px] text-slate-500 mt-0.5 truncate">
-                      {topic.titleJa}
-                    </p>
-                  </div>
-                  <Compass
-                    className="w-4 h-4 text-slate-400 group-hover:text-[#3B66D4] shrink-0 mt-0.5"
-                    aria-hidden="true"
-                  />
-                </button>
+                  {cat.nameJa}
+                </span>
               ))}
             </div>
+            <button
+              type="button"
+              onClick={onGoToTopics}
+              className="mt-4 text-xs font-semibold text-[#3B66D4] hover:underline inline-flex items-center gap-1 cursor-pointer"
+            >
+              <span>すべてのトピックを見る</span>
+              <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
+            </button>
           </div>
         </aside>
       </div>
