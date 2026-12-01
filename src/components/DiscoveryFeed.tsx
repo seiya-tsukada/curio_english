@@ -1,12 +1,11 @@
 import { useMemo, useRef, useState } from 'react';
 import { ArrowRight, Compass } from 'lucide-react';
 import {
-  CategoryId,
   LearningState,
   SentenceItem,
   VocabularyItem,
 } from '../types/curio';
-import { ALL_SENTENCES, CATEGORIES, TOPICS, TOPIC_MAP } from '../data';
+import { ALL_SENTENCES, TOPICS, TOPIC_MAP } from '../data';
 import { getRecommendedFeed } from '../utils/recommendation';
 import { getTodayReadCount } from '../utils/storage';
 import { KnowledgeCard } from './KnowledgeCard';
@@ -30,14 +29,13 @@ export function DiscoveryFeed({
   onMarkRead,
   onGoToTopics,
 }: DiscoveryFeedProps) {
-  const [selectedCategory, setSelectedCategory] = useState<CategoryId | 'all'>('all');
   const [visibleCount, setVisibleCount] = useState(8);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   const feed = useMemo(
-    () => getRecommendedFeed(ALL_SENTENCES, state, selectedCategory),
-    // Keep feed order stable during active reading; re-rank only when category or preferences change
-    [selectedCategory, state.preferences.interestedCategories, state.preferences.level]
+    () => getRecommendedFeed(ALL_SENTENCES, state),
+    // Keep feed order stable during active reading; re-rank only when preferences change
+    [state.preferences.interestedCategories, state.preferences.level]
   );
 
   const visibleFeed = feed.slice(0, visibleCount);
@@ -49,11 +47,6 @@ export function DiscoveryFeed({
     100,
     Math.round((todayCount / state.preferences.dailyGoal) * 100)
   );
-
-  const handleCategoryChange = (cat: CategoryId | 'all') => {
-    setSelectedCategory(cat);
-    setVisibleCount(8);
-  };
 
   // Pick 4 spotlight stories for the desktop right column
   const spotlightTopics = useMemo(() => {
@@ -76,46 +69,6 @@ export function DiscoveryFeed({
             Read a little. Learn a lot. — 気になる1文から世界の知識をのぞいてみよう。
           </p>
         </div>
-      </div>
-
-      {/* Category filter */}
-      <div
-        className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"
-        role="tablist"
-        aria-label="カテゴリーで絞り込み"
-      >
-        <button
-          type="button"
-          role="tab"
-          aria-selected={selectedCategory === 'all'}
-          onClick={() => handleCategoryChange('all')}
-          className={`min-h-[40px] px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
-            selectedCategory === 'all'
-              ? 'bg-[#13284B] text-white'
-              : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-          }`}
-        >
-          おすすめ（すべて）
-        </button>
-        {CATEGORIES.map((cat) => {
-          const active = selectedCategory === cat.id;
-          return (
-            <button
-              key={cat.id}
-              type="button"
-              role="tab"
-              aria-selected={active}
-              onClick={() => handleCategoryChange(cat.id)}
-              className={`min-h-[40px] px-4 py-2 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
-                active
-                  ? 'bg-[#13284B] text-white'
-                  : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-              }`}
-            >
-              {cat.nameJa}
-            </button>
-          );
-        })}
       </div>
 
       {/* Feed + sidebar */}
