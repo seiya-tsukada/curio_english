@@ -9,7 +9,6 @@ import type {
 } from './types/curio';
 import {
   createInitialLearningState,
-  getTodayReadCount,
   loadLearningState,
   recordSentenceRead,
   saveLearningState,
@@ -87,7 +86,6 @@ export default function App() {
     scrollToTop();
   };
 
-  const todayCount = getTodayReadCount(state);
   const savedWords = state.savedVocab.map((v) => v.word);
   const handleBack = () => goBack(tabPath(lastTab));
 
@@ -95,8 +93,6 @@ export default function App() {
     <AppLayout
       activeTab={activeTab}
       onSelectTab={handleSelectTab}
-      todayCount={todayCount}
-      dailyGoal={state.preferences.dailyGoal}
     >
       {sentence ? (
         <SentenceReader
