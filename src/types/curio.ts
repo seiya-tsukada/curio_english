@@ -38,6 +38,8 @@ export interface Topic {
   difficulty: DifficultyLevel;
   estimatedMinutes: number;
   publishedAt: string;
+  /** Illustration chosen for this article; when absent one is picked from the category pool. */
+  image?: string;
 }
 
 export interface CategoryInfo {
@@ -46,7 +48,10 @@ export interface CategoryInfo {
   nameJa: string;
   shortLabelJa: string;
   descriptionJa: string;
+  /** Category cover image. */
   image: string;
+  /** Extra illustrations; articles without their own image get one of image + variants. */
+  variants: string[];
   tintBg: string;
   tintText: string;
 }

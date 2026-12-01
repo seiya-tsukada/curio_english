@@ -33,6 +33,16 @@ describe('validateTopicFiles', () => {
     expect(errors[0]).toContain('categoryId');
   });
 
+  test('accepts a known illustration and rejects an unknown one', () => {
+    const withImage = (image: string) => [
+      { fileName: valid.fileName, data: { ...(valid.data as object), image } },
+    ];
+    expect(validateTopicFiles(withImage('/images/variants/history-3.svg'))).toEqual([]);
+    expect(validateTopicFiles(withImage('/images/variants/history-9.svg'))).toEqual([
+      expect.stringContaining('is not a known illustration'),
+    ]);
+  });
+
   test('requires the file name to match the topic id', () => {
     const errors = validateTopicFiles([{ fileName: 'wrong-name.json', data: valid.data }]);
     expect(errors).toEqual([expect.stringContaining('file name must match id')]);

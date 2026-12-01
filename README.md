@@ -46,6 +46,7 @@ npm run dev
   "difficulty": "beginner",        // beginner | elementary | intermediate
   "estimatedMinutes": 2,
   "publishedAt": "2026-12-01",     // この日付以降に表示（未来日付で予約公開）
+  "image": "/images/variants/history-3.svg", // 任意。記事の絵を指定（src/data/categories.ts の image / variants のいずれか）。省略時は記事IDから自動で選ぶ
   "sentences": [                   // ちょうど 5 文
     {
       "id": "sent-<slug>-1",       // 全ファイルで一意

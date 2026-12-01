@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <filter id="blot" filterUnits="userSpaceOnUse" x="-60" y="-60" width="520" height="420"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="191"/><feDisplacementMap in="SourceGraphic" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="192"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wob2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="193"/><feDisplacementMap in="SourceGraphic" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="191" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0 0.2  0.7 0 0 0 -0.27"/></filter>
+  </defs>
+  <rect width="400" height="300" fill="#F3ECDD"/>
+  <g filter="url(#blot)" opacity="0.93">
+    <rect x="-50" y="-50" width="500" height="400" fill="#F1EBDD"/>
+    <g transform="translate(2.5 2)"><rect x="70" y="180" width="44" height="50" fill="#E8D3A9"/><rect x="134" y="150" width="44" height="80" fill="#E0A458"/>
+  <rect x="198" y="120" width="44" height="110" fill="#3E7C7B"/><rect x="262" y="76" width="44" height="154" fill="#2F3E5C"/>
+  <circle cx="338" cy="248" r="20" fill="#E0A458"/><circle cx="44" cy="256" r="16" fill="#E0A458"/></g>
+  </g>
+  <g filter="url(#wob)" fill="none" stroke="#2E2A26" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M40 230 H360" stroke-width="3"/><path d="M40 80 h320 M40 130 h320 M40 180 h320" stroke-width="1" opacity="0.4"/>
+  <rect x="70" y="180" width="44" height="50"/><rect x="134" y="150" width="44" height="80"/><rect x="198" y="120" width="44" height="110"/><rect x="262" y="76" width="44" height="154"/>
+  <g stroke-width="1" opacity="0.6"><path d="M268.0 84.0 L300.0 84.0"/><path d="M268.0 94.0 L300.0 94.0"/><path d="M268.0 104.0 L300.0 104.0"/><path d="M268.0 114.0 L300.0 114.0"/><path d="M268.0 124.0 L300.0 124.0"/><path d="M268.0 134.0 L300.0 134.0"/><path d="M268.0 144.0 L300.0 144.0"/><path d="M268.0 154.0 L300.0 154.0"/><path d="M268.0 164.0 L300.0 164.0"/><path d="M268.0 174.0 L300.0 174.0"/><path d="M268.0 184.0 L300.0 184.0"/><path d="M268.0 194.0 L300.0 194.0"/><path d="M268.0 204.0 L300.0 204.0"/><path d="M268.0 214.0 L300.0 214.0"/></g>
+  <path d="M80 164 L150 132 L216 102 L298 50" stroke="#C8553D" stroke-width="3"/><path d="M298 50 h-20 M298 50 l-4 18" stroke="#C8553D" stroke-width="3"/>
+  <circle cx="338" cy="248" r="20"/><circle cx="338" cy="248" r="13.0" stroke-width="1.2"/><circle cx="44" cy="256" r="16"/><circle cx="44" cy="256" r="10.4" stroke-width="1.2"/></g>
+  <g filter="url(#wob2)" fill="none" stroke="#2E2A26" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" transform="translate(1.4 -1)"><path d="M40 230 H360" stroke-width="3"/><path d="M40 80 h320 M40 130 h320 M40 180 h320" stroke-width="1" opacity="0.4"/>
+  <rect x="70" y="180" width="44" height="50"/><rect x="134" y="150" width="44" height="80"/><rect x="198" y="120" width="44" height="110"/><rect x="262" y="76" width="44" height="154"/>
+  <g stroke-width="1" opacity="0.6"><path d="M268.0 84.0 L300.0 84.0"/><path d="M268.0 94.0 L300.0 94.0"/><path d="M268.0 104.0 L300.0 104.0"/><path d="M268.0 114.0 L300.0 114.0"/><path d="M268.0 124.0 L300.0 124.0"/><path d="M268.0 134.0 L300.0 134.0"/><path d="M268.0 144.0 L300.0 144.0"/><path d="M268.0 154.0 L300.0 154.0"/><path d="M268.0 164.0 L300.0 164.0"/><path d="M268.0 174.0 L300.0 174.0"/><path d="M268.0 184.0 L300.0 184.0"/><path d="M268.0 194.0 L300.0 194.0"/><path d="M268.0 204.0 L300.0 204.0"/><path d="M268.0 214.0 L300.0 214.0"/></g>
+  <path d="M80 164 L150 132 L216 102 L298 50" stroke="#C8553D" stroke-width="3"/><path d="M298 50 h-20 M298 50 l-4 18" stroke="#C8553D" stroke-width="3"/>
+  <circle cx="338" cy="248" r="20"/><circle cx="338" cy="248" r="13.0" stroke-width="1.2"/><circle cx="44" cy="256" r="16"/><circle cx="44" cy="256" r="10.4" stroke-width="1.2"/></g>
+  <rect width="400" height="300" filter="url(#grain)"/>
+</svg>

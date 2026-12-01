@@ -103,6 +103,7 @@ export function CategoryGrid({ onOpenTopic }: CategoryGridProps) {
                   <div className="h-40 w-full">
                     <CategoryImage
                       categoryId={topic.categoryId}
+                      topicId={topic.id}
                       alt={topic.titleEn}
                       className="w-full h-full"
                     />

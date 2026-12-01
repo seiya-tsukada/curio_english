@@ -1,23 +1,23 @@
 import { useState } from 'react';
 import { BookOpen } from 'lucide-react';
 import { CategoryId } from '../types/curio';
-import { CATEGORY_MAP } from '../data';
+import { CATEGORY_MAP, TOPIC_MAP } from '../data';
+import { getTopicImage } from '../utils/topicImage';
 
 interface CategoryImageProps {
   categoryId: CategoryId;
+  /** When given, the article's illustration is shown instead of the category cover. */
+  topicId?: string;
   alt: string;
   className?: string;
 }
 
-export function CategoryImage({ categoryId, alt, className = '' }: CategoryImageProps) {
-  const [failed, setFailed] = useState(false);
+export function CategoryImage({ categoryId, topicId, alt, className = '' }: CategoryImageProps) {
   const category = CATEGORY_MAP[categoryId];
-
-  // Zoom Space & Science cover art edge-to-edge so no outer backdrop margins appear
-  const cropAdjustment =
-    categoryId === 'space-science'
-      ? 'scale-[2.25] object-[50%_48%]'
-      : 'object-center';
+  const src = getTopicImage(category, topicId ? TOPIC_MAP[topicId] : undefined);
+  // Remember which src failed so moving to another article retries its image.
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const failed = failedSrc === src;
 
   if (failed) {
     return (
@@ -37,10 +37,10 @@ export function CategoryImage({ categoryId, alt, className = '' }: CategoryImage
   return (
     <div className={`overflow-hidden bg-slate-100 ${className}`}>
       <img
-        src={category.image}
+        src={src}
         alt={alt}
-        onError={() => setFailed(true)}
-        className={`w-full h-full object-cover transition-transform duration-300 ${cropAdjustment}`}
+        onError={() => setFailedSrc(src)}
+        className={`w-full h-full object-cover object-center transition-transform duration-300`}
       />
     </div>
   );

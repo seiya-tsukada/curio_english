@@ -4,6 +4,8 @@ import { ALL_SENTENCES, CATEGORIES, SENTENCE_MAP, TOPICS } from './data';
 import { getRelatedSentences } from './utils/recommendation';
 import { buildFeed, groupFeedByDate, splitDailyPicks } from './utils/feed';
 import { tokenizeSentenceWithVocab } from './utils/textTokens';
+import { getTopicImage } from './utils/topicImage';
+import { existsSync } from 'node:fs';
 import {
   createInitialLearningState,
   getTodayReadCount,
@@ -105,4 +107,28 @@ test('state tracking updates read count and saved items', () => {
     fixedDate
   );
   assert.equal(state.savedVocab.length, 1);
+});
+
+test('each topic gets a stable illustration from its category pool, spread across the pool', () => {
+  for (const category of CATEGORIES) {
+    const pool = [category.image, ...category.variants];
+    for (const src of pool) {
+      assert.ok(existsSync(`public${src}`), `Missing image file: public${src}`);
+    }
+    const topics = TOPICS.filter((t) => t.categoryId === category.id);
+    const used = new Set<string>();
+    for (const topic of topics) {
+      const src = getTopicImage(category, { id: topic.id });
+      assert.ok(pool.includes(src));
+      assert.equal(getTopicImage(category, { id: topic.id }), src);
+      used.add(src);
+    }
+    if (topics.length >= pool.length * 2) {
+      assert.equal(used.size, pool.length, `${category.id} should use every illustration`);
+    }
+    assert.equal(getTopicImage(category), category.image);
+    for (const topic of topics.filter((t) => t.image)) {
+      assert.equal(getTopicImage(category, topic), topic.image);
+    }
+  }
 });
