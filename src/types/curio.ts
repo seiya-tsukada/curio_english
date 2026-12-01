@@ -52,6 +52,7 @@ export interface CategoryInfo {
 }
 
 export interface UserPreferences {
+  /** Followed topics. Empty means all topics are followed. */
   interestedCategories: CategoryId[];
   level: DifficultyLevel;
 }

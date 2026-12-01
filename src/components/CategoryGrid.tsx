@@ -6,11 +6,10 @@ import { getDifficultyLabel } from '../utils/storage';
 import { CategoryImage } from './CategoryImage';
 
 interface CategoryGridProps {
-  readSentenceIds: string[];
   onOpenTopic: (topicId: string, startOrder?: number) => void;
 }
 
-export function CategoryGrid({ readSentenceIds, onOpenTopic }: CategoryGridProps) {
+export function CategoryGrid({ onOpenTopic }: CategoryGridProps) {
   const [selectedCategory, setSelectedCategory] = useState<CategoryId | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -212,44 +211,6 @@ export function CategoryGrid({ readSentenceIds, onOpenTopic }: CategoryGridProps
           );
         })}
       </div>
-
-      {/* All topics */}
-      <section aria-labelledby="all-topics-preview" className="pt-2">
-        <div className="flex items-baseline justify-between mb-3">
-          <h2 id="all-topics-preview" className="text-base font-bold text-[#13284B]">
-            すぐ読める注目トピック
-          </h2>
-          <span className="text-xs text-slate-500 tabular-nums">
-            これまで {readSentenceIds.length} 文読了
-          </span>
-        </div>
-        <div className="bg-white rounded-3xl border border-slate-200/80 divide-y divide-slate-100 overflow-hidden">
-          {TOPICS.slice(0, 6).map((topic) => {
-            const cat = CATEGORY_MAP[topic.categoryId];
-            return (
-              <button
-                key={topic.id}
-                type="button"
-                onClick={() => onOpenTopic(topic.id, 1)}
-                className="w-full px-5 py-4 text-left hover:bg-slate-50 transition-colors flex items-center justify-between gap-4 cursor-pointer"
-              >
-                <div className="min-w-0">
-                  <div className="flex items-center gap-1.5 text-xs text-slate-500">
-                    <span>{cat.nameJa}</span>
-                    <span aria-hidden="true">·</span>
-                    <span className="tabular-nums">5 sentences</span>
-                  </div>
-                  <p className="text-sm font-semibold text-[#13284B] mt-0.5 truncate">
-                    {topic.titleEn}
-                  </p>
-                  <p className="text-xs text-slate-600 truncate">{topic.titleJa}</p>
-                </div>
-                <ArrowRight className="w-4 h-4 text-slate-400 shrink-0" aria-hidden="true" />
-              </button>
-            );
-          })}
-        </div>
-      </section>
     </div>
   );
 }
