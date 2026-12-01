@@ -176,6 +176,7 @@ export function DiscoveryFeed({
                                   >
                                     <CategoryImage
                                       categoryId={topic.categoryId}
+                                      topicId={topic.id}
                                       alt=""
                                       className={`w-14 h-14 rounded-xl shrink-0 ${isRead ? 'opacity-50' : ''}`}
                                     />

@@ -1,5 +1,9 @@
 import { z } from 'zod';
 import { topicFileSchema } from './schema.ts';
+import { CATEGORIES } from '../data/categories.ts';
+
+/** Every illustration an article may name in its `image` field. */
+const KNOWN_IMAGES = new Set(CATEGORIES.flatMap((c) => [c.image, ...c.variants]));
 
 export interface RawTopicFile {
   /** File name without directory, e.g. "topic-octopus-hearts.json" */
@@ -26,6 +30,12 @@ export function validateTopicFiles(files: RawTopicFile[]): string[] {
     const topic = result.data;
     if (fileName !== `${topic.id}.json`) {
       errors.push(`${fileName}: file name must match id ("${topic.id}.json")`);
+    }
+
+    if (topic.image && !KNOWN_IMAGES.has(topic.image)) {
+      errors.push(
+        `${fileName}: image "${topic.image}" is not a known illustration (see src/data/categories.ts)`
+      );
     }
 
     const topicOwner = topicOwners.get(topic.id);

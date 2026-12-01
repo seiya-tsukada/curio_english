@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <filter id="blot" filterUnits="userSpaceOnUse" x="-60" y="-60" width="520" height="420"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="111"/><feDisplacementMap in="SourceGraphic" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="112"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="wob2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="113"/><feDisplacementMap in="SourceGraphic" scale="4" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="111" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0 0.2  0.7 0 0 0 -0.27"/></filter>
+  </defs>
+  <rect width="400" height="300" fill="#F3ECDD"/>
+  <g filter="url(#blot)" opacity="0.93">
+    <rect x="-50" y="-50" width="500" height="400" fill="#E9C38F"/>
+    <g transform="translate(2.5 2)"><rect x="-50" y="236" width="500" height="160" fill="#E8D3A9"/>
+  <path d="M40 236 V120 Q40 70 100 70 Q160 70 160 120 V236 Z M240 236 V120 Q240 70 300 70 Q360 70 360 120 V236 Z" fill="#E0A458" opacity="0.65"/>
+  <rect x="-10" y="40" width="40" height="200" fill="#FBF6EA"/><rect x="170" y="40" width="60" height="200" fill="#FBF6EA"/><rect x="370" y="40" width="40" height="200" fill="#FBF6EA"/>
+  <path d="M70.4 195.2 h19.2 l-2 7.199999999999999 q16.8 7.199999999999999 14.399999999999999 24.0 q-2 14.399999999999999 -12.0 16.8 h-19.2 q-9.6 -2.4 -12.0 -16.8 q-2.4 -16.8 14.399999999999999 -24.0 z" fill="#C8553D"/><path d="M112.8 205.4 h14.4 l-2 5.4 q12.6 5.4 10.8 18.0 q-2 10.8 -9.0 12.6 h-14.4 q-7.2 -1.8 -9.0 -12.6 q-1.8 -12.6 10.8 -18.0 z" fill="#8A5A3B"/><path d="M291.2 198.6 h17.6 l-2 6.6000000000000005 q15.400000000000002 6.6000000000000005 13.200000000000001 22.0 q-2 13.200000000000001 -11.0 15.400000000000002 h-17.6 q-8.8 -2.2 -11.0 -15.400000000000002 q-2.2 -15.400000000000002 13.200000000000001 -22.0 z" fill="#C8553D"/>
+  <rect x="256" y="222" width="24" height="12" rx="6" fill="#FBF6EA"/></g>
+  </g>
+  <g filter="url(#wob)" fill="none" stroke="#2E2A26" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 236 H405"/><path d="M-5 40 H405 M-5 30 H405"/>
+  <path d="M30 236 V120 Q30 60 100 60 Q170 60 170 120 V236 M230 236 V120 Q230 60 300 60 Q370 60 370 120 V236"/>
+  <path d="M166 104 h68 M166 112 h68 M-5 104 h40 M366 104 h40" stroke-width="1.4"/>
+  <path d="M70.4 195.2 h19.2 l-2 7.199999999999999 q16.8 7.199999999999999 14.399999999999999 24.0 q-2 14.399999999999999 -12.0 16.8 h-19.2 q-9.6 -2.4 -12.0 -16.8 q-2.4 -16.8 14.399999999999999 -24.0 z"/><path d="M112.8 205.4 h14.4 l-2 5.4 q12.6 5.4 10.8 18.0 q-2 10.8 -9.0 12.6 h-14.4 q-7.2 -1.8 -9.0 -12.6 q-1.8 -12.6 10.8 -18.0 z"/><path d="M291.2 198.6 h17.6 l-2 6.6000000000000005 q15.400000000000002 6.6000000000000005 13.200000000000001 22.0 q-2 13.200000000000001 -11.0 15.400000000000002 h-17.6 q-8.8 -2.2 -11.0 -15.400000000000002 q-2.2 -15.400000000000002 13.200000000000001 -22.0 z"/>
+  <rect x="256" y="222" width="24" height="12" rx="6"/><rect x="250" y="210" width="24" height="12" rx="6"/>
+  <path d="M176 60 q-8 30 4 60 q-14 -10 -18 -30 M224 60 q10 30 -4 56" stroke="#7A9A5B" stroke-width="2"/>
+  <g stroke-width="1" opacity="0.6"><path d="M180.0 130.0 L180.0 230.0"/><path d="M189.0 130.0 L189.0 230.0"/><path d="M198.0 130.0 L198.0 230.0"/><path d="M207.0 130.0 L207.0 230.0"/><path d="M216.0 130.0 L216.0 230.0"/></g>
+  <path d="M40 260 l40 0 M250 270 l60 0 M140 282 l50 0" stroke-width="1.2" opacity="0.6"/></g>
+  <g filter="url(#wob2)" fill="none" stroke="#2E2A26" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.3" transform="translate(1.4 -1)"><path d="M-5 236 H405"/><path d="M-5 40 H405 M-5 30 H405"/>
+  <path d="M30 236 V120 Q30 60 100 60 Q170 60 170 120 V236 M230 236 V120 Q230 60 300 60 Q370 60 370 120 V236"/>
+  <path d="M166 104 h68 M166 112 h68 M-5 104 h40 M366 104 h40" stroke-width="1.4"/>
+  <path d="M70.4 195.2 h19.2 l-2 7.199999999999999 q16.8 7.199999999999999 14.399999999999999 24.0 q-2 14.399999999999999 -12.0 16.8 h-19.2 q-9.6 -2.4 -12.0 -16.8 q-2.4 -16.8 14.399999999999999 -24.0 z"/><path d="M112.8 205.4 h14.4 l-2 5.4 q12.6 5.4 10.8 18.0 q-2 10.8 -9.0 12.6 h-14.4 q-7.2 -1.8 -9.0 -12.6 q-1.8 -12.6 10.8 -18.0 z"/><path d="M291.2 198.6 h17.6 l-2 6.6000000000000005 q15.400000000000002 6.6000000000000005 13.200000000000001 22.0 q-2 13.200000000000001 -11.0 15.400000000000002 h-17.6 q-8.8 -2.2 -11.0 -15.400000000000002 q-2.2 -15.400000000000002 13.200000000000001 -22.0 z"/>
+  <rect x="256" y="222" width="24" height="12" rx="6"/><rect x="250" y="210" width="24" height="12" rx="6"/>
+  <path d="M176 60 q-8 30 4 60 q-14 -10 -18 -30 M224 60 q10 30 -4 56" stroke="#7A9A5B" stroke-width="2"/>
+  <g stroke-width="1" opacity="0.6"><path d="M180.0 130.0 L180.0 230.0"/><path d="M189.0 130.0 L189.0 230.0"/><path d="M198.0 130.0 L198.0 230.0"/><path d="M207.0 130.0 L207.0 230.0"/><path d="M216.0 130.0 L216.0 230.0"/></g>
+  <path d="M40 260 l40 0 M250 270 l60 0 M140 282 l50 0" stroke-width="1.2" opacity="0.6"/></g>
+  <rect width="400" height="300" filter="url(#grain)"/>
+</svg>

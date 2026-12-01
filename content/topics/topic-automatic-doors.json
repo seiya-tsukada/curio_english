@@ -7,6 +7,7 @@
   "difficulty": "beginner",
   "estimatedMinutes": 2,
   "publishedAt": "2026-10-01",
+  "image": "/images/technology.svg",
   "sentences": [
     {
       "id": "sent-automatic-doors-1",

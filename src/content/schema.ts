@@ -50,6 +50,8 @@ export const topicFileSchema = z.object({
   difficulty: difficultySchema,
   estimatedMinutes: z.number().int().positive(),
   publishedAt: z.iso.date(),
+  /** Illustration for this article, e.g. "/images/variants/history-3.svg". Omit to pick one automatically. */
+  image: z.string().startsWith('/images/').optional(),
   sentences: z.array(sentenceSchema).length(SENTENCES_PER_TOPIC),
 });
 

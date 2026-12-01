@@ -99,6 +99,7 @@ export function KnowledgeCard({
         <div className="sm:col-span-5 relative h-[152px] sm:h-auto sm:min-h-[220px]">
           <CategoryImage
             categoryId={sentence.categoryId}
+            topicId={sentence.topicId}
             alt={topic.titleEn}
             className="w-full h-full"
           />

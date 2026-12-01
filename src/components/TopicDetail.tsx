@@ -130,6 +130,7 @@ export function TopicDetail({
           <div className="sm:col-span-4 min-h-[150px]">
             <CategoryImage
               categoryId={topic.categoryId}
+              topicId={topic.id}
               alt={topic.titleEn}
               className="w-full h-full"
             />

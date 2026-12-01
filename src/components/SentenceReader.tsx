@@ -149,6 +149,7 @@ export function SentenceReader({
         <div className="h-44 sm:h-56 w-full">
           <CategoryImage
             categoryId={sentence.categoryId}
+            topicId={sentence.topicId}
             alt={topic?.titleEn ?? 'Knowledge illustration'}
             className="w-full h-full"
           />
