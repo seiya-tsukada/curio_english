@@ -13,7 +13,6 @@ interface ProfileViewProps {
   preferences: UserPreferences;
   totalReadCount: number;
   onUpdatePreferences: (prefs: UserPreferences) => void;
-  onReopenOnboarding: () => void;
   onResetAllData: () => void;
 }
 
@@ -27,7 +26,6 @@ export function ProfileView({
   preferences,
   totalReadCount,
   onUpdatePreferences,
-  onReopenOnboarding,
   onResetAllData,
 }: ProfileViewProps) {
   const [confirmReset, setConfirmReset] = useState(false);
@@ -69,13 +67,6 @@ export function ProfileView({
             これまで読んだ文：{totalReadCount} 文 · ローカル保存モード（アカウント登録不要）
           </p>
         </div>
-        <button
-          type="button"
-          onClick={onReopenOnboarding}
-          className="min-h-[40px] px-4 py-2 rounded-xl border border-slate-200 text-xs font-semibold text-[#13284B] hover:bg-slate-50 whitespace-nowrap shrink-0 cursor-pointer"
-        >
-          初期設定をやり直す
-        </button>
       </div>
 
       {/* Interested Categories */}
