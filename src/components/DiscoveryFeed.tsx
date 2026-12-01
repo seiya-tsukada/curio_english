@@ -246,14 +246,20 @@ export function DiscoveryFeed({
               </button>
             </div>
             <div className="flex flex-wrap gap-1.5">
-              {followed.map((cat) => (
-                <span
-                  key={cat.id}
-                  className="rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-medium text-[#13284B]"
-                >
-                  {cat.nameJa}
+              {followed.length === 0 ? (
+                <span className="rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-medium text-[#13284B]">
+                  すべてのトピック
                 </span>
-              ))}
+              ) : (
+                followed.map((cat) => (
+                  <span
+                    key={cat.id}
+                    className="rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-medium text-[#13284B]"
+                  >
+                    {cat.nameJa}
+                  </span>
+                ))
+              )}
             </div>
             <button
               type="button"

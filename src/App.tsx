@@ -133,7 +133,6 @@ export default function App() {
         />
       ) : route.tab === 'topics' ? (
         <CategoryGrid
-          readSentenceIds={state.readSentenceIds}
           onOpenTopic={handleOpenTopic}
         />
       ) : route.tab === 'saved' ? (

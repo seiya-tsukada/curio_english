@@ -10,7 +10,8 @@ import {
 export const STORAGE_KEY = 'curio_learning_state_v1';
 
 export const DEFAULT_PREFERENCES: UserPreferences = {
-  interestedCategories: ['space-science', 'technology', 'world-culture'],
+  // Empty means "follow everything" (see buildFeed); reset returns here.
+  interestedCategories: [],
   level: 'beginner',
 };
 

@@ -40,6 +40,12 @@ test('feed shows followed topics at a suitable difficulty, newest first', () => 
   }
 });
 
+test('following no topics means every topic reaches the feed', () => {
+  const feed = buildFeed(TOPICS, { interestedCategories: [], level: 'elementary' });
+  assert.equal(feed.length, TOPICS.length);
+  assert.deepEqual(createInitialLearningState().preferences.interestedCategories, []);
+});
+
 test('feed splits off the daily picks and groups the rest by date', () => {
   const topic = (id: string, publishedAt: string) => ({ ...TOPICS[0], id, publishedAt });
   const feed = [

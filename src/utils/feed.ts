@@ -7,12 +7,18 @@ const VISIBLE_DIFFICULTIES: Record<DifficultyLevel, DifficultyLevel[]> = {
   intermediate: ['elementary', 'intermediate'],
 };
 
-/** Articles from followed topics at a suitable difficulty, newest first. */
+/**
+ * Articles from followed topics at a suitable difficulty, newest first.
+ * Following nothing is treated as following every topic.
+ */
 export function buildFeed(topics: Topic[], preferences: UserPreferences): Topic[] {
   const followed = new Set(preferences.interestedCategories);
+  const followsAll = followed.size === 0;
   const difficulties = new Set(VISIBLE_DIFFICULTIES[preferences.level]);
   return topics
-    .filter((t) => followed.has(t.categoryId) && difficulties.has(t.difficulty))
+    .filter(
+      (t) => (followsAll || followed.has(t.categoryId)) && difficulties.has(t.difficulty)
+    )
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.id.localeCompare(b.id));
 }
 

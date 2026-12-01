@@ -29,9 +29,7 @@ export function SettingsView({
   const toggleCategory = (catId: CategoryId) => {
     const exists = preferences.interestedCategories.includes(catId);
     const nextCats = exists
-      ? preferences.interestedCategories.length > 1
-        ? preferences.interestedCategories.filter((c) => c !== catId)
-        : preferences.interestedCategories
+      ? preferences.interestedCategories.filter((c) => c !== catId)
       : [...preferences.interestedCategories, catId];
     onUpdatePreferences({ ...preferences, interestedCategories: nextCats });
   };
@@ -55,7 +53,7 @@ export function SettingsView({
       <section className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs space-y-3">
         <h2 className="text-base font-bold text-[#13284B]">フォロー中のトピック</h2>
         <p className="text-xs text-slate-500">
-          フォローしたトピックの記事がフィードに届きます。
+          フォローしたトピックの記事がフィードに届きます。何も選ばないと、すべてのトピックの記事が届きます。
         </p>
         <div className="flex flex-wrap gap-2 pt-1">
           {CATEGORIES.map((cat) => {
