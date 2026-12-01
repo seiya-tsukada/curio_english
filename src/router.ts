@@ -5,10 +5,11 @@ import type { MainTab } from './types/curio';
  * Minimal client-side router on top of the History API.
  *
  * URL map:
- *   /                     Discover tab
- *   /topics               Topics tab
- *   /learning             My Learning tab
- *   /profile              Profile tab
+ *   /                     Feed (discover)
+ *   /topics               Topic list
+ *   /saved                Saved articles and words
+ *   /settings             Settings
+ *   /learning, /profile   Old paths, kept as aliases of /saved and /settings
  *   /topics/:topicId?s=N  Topic reader, starting at sentence N (1-based)
  *   /sentences/:id        Single sentence reader
  *
@@ -23,13 +24,15 @@ export type Route =
 const TAB_PATHS: Record<MainTab, string> = {
   discover: '/',
   topics: '/topics',
-  learning: '/learning',
-  profile: '/profile',
+  saved: '/saved',
+  settings: '/settings',
 };
 
-const PATH_TABS = new Map(
-  Object.entries(TAB_PATHS).map(([tab, path]) => [path, tab as MainTab])
-);
+const PATH_TABS = new Map<string, MainTab>([
+  ...Object.entries(TAB_PATHS).map(([tab, path]) => [path, tab as MainTab] as const),
+  ['/learning', 'saved'],
+  ['/profile', 'settings'],
+]);
 
 function decodeSegment(segment: string): string | null {
   try {

@@ -41,7 +41,7 @@ export function NotFoundPage({ onGoHome }: { onGoHome: () => void }) {
     >
       <button type="button" onClick={onGoHome} className={primaryButton}>
         <Compass className="w-4 h-4" aria-hidden="true" />
-        発見ページへ
+        フィードへ
       </button>
     </MessagePage>
   );
@@ -54,7 +54,7 @@ export function NotFoundPage({ onGoHome }: { onGoHome: () => void }) {
 export function SorryPage() {
   const handleResetData = () => {
     const ok = window.confirm(
-      '保存した単語・文、学習履歴、設定がすべて削除されます。元に戻せません。よろしいですか？'
+      '保存した記事・単語、既読の記録、設定がすべて削除されます。元に戻せません。よろしいですか？'
     );
     if (!ok) return;
     try {
@@ -94,14 +94,14 @@ export function SorryPage() {
         </MessagePage>
         <div className="max-w-md mx-auto pb-16 text-center">
           <p className="text-xs leading-relaxed text-slate-500">
-            何度やっても直らない場合は、学習データが壊れている可能性があります。
+            何度やっても直らない場合は、保存データが壊れている可能性があります。
           </p>
           <button
             type="button"
             onClick={handleResetData}
             className="mt-2 text-xs font-medium text-slate-600 underline underline-offset-2 hover:text-[#13284B] cursor-pointer"
           >
-            学習データをリセットして再開
+            データをリセットして再開
           </button>
         </div>
       </main>

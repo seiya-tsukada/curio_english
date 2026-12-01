@@ -1,4 +1,5 @@
 import { ReactNode } from 'react';
+import { Settings } from 'lucide-react';
 import { MainTab } from '../types/curio';
 import { BottomNavigation } from './BottomNavigation';
 
@@ -9,10 +10,8 @@ interface AppLayoutProps {
 }
 
 const DESKTOP_TABS: { id: MainTab; label: string; labelJa: string }[] = [
-  { id: 'discover', label: 'Discover', labelJa: '発見' },
-  { id: 'topics', label: 'Topics', labelJa: 'トピック' },
-  { id: 'learning', label: 'My Learning', labelJa: 'マイ学習' },
-  { id: 'profile', label: 'Profile', labelJa: 'プロフィール' },
+  { id: 'discover', label: 'Feed', labelJa: 'フィード' },
+  { id: 'saved', label: 'Saved', labelJa: '保存' },
 ];
 
 export function AppLayout({
@@ -58,6 +57,21 @@ export function AppLayout({
               );
             })}
           </nav>
+
+          {/* Settings */}
+          <button
+            type="button"
+            onClick={() => onSelectTab('settings')}
+            aria-label="設定"
+            aria-current={activeTab === 'settings' ? 'page' : undefined}
+            className={`justify-self-end min-h-[40px] min-w-[40px] flex items-center justify-center rounded-xl transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-[#13284B] ${
+              activeTab === 'settings'
+                ? 'bg-slate-100 text-[#13284B]'
+                : 'text-slate-500 hover:text-[#13284B] hover:bg-slate-50'
+            }`}
+          >
+            <Settings className="w-5 h-5" aria-hidden="true" />
+          </button>
         </div>
       </header>
 

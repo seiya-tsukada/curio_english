@@ -18,8 +18,8 @@ import {
 import { AppLayout } from './components/AppLayout';
 import { DiscoveryFeed } from './components/DiscoveryFeed';
 import { CategoryGrid } from './components/CategoryGrid';
-import { LearningDashboard } from './components/LearningDashboard';
-import { ProfileView } from './components/ProfileView';
+import { SavedView } from './components/SavedView';
+import { SettingsView } from './components/SettingsView';
 import { SentenceReader } from './components/SentenceReader';
 import { TopicDetail } from './components/TopicDetail';
 import { NotFoundPage } from './components/ErrorPages';
@@ -126,28 +126,27 @@ export default function App() {
           onToggleSaveSentence={handleToggleSaveSentence}
           onToggleSaveWord={handleToggleSaveWord}
           onOpenSentence={handleOpenSentence}
-          onOpenTopic={handleOpenTopic}
           onMarkRead={handleMarkRead}
+          onOpenTopic={handleOpenTopic}
           onGoToTopics={() => handleSelectTab('topics')}
+          onGoToSettings={() => handleSelectTab('settings')}
         />
       ) : route.tab === 'topics' ? (
         <CategoryGrid
           readSentenceIds={state.readSentenceIds}
           onOpenTopic={handleOpenTopic}
         />
-      ) : route.tab === 'learning' ? (
-        <LearningDashboard
+      ) : route.tab === 'saved' ? (
+        <SavedView
           state={state}
           onOpenSentence={handleOpenSentence}
-          onOpenTopic={handleOpenTopic}
           onToggleSaveSentence={handleToggleSaveSentence}
           onToggleSaveWord={handleToggleSaveWord}
-          onGoToDiscover={() => handleSelectTab('discover')}
+          onGoToFeed={() => handleSelectTab('discover')}
         />
       ) : (
-        <ProfileView
+        <SettingsView
           preferences={state.preferences}
-          totalReadCount={state.readSentenceIds.length}
           onUpdatePreferences={(preferences) =>
             setState((prev) => ({ ...prev, preferences }))
           }

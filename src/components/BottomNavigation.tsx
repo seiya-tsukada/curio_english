@@ -1,4 +1,4 @@
-import { Compass, Layers, BookMarked, User } from 'lucide-react';
+import { Bookmark, Newspaper } from 'lucide-react';
 import { MainTab } from '../types/curio';
 
 interface BottomNavigationProps {
@@ -6,11 +6,9 @@ interface BottomNavigationProps {
   onSelectTab: (tab: MainTab) => void;
 }
 
-const NAV_ITEMS: { id: MainTab; labelEn: string; labelJa: string; Icon: typeof Compass }[] = [
-  { id: 'discover', labelEn: 'Discover', labelJa: '発見', Icon: Compass },
-  { id: 'topics', labelEn: 'Topics', labelJa: 'トピック', Icon: Layers },
-  { id: 'learning', labelEn: 'My Learning', labelJa: 'マイ学習', Icon: BookMarked },
-  { id: 'profile', labelEn: 'Profile', labelJa: '設定', Icon: User },
+const NAV_ITEMS: { id: MainTab; labelEn: string; labelJa: string; Icon: typeof Newspaper }[] = [
+  { id: 'discover', labelEn: 'Feed', labelJa: 'フィード', Icon: Newspaper },
+  { id: 'saved', labelEn: 'Saved', labelJa: '保存', Icon: Bookmark },
 ];
 
 export function BottomNavigation({ activeTab, onSelectTab }: BottomNavigationProps) {
@@ -19,7 +17,7 @@ export function BottomNavigation({ activeTab, onSelectTab }: BottomNavigationPro
       aria-label="メインナビゲーション"
       className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/80"
     >
-      <div className="grid grid-cols-4 h-16 items-center max-w-lg mx-auto">
+      <div className="grid grid-cols-2 h-16 items-center max-w-lg mx-auto">
         {NAV_ITEMS.map(({ id, labelEn, labelJa, Icon }) => {
           const active = activeTab === id;
           return (
