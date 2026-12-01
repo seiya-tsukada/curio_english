@@ -5,7 +5,6 @@ import type {
   LearningState,
   MainTab,
   SentenceItem,
-  UserPreferences,
   VocabularyItem,
 } from './types/curio';
 import {
@@ -18,7 +17,6 @@ import {
   toggleSavedVocab,
 } from './utils/storage';
 import { AppLayout } from './components/AppLayout';
-import { OnboardingFlow } from './components/OnboardingFlow';
 import { DiscoveryFeed } from './components/DiscoveryFeed';
 import { CategoryGrid } from './components/CategoryGrid';
 import { LearningDashboard } from './components/LearningDashboard';
@@ -62,28 +60,6 @@ export default function App() {
     document.title = pageTitle ? `${pageTitle} | Curio` : SITE_TITLE;
   }, [topic, sentence, isNotFound]);
 
-  // After onboarding, a deep link (e.g. a shared topic URL) stays where it is;
-  // tab pages, including the profile page it may be reopened from, go to Discover.
-  const leaveOnboarding = () => {
-    if (route.name === 'tab') navigate(tabPath('discover'), { replace: true });
-  };
-
-  const handleCompleteOnboarding = (prefs: UserPreferences) => {
-    setState((prev) => ({
-      ...prev,
-      preferences: { ...prefs, onboardingCompleted: true },
-    }));
-    leaveOnboarding();
-  };
-
-  const handleSkipOnboarding = () => {
-    setState((prev) => ({
-      ...prev,
-      preferences: { ...prev.preferences, onboardingCompleted: true },
-    }));
-    leaveOnboarding();
-  };
-
   const handleSelectTab = (tab: MainTab) => {
     navigate(tabPath(tab));
     scrollToTop();
@@ -110,16 +86,6 @@ export default function App() {
     navigate(topicPath(topicId, startOrder));
     scrollToTop();
   };
-
-  if (!state.preferences.onboardingCompleted) {
-    return (
-      <OnboardingFlow
-        initialPreferences={state.preferences}
-        onComplete={handleCompleteOnboarding}
-        onSkip={handleSkipOnboarding}
-      />
-    );
-  }
 
   const todayCount = getTodayReadCount(state);
   const savedWords = state.savedVocab.map((v) => v.word);
@@ -161,9 +127,6 @@ export default function App() {
       ) : route.tab === 'discover' ? (
         <DiscoveryFeed
           state={state}
-          onDismissBanner={() =>
-            setState((prev) => ({ ...prev, bannerDismissed: true }))
-          }
           onToggleSaveSentence={handleToggleSaveSentence}
           onToggleSaveWord={handleToggleSaveWord}
           onOpenSentence={handleOpenSentence}
@@ -192,17 +155,7 @@ export default function App() {
           onUpdatePreferences={(preferences) =>
             setState((prev) => ({ ...prev, preferences }))
           }
-          onReopenOnboarding={() =>
-            setState((prev) => ({
-              ...prev,
-              preferences: { ...prev.preferences, onboardingCompleted: false },
-            }))
-          }
-          onResetAllData={() => {
-            const fresh = createInitialLearningState();
-            fresh.preferences.onboardingCompleted = true;
-            setState(fresh);
-          }}
+          onResetAllData={() => setState(createInitialLearningState())}
         />
       )}
     </AppLayout>

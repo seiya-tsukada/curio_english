@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
-import { ArrowDown, ArrowRight, BookOpen, Compass, X } from 'lucide-react';
+import { ArrowRight, Compass } from 'lucide-react';
 import {
   CategoryId,
   LearningState,
@@ -8,12 +8,11 @@ import {
 } from '../types/curio';
 import { ALL_SENTENCES, CATEGORIES, TOPICS, TOPIC_MAP } from '../data';
 import { getRecommendedFeed } from '../utils/recommendation';
-import { getDifficultyLabel, getTodayReadCount } from '../utils/storage';
+import { getTodayReadCount } from '../utils/storage';
 import { KnowledgeCard } from './KnowledgeCard';
 
 interface DiscoveryFeedProps {
   state: LearningState;
-  onDismissBanner: () => void;
   onToggleSaveSentence: (sentenceId: string) => void;
   onToggleSaveWord: (vocab: VocabularyItem, sentenceId: string) => void;
   onOpenSentence: (sentence: SentenceItem) => void;
@@ -24,7 +23,6 @@ interface DiscoveryFeedProps {
 
 export function DiscoveryFeed({
   state,
-  onDismissBanner,
   onToggleSaveSentence,
   onToggleSaveWord,
   onOpenSentence,
@@ -34,7 +32,6 @@ export function DiscoveryFeed({
 }: DiscoveryFeedProps) {
   const [selectedCategory, setSelectedCategory] = useState<CategoryId | 'all'>('all');
   const [visibleCount, setVisibleCount] = useState(8);
-  const [focusIndex, setFocusIndex] = useState(0);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   const feed = useMemo(
@@ -52,24 +49,10 @@ export function DiscoveryFeed({
     100,
     Math.round((todayCount / state.preferences.dailyGoal) * 100)
   );
-  const userLevel = getDifficultyLabel(state.preferences.level);
 
   const handleCategoryChange = (cat: CategoryId | 'all') => {
     setSelectedCategory(cat);
     setVisibleCount(8);
-    setFocusIndex(0);
-  };
-
-  const handleJumpToNext = () => {
-    const nextIdx = Math.min(visibleFeed.length - 1, focusIndex + 1);
-    if (nextIdx >= visibleCount - 1 && visibleCount < feed.length) {
-      setVisibleCount((prev) => Math.min(feed.length, prev + 6));
-    }
-    setFocusIndex(nextIdx);
-    const el = cardRefs.current[nextIdx];
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
   };
 
   // Pick 4 spotlight stories for the desktop right column
@@ -83,8 +66,8 @@ export function DiscoveryFeed({
 
   return (
     <div className="space-y-4 sm:space-y-6">
-      {/* Header + welcome banner */}
-      <div className="flex items-end justify-between gap-3">
+      {/* Header */}
+      <div>
         <div className="min-w-0">
           <h1 className="text-xl sm:text-3xl font-bold tracking-tight text-[#13284B]">
             Discover · 今日の発見
@@ -93,46 +76,7 @@ export function DiscoveryFeed({
             Read a little. Learn a lot. — 気になる1文から世界の知識をのぞいてみよう。
           </p>
         </div>
-
-        <button
-          type="button"
-          onClick={handleJumpToNext}
-          className="min-h-[38px] px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-[#13284B] hover:bg-slate-50 inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer shadow-xs"
-        >
-          <span>次の発見へ</span>
-          <ArrowDown className="w-3.5 h-3.5" aria-hidden="true" />
-        </button>
       </div>
-
-      {!state.bannerDismissed && (
-        <div
-          className="rounded-2xl bg-[#DCEFD0] px-5 py-4 flex items-center justify-between gap-4 text-[#1D3B2A]"
-          role="region"
-          aria-label="Curioの使い方ヒント"
-        >
-          <div className="flex items-center gap-3.5 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-[#274A34]/10 flex items-center justify-center shrink-0">
-              <BookOpen className="w-5 h-5 text-[#1D3B2A]" aria-hidden="true" />
-            </div>
-            <div className="min-w-0">
-              <p className="text-sm font-bold text-[#13284B]">
-                まずは英語のまま1文だけ読んでみよう
-              </p>
-              <p className="text-xs text-[#274A34] mt-0.5">
-                わからない単語は下線をタップ。日本語訳はいつでもワンタップで開けます（レベル設定：{userLevel.en}）。
-              </p>
-            </div>
-          </div>
-          <button
-            type="button"
-            onClick={onDismissBanner}
-            aria-label="お知らせを閉じる"
-            className="min-h-[36px] min-w-[36px] flex items-center justify-center rounded-lg hover:bg-black/5 transition-colors shrink-0 cursor-pointer"
-          >
-            <X className="w-4 h-4" aria-hidden="true" />
-          </button>
-        </div>
-      )}
 
       {/* Category filter */}
       <div

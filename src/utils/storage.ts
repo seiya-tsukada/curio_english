@@ -14,7 +14,6 @@ export const DEFAULT_PREFERENCES: UserPreferences = {
   interestedCategories: ['space-science', 'technology', 'world-culture'],
   level: 'beginner',
   dailyGoal: 10,
-  onboardingCompleted: false,
 };
 
 export function createInitialLearningState(): LearningState {
@@ -26,7 +25,6 @@ export function createInitialLearningState(): LearningState {
     viewedTopicIds: [],
     dailyReadCounts: {},
     readTimestamps: {},
-    bannerDismissed: false,
   };
 }
 
@@ -73,7 +71,6 @@ export function loadLearningState(storage?: Pick<Storage, 'getItem'>): LearningS
         parsed.readTimestamps && typeof parsed.readTimestamps === 'object'
           ? parsed.readTimestamps
           : {},
-      bannerDismissed: Boolean(parsed.bannerDismissed),
     };
   } catch {
     return createInitialLearningState();

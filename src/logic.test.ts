@@ -36,7 +36,6 @@ test('recommendation prioritizes selected interest categories and unread sentenc
     interestedCategories: ['history'],
     level: 'beginner',
     dailyGoal: 10,
-    onboardingCompleted: true,
   };
 
   const feed = getRecommendedFeed(ALL_SENTENCES, state, 'all');

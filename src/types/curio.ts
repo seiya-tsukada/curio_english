@@ -57,7 +57,6 @@ export interface UserPreferences {
   interestedCategories: CategoryId[];
   level: DifficultyLevel;
   dailyGoal: DailyGoal;
-  onboardingCompleted: boolean;
 }
 
 export interface SavedVocabItem {
@@ -76,5 +75,4 @@ export interface LearningState {
   viewedTopicIds: string[];
   dailyReadCounts: Record<string, number>;
   readTimestamps: Record<string, string>;
-  bannerDismissed: boolean;
 }
