@@ -11,8 +11,9 @@
 - Web Speech API による読み上げ
 - 記事・単語の保存
 - フォローするトピックと英文の難しさの設定
+- ご意見・記事の誤りの報告（Slack に通知）
 
-保存データはブラウザの `localStorage` に保存され、サーバーや外部 API は不要です。フォントも npm パッケージ（Fontsource）から同梱しているため、実行時に外部サービスへアクセスしません。
+保存データはブラウザの `localStorage` に保存され、サーバーには送りません。外部に送るのは、利用者が送信したご意見だけです（下記「ご意見の通知」）。フォントも npm パッケージ（Fontsource）から同梱しているため、実行時に外部サービスへアクセスしません。
 
 ## 開発
 
@@ -157,12 +158,26 @@ topic = llm.generate(prompt, GeneratedTopic)  # Pydantic モデルで受け取�
 
 ## デプロイ（Vercel）
 
-静的サイトとしてそのままデプロイできます。環境変数は不要です。
+静的サイトと、ご意見を受け取る関数（[`api/feedback.js`](api/feedback.js)）1つで動きます。
 
 1. Vercel で GitHub リポジトリをインポート
-2. Deploy
+2. 環境変数 `SLACK_WEBHOOK_URL` を登録（下記「ご意見の通知」）
+3. Deploy
 
 ビルド設定・キャッシュ・セキュリティヘッダーは [`vercel.json`](vercel.json) で管理しています（ダッシュボード側の設定より優先されます）。
+
+### ご意見の通知（Slack）
+
+アプリ内の「ご意見を送る」（設定画面）と「この文の誤りを報告」（記事の画面）から送られた内容は、`POST /api/feedback` を経由して Slack に投稿されます。記事の画面から送られた場合は、記事へのリンクと対象の文も付きます。
+
+1. Slack で Incoming Webhook を作成し、投稿先のチャンネルを選ぶ（[Slack のドキュメント](https://api.slack.com/messaging/webhooks)）
+2. Vercel の Settings → Environment Variables に `SLACK_WEBHOOK_URL` として登録（Production。プレビューでも試すなら Preview にも）
+3. 再デプロイ
+
+- Webhook URL を知っていれば誰でもそのチャンネルに投稿できるため、リポジトリやチャットには貼らないでください。
+- 未設定の間は、送信すると「現在送信できません」と表示されます。
+- いたずら対策として、ボット向けの隠し入力欄、文字数上限（2,000 文字）、同じ送信元からの連続送信の制限（10 分に 5 件）を入れています。
+- `npm run dev` では `/api` が動かないため、送信は失敗表示になります。関数のテストは `npm test` に含まれています。
 
 CLI を使う場合:
 
@@ -174,6 +189,7 @@ npx vercel --prod
 
 ```
 .github/workflows/    記事の定期生成ワークフロー
+api/                  Vercel Functions（ご意見の Slack 通知）
 content/topics/       記事データ（1トピック = 1 JSON）
 public/images/        カテゴリ画像
 scripts/              記事生成スクリプト（Python / uv）

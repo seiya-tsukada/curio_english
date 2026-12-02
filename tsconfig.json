@@ -18,10 +18,13 @@
     "isolatedModules": true,
     "allowImportingTsExtensions": true,
     "skipLibCheck": true,
+    "allowJs": true,
+    "checkJs": true,
     "noEmit": true
   },
   "include": [
     "src",
+    "api",
     "vite.config.ts"
   ]
 }
