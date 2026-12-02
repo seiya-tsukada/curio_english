@@ -21,6 +21,8 @@ interface KnowledgeCardProps {
   topic: Topic;
   isSaved: boolean;
   isRead: boolean;
+  /** Unread article from today's picks; shown as 新着. */
+  isNew?: boolean;
   savedWords: string[];
   onToggleSaveSentence: (sentenceId: string) => void;
   onToggleSaveWord: (vocab: VocabularyItem, sentenceId: string) => void;
@@ -35,6 +37,7 @@ export function KnowledgeCard({
   topic,
   isSaved,
   isRead,
+  isNew = false,
   savedWords,
   onToggleSaveSentence,
   onToggleSaveWord,
@@ -110,17 +113,20 @@ export function KnowledgeCard({
             {/* Metadata */}
             <div className="flex items-center justify-between gap-2 text-xs text-slate-500">
               <div className="flex items-center gap-1.5 flex-wrap">
+                {isRead ? (
+                  <span className="rounded-full bg-[#E9F5DF] px-2 py-0.5 text-[11px] font-semibold text-emerald-800">
+                    既読
+                  </span>
+                ) : isNew ? (
+                  <span className="rounded-full bg-[#EEF4FF] px-2 py-0.5 text-[11px] font-semibold text-[#3B66D4]">
+                    新着
+                  </span>
+                ) : null}
                 <span className="font-semibold text-[#13284B]">{category.nameEn}</span>
                 <span aria-hidden="true">·</span>
                 <span>{levelLabel.en}</span>
                 <span aria-hidden="true">·</span>
                 <span className="tabular-nums">{sentence.estimatedSeconds}秒</span>
-                {isRead && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span className="text-emerald-700 font-medium">既読</span>
-                  </>
-                )}
               </div>
 
               <button
