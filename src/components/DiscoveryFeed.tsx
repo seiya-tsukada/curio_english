@@ -61,11 +61,6 @@ export function DiscoveryFeed({
             フォロー中のトピックから、毎日少しずつ英語の読み物が届きます。
           </p>
         </div>
-        {unreadPicks > 0 && (
-          <span className="shrink-0 rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-semibold text-[#3B66D4] tabular-nums">
-            新着 {unreadPicks}件
-          </span>
-        )}
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
@@ -104,6 +99,7 @@ export function DiscoveryFeed({
                       topic={topic}
                       isSaved={savedSet.has(lead.id)}
                       isRead={readSet.has(topic.id)}
+                      isNew={!readSet.has(topic.id)}
                       savedWords={savedWords}
                       onToggleSaveSentence={onToggleSaveSentence}
                       onToggleSaveWord={onToggleSaveWord}
@@ -166,6 +162,8 @@ export function DiscoveryFeed({
                           <ul>
                             {group.topics.map((topic) => {
                               const isRead = readSet.has(topic.id);
+                              // Older articles count as 新着 only if published today.
+                              const isNew = !isRead && group.label === '今日';
                               const category = CATEGORY_MAP[topic.categoryId];
                               return (
                                 <li key={topic.id} className="border-t border-slate-100">
@@ -181,9 +179,19 @@ export function DiscoveryFeed({
                                       className={`w-14 h-14 rounded-xl shrink-0 ${isRead ? 'opacity-50' : ''}`}
                                     />
                                     <span className="min-w-0 flex-1">
-                                      <span className="block text-[11px] text-slate-500">
-                                        {category?.nameJa} · {topic.estimatedMinutes}分
-                                        {isRead ? ' · 既読' : ''}
+                                      <span className="flex items-center gap-1.5 text-[11px] text-slate-500">
+                                        {isRead ? (
+                                          <span className="rounded-full bg-[#E9F5DF] px-2 py-0.5 font-semibold text-emerald-800">
+                                            既読
+                                          </span>
+                                        ) : isNew ? (
+                                          <span className="rounded-full bg-[#EEF4FF] px-2 py-0.5 font-semibold text-[#3B66D4]">
+                                            新着
+                                          </span>
+                                        ) : null}
+                                        <span>
+                                          {category?.nameJa} · {topic.estimatedMinutes}分
+                                        </span>
                                       </span>
                                       <span
                                         className={`block text-sm font-semibold mt-0.5 leading-snug truncate ${
@@ -200,12 +208,6 @@ export function DiscoveryFeed({
                                         {topic.titleJa}
                                       </span>
                                     </span>
-                                    {!isRead && (
-                                      <span
-                                        className="w-2 h-2 rounded-full bg-[#3B66D4] shrink-0"
-                                        aria-label="未読"
-                                      />
-                                    )}
                                   </button>
                                 </li>
                               );
