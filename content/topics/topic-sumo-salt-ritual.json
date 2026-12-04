@@ -1,0 +1,167 @@
+{
+  "id": "topic-sumo-salt-ritual",
+  "categoryId": "sports",
+  "titleEn": "Why Sumo Wrestlers Throw Salt",
+  "titleJa": "力士が塩をまくのはなぜ？",
+  "subtitleJa": "取組前の儀式に込められた、清めと祈りの意味。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-23",
+  "sentences": [
+    {
+      "id": "sent-sumo-salt-ritual-1",
+      "english": "Before a sumo bout, wrestlers often throw a handful of salt into the ring.",
+      "japanese": "相撲の取組の前、力士はよくひとつかみの塩を土俵にまきます。",
+      "additionalInfoEn": "The ring is called the dohyo, a raised platform made of hardened clay.",
+      "additionalInfoJa": "土俵は、固めた土でできた一段高い台のことです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "bout",
+          "pos": "名詞",
+          "meaningJa": "（試合の）一番、勝負"
+        },
+        {
+          "word": "throw",
+          "pos": "動詞",
+          "meaningJa": "投げる、まく"
+        },
+        {
+          "word": "handful",
+          "pos": "名詞",
+          "meaningJa": "ひとつかみ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a handful of",
+        "ja": "ひとつかみの〜"
+      },
+      "explanationJa": "「a handful of 〜」は「ひとつかみの〜」から「少数の〜」という意味にも広がります。"
+    },
+    {
+      "id": "sent-sumo-salt-ritual-2",
+      "english": "The salt is used to purify the ring, based on Shinto traditions.",
+      "japanese": "この塩は、神道の伝統にもとづいて土俵を清めるために使われます。",
+      "additionalInfoEn": "In Japan, salt has long been used for purification, such as small piles at shop entrances.",
+      "additionalInfoJa": "日本では昔から、店先の盛り塩のように、塩が清めのために使われてきました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "purify",
+          "pos": "動詞",
+          "meaningJa": "清める"
+        },
+        {
+          "word": "based on",
+          "pos": "前置詞句",
+          "meaningJa": "〜にもとづいて"
+        },
+        {
+          "word": "traditions",
+          "pos": "名詞",
+          "meaningJa": "伝統"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "based on",
+        "ja": "〜にもとづいて"
+      },
+      "explanationJa": "「be used to + 動詞」は「〜するために使われる」。「be used to 〜ing（慣れている）」と区別しましょう。"
+    },
+    {
+      "id": "sent-sumo-salt-ritual-3",
+      "english": "Wrestlers also stamp their feet hard to drive away bad spirits.",
+      "japanese": "力士はまた、悪い霊を追い払うために足を強く踏みしめます。",
+      "additionalInfoEn": "This stomping, called shiko, also works as a great stretching exercise.",
+      "additionalInfoJa": "この「四股（しこ）」は、すぐれたストレッチ運動にもなっています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "stamp",
+          "pos": "動詞",
+          "meaningJa": "踏みつける"
+        },
+        {
+          "word": "drive away",
+          "pos": "句動詞",
+          "meaningJa": "追い払う"
+        },
+        {
+          "word": "spirits",
+          "pos": "名詞",
+          "meaningJa": "霊、精霊"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "drive away",
+        "ja": "追い払う"
+      },
+      "explanationJa": "「drive away」は車の「運転」ではなく「追い払う」。句動詞は組み合わせで意味が変わります。"
+    },
+    {
+      "id": "sent-sumo-salt-ritual-4",
+      "english": "To win, you push your opponent out or make him touch the ground.",
+      "japanese": "勝つには、相手を土俵の外に押し出すか、地面に体をつけさせます。",
+      "additionalInfoEn": "Touching the ground with anything except the soles of your feet means you lose.",
+      "additionalInfoJa": "足の裏以外の部分が地面についたら負けです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "win",
+          "pos": "動詞",
+          "meaningJa": "勝つ"
+        },
+        {
+          "word": "opponent",
+          "pos": "名詞",
+          "meaningJa": "相手、対戦相手"
+        },
+        {
+          "word": "ground",
+          "pos": "名詞",
+          "meaningJa": "地面"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "make him touch",
+        "ja": "彼に触れさせる"
+      },
+      "explanationJa": "「make + 人 + 動詞の原形」で「人に〜させる」。使役の基本形です。"
+    },
+    {
+      "id": "sent-sumo-salt-ritual-5",
+      "english": "Many bouts last only seconds, but the rituals before them take minutes.",
+      "japanese": "多くの取組はほんの数秒で終わりますが、その前の儀式には数分かかります。",
+      "additionalInfoEn": "In the top division, wrestlers have up to about four minutes to prepare.",
+      "additionalInfoJa": "幕内では、力士は仕切りに最大でおよそ4分間かけることができます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "last",
+          "pos": "動詞",
+          "meaningJa": "続く"
+        },
+        {
+          "word": "rituals",
+          "pos": "名詞",
+          "meaningJa": "儀式"
+        },
+        {
+          "word": "minutes",
+          "pos": "名詞",
+          "meaningJa": "分（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "last only seconds",
+        "ja": "数秒しか続かない"
+      },
+      "explanationJa": "「last」は形容詞の「最後の」だけでなく、動詞で「続く・持つ」という意味があります。"
+    }
+  ]
+}

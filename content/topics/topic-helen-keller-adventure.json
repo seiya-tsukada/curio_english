@@ -1,0 +1,167 @@
+{
+  "id": "topic-helen-keller-adventure",
+  "categoryId": "famous-quotes",
+  "titleEn": "Helen Keller: Life Is a Daring Adventure",
+  "titleJa": "ヘレン・ケラー「人生は大胆な冒険か、無か」",
+  "subtitleJa": "見えず聞こえずの世界から、勇気の言葉を届けた人。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-14",
+  "sentences": [
+    {
+      "id": "sent-helen-keller-adventure-1",
+      "english": "Helen Keller lost her sight and hearing as a baby after an illness.",
+      "japanese": "ヘレン・ケラーは、赤ちゃんの頃に病気にかかり、視力と聴力を失いました。",
+      "additionalInfoEn": "She was only about 19 months old when it happened.",
+      "additionalInfoJa": "それが起きたのは、彼女がまだ生後19か月ほどのときでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "lost",
+          "pos": "動詞",
+          "meaningJa": "失った（loseの過去形）"
+        },
+        {
+          "word": "sight",
+          "pos": "名詞",
+          "meaningJa": "視力"
+        },
+        {
+          "word": "hearing",
+          "pos": "名詞",
+          "meaningJa": "聴力"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as a baby",
+        "ja": "赤ちゃんの頃に"
+      },
+      "explanationJa": "「as a + 名詞」で「〜だった頃に、〜として」。「as a child（子どもの頃）」もよく使います。"
+    },
+    {
+      "id": "sent-helen-keller-adventure-2",
+      "english": "With her teacher Anne Sullivan, she learned words by spelling on her hand.",
+      "japanese": "先生のアン・サリバンと一緒に、彼女は手のひらに文字をつづってもらって言葉を学びました。",
+      "additionalInfoEn": "Her breakthrough came at a water pump, when she linked \"w-a-t-e-r\" to the cool water.",
+      "additionalInfoJa": "大きな転機は井戸のポンプで訪れました。「w-a-t-e-r」という文字と冷たい水が結びついたのです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "learned",
+          "pos": "動詞",
+          "meaningJa": "学んだ"
+        },
+        {
+          "word": "spelling",
+          "pos": "動詞",
+          "meaningJa": "つづること"
+        },
+        {
+          "word": "hand",
+          "pos": "名詞",
+          "meaningJa": "手"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "by ~ing",
+        "ja": "〜することによって"
+      },
+      "explanationJa": "「by + 動詞ing」で「〜することによって」。方法や手段を説明するときに使います。"
+    },
+    {
+      "id": "sent-helen-keller-adventure-3",
+      "english": "She later graduated from college and became a famous writer and speaker.",
+      "japanese": "彼女はのちに大学を卒業し、有名な作家・講演者になりました。",
+      "additionalInfoEn": "In 1904, she became the first deafblind person to earn a bachelor's degree.",
+      "additionalInfoJa": "1904年、彼女は盲ろう者として初めて学士号を取得しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "graduated",
+          "pos": "動詞",
+          "meaningJa": "卒業した"
+        },
+        {
+          "word": "college",
+          "pos": "名詞",
+          "meaningJa": "大学"
+        },
+        {
+          "word": "writer",
+          "pos": "名詞",
+          "meaningJa": "作家"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "graduated from ~",
+        "ja": "〜を卒業した"
+      },
+      "explanationJa": "「graduate from + 学校」で「〜を卒業する」。「from」を忘れないようにしましょう。"
+    },
+    {
+      "id": "sent-helen-keller-adventure-4",
+      "english": "In one book she wrote, \"Life is either a daring adventure or nothing.\"",
+      "japanese": "ある本の中で彼女は「人生は大胆な冒険か、何でもないかのどちらかだ」と書きました。",
+      "additionalInfoEn": "The line comes from her 1940 book Let Us Have Faith, where she says safety is often an illusion.",
+      "additionalInfoJa": "この言葉は1940年の著書『Let Us Have Faith』の一節で、安全とはたいてい思い込みにすぎないと語っています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "either",
+          "pos": "副詞",
+          "meaningJa": "（either A or Bで）AかBのどちらか"
+        },
+        {
+          "word": "daring",
+          "pos": "形容詞",
+          "meaningJa": "大胆な"
+        },
+        {
+          "word": "adventure",
+          "pos": "名詞",
+          "meaningJa": "冒険"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "either A or B",
+        "ja": "AかBのどちらか"
+      },
+      "explanationJa": "「either A or B」で「AかBのどちらか」。二択をはっきり示すときに使います。"
+    },
+    {
+      "id": "sent-helen-keller-adventure-5",
+      "english": "She also visited Japan and received an Akita dog as a gift there.",
+      "japanese": "彼女は日本も訪れ、そこで秋田犬を贈られました。",
+      "additionalInfoEn": "The dog, given to her in 1937, is often called the first Akita in America.",
+      "additionalInfoJa": "1937年に贈られたその犬は、アメリカで最初の秋田犬とよく言われています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "visited",
+          "pos": "動詞",
+          "meaningJa": "訪れた"
+        },
+        {
+          "word": "received",
+          "pos": "動詞",
+          "meaningJa": "受け取った"
+        },
+        {
+          "word": "gift",
+          "pos": "名詞",
+          "meaningJa": "贈り物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as a gift",
+        "ja": "贈り物として"
+      },
+      "explanationJa": "「as a gift」で「贈り物として」。「as」は「〜として」という役割を表します。"
+    }
+  ]
+}

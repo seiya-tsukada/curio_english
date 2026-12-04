@@ -1,0 +1,167 @@
+{
+  "id": "topic-dungeon-meshi-monster-cooking",
+  "categoryId": "manga",
+  "titleEn": "Delicious in Dungeon: Cooking Monsters to Survive",
+  "titleJa": "ダンジョン飯、モンスターを料理して進む冒険",
+  "subtitleJa": "お金も食料もない冒険者たちが選んだのは、モンスターを食べることでした。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-24",
+  "sentences": [
+    {
+      "id": "sent-dungeon-meshi-monster-cooking-1",
+      "english": "Delicious in Dungeon is a fantasy manga by Ryoko Kui.",
+      "japanese": "『ダンジョン飯』は、九井諒子さんによるファンタジー漫画です。",
+      "additionalInfoEn": "In Japanese it is called 「ダンジョン飯」, which means \"dungeon meals.\"",
+      "additionalInfoJa": "日本語のタイトルは「ダンジョン飯」で、「ダンジョンのごはん」という意味です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "Delicious",
+          "pos": "形容詞",
+          "meaningJa": "おいしい"
+        },
+        {
+          "word": "fantasy",
+          "pos": "名詞",
+          "meaningJa": "ファンタジー"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a manga by ~",
+        "ja": "〜による漫画"
+      },
+      "explanationJa": "「delicious」は「とてもおいしい」。good よりも強く、ほめ言葉として使えます。"
+    },
+    {
+      "id": "sent-dungeon-meshi-monster-cooking-2",
+      "english": "A team of adventurers loses all their food and money in a dungeon.",
+      "japanese": "冒険者のチームが、ダンジョンの中で食料とお金をすべて失ってしまいます。",
+      "additionalInfoEn": "Their leader, Laios, wants to go back deep inside to save his sister.",
+      "additionalInfoJa": "リーダーのライオスは、妹を助けるためにダンジョンの奥へ戻りたいと考えています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "adventurers",
+          "pos": "名詞",
+          "meaningJa": "冒険者たち"
+        },
+        {
+          "word": "loses",
+          "pos": "動詞",
+          "meaningJa": "失う"
+        },
+        {
+          "word": "dungeon",
+          "pos": "名詞",
+          "meaningJa": "ダンジョン、地下迷宮"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "loses all their food",
+        "ja": "食料をすべて失う"
+      },
+      "explanationJa": "「lose」は「失う・なくす」。過去形は lost です。"
+    },
+    {
+      "id": "sent-dungeon-meshi-monster-cooking-3",
+      "english": "So they decide to cook and eat the monsters they meet.",
+      "japanese": "そこで彼らは、出会ったモンスターを料理して食べることにします。",
+      "additionalInfoEn": "A dwarf named Senshi joins them because he has studied monster cooking for years.",
+      "additionalInfoJa": "長年モンスター料理を研究してきたドワーフのセンシが仲間に加わります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "decide",
+          "pos": "動詞",
+          "meaningJa": "決める"
+        },
+        {
+          "word": "cook",
+          "pos": "動詞",
+          "meaningJa": "料理する"
+        },
+        {
+          "word": "meet",
+          "pos": "動詞",
+          "meaningJa": "出会う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "decide to ~",
+        "ja": "〜することに決める"
+      },
+      "explanationJa": "「decide to + 動詞」で「〜することに決める」。決心を伝える基本の形です。"
+    },
+    {
+      "id": "sent-dungeon-meshi-monster-cooking-4",
+      "english": "They make dishes like walking mushroom stew and giant scorpion hot pot.",
+      "japanese": "彼らは、歩きキノコのシチューや大サソリの鍋のような料理を作ります。",
+      "additionalInfoEn": "Each dish comes with careful details about how the monster's body might work.",
+      "additionalInfoJa": "どの料理にも、そのモンスターの体のしくみについての細かい描写がついています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "dishes",
+          "pos": "名詞",
+          "meaningJa": "料理"
+        },
+        {
+          "word": "walking",
+          "pos": "形容詞",
+          "meaningJa": "歩く"
+        },
+        {
+          "word": "giant",
+          "pos": "形容詞",
+          "meaningJa": "巨大な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "dishes like ~",
+        "ja": "〜のような料理"
+      },
+      "explanationJa": "「dish」は「お皿」のほか「料理（一品）」という意味でもよく使います。"
+    },
+    {
+      "id": "sent-dungeon-meshi-monster-cooking-5",
+      "english": "The manga ended in 2023, and its anime came out on Netflix in 2024.",
+      "japanese": "漫画は2023年に完結し、アニメは2024年にNetflixで配信されました。",
+      "additionalInfoEn": "Many fans say the strange recipes somehow make them hungry.",
+      "additionalInfoJa": "多くのファンが、奇妙なレシピなのになぜかお腹が空いてくると言っています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "ended",
+          "pos": "動詞",
+          "meaningJa": "終わった"
+        },
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "came out",
+          "pos": "句動詞",
+          "meaningJa": "公開された、出た"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "came out",
+        "ja": "公開された、発売された"
+      },
+      "explanationJa": "「come out」は映画や本、ゲームなどが「世に出る・発売される」ときに使います。"
+    }
+  ]
+}

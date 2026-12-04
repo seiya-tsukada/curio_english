@@ -1,0 +1,167 @@
+{
+  "id": "topic-mandela-prepared-to-die",
+  "categoryId": "famous-quotes",
+  "titleEn": "Mandela's Speech from the Dock",
+  "titleJa": "マンデラ「そのためなら死ぬ覚悟がある理想」",
+  "subtitleJa": "命がけの法廷で語られた言葉と、その後の27年。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-07-25",
+  "sentences": [
+    {
+      "id": "sent-mandela-prepared-to-die-1",
+      "english": "In 1964, Nelson Mandela faced a trial that could have ended with a death sentence.",
+      "japanese": "1964年、ネルソン・マンデラは死刑判決もあり得る裁判に臨んでいました。",
+      "additionalInfoEn": "He and others were accused of sabotage against South Africa's apartheid government.",
+      "additionalInfoJa": "彼らは、南アフリカのアパルトヘイト（人種隔離）政府に対する破壊活動の罪に問われていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "faced",
+          "pos": "動詞",
+          "meaningJa": "直面した"
+        },
+        {
+          "word": "trial",
+          "pos": "名詞",
+          "meaningJa": "裁判"
+        },
+        {
+          "word": "sentence",
+          "pos": "名詞",
+          "meaningJa": "判決、刑"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "could have ended with ~",
+        "ja": "〜で終わる可能性もあった"
+      },
+      "explanationJa": "「could have + 過去分詞」で「〜だったかもしれない（実際はそうならなかった）」という可能性を表します。"
+    },
+    {
+      "id": "sent-mandela-prepared-to-die-2",
+      "english": "Instead of testifying normally, he made a statement lasting about three hours.",
+      "japanese": "彼は通常の証言をする代わりに、約3時間にわたる陳述を行いました。",
+      "additionalInfoEn": "By giving a statement from the dock, he could speak without being questioned by prosecutors.",
+      "additionalInfoJa": "被告席からの陳述という形をとることで、検察官から反対尋問を受けずに話すことができました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "testifying",
+          "pos": "動詞",
+          "meaningJa": "証言すること"
+        },
+        {
+          "word": "statement",
+          "pos": "名詞",
+          "meaningJa": "陳述、声明"
+        },
+        {
+          "word": "lasting",
+          "pos": "動詞",
+          "meaningJa": "続く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Instead of ~ing",
+        "ja": "〜する代わりに"
+      },
+      "explanationJa": "「lasting about three hours」は前の「statement」を後ろから説明し、「約3時間続く陳述」となっています。"
+    },
+    {
+      "id": "sent-mandela-prepared-to-die-3",
+      "english": "He called a free society \"an ideal for which I am prepared to die.\"",
+      "japanese": "彼は自由な社会を「そのためなら死ぬ覚悟がある理想」と呼びました。",
+      "additionalInfoEn": "He described a democracy where all people live together in harmony and with equal opportunities.",
+      "additionalInfoJa": "彼が語ったのは、すべての人が調和の中で、平等な機会を持って共に暮らす民主社会でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "society",
+          "pos": "名詞",
+          "meaningJa": "社会"
+        },
+        {
+          "word": "ideal",
+          "pos": "名詞",
+          "meaningJa": "理想"
+        },
+        {
+          "word": "prepared",
+          "pos": "形容詞",
+          "meaningJa": "覚悟ができている"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be prepared to ~",
+        "ja": "〜する覚悟がある"
+      },
+      "explanationJa": "「be prepared to + 動詞」は「〜する準備ができている」から転じて「〜する覚悟がある」という強い決意を表します。"
+    },
+    {
+      "id": "sent-mandela-prepared-to-die-4",
+      "english": "He was sentenced to life in prison and spent 27 years behind bars.",
+      "japanese": "彼は終身刑を言い渡され、27年間を獄中で過ごしました。",
+      "additionalInfoEn": "Many of those years were spent on Robben Island, where prisoners did hard labor.",
+      "additionalInfoJa": "そのうちの多くの年月を、囚人が重労働を課されたロベン島で過ごしました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "sentenced",
+          "pos": "動詞",
+          "meaningJa": "判決を言い渡された"
+        },
+        {
+          "word": "prison",
+          "pos": "名詞",
+          "meaningJa": "刑務所"
+        },
+        {
+          "word": "bars",
+          "pos": "名詞",
+          "meaningJa": "（牢屋の）鉄格子"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "behind bars",
+        "ja": "獄中で、刑務所に入って"
+      },
+      "explanationJa": "「behind bars」は「鉄格子の向こうで」、つまり「刑務所に入っている」という慣用表現です。"
+    },
+    {
+      "id": "sent-mandela-prepared-to-die-5",
+      "english": "Remarkably, just four years after his release, he became South Africa's president.",
+      "japanese": "驚くべきことに、釈放からわずか4年後、彼は南アフリカの大統領になりました。",
+      "additionalInfoEn": "Earlier in life, he was a lawyer and co-founded one of the country's first Black-run law firms.",
+      "additionalInfoJa": "若い頃の彼は弁護士で、国内で最初期の黒人が経営する法律事務所を共同で立ち上げました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Remarkably",
+          "pos": "副詞",
+          "meaningJa": "驚くべきことに"
+        },
+        {
+          "word": "release",
+          "pos": "名詞",
+          "meaningJa": "釈放"
+        },
+        {
+          "word": "president",
+          "pos": "名詞",
+          "meaningJa": "大統領"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "just four years after ~",
+        "ja": "〜からわずか4年後に"
+      },
+      "explanationJa": "「just + 期間 + after 〜」で「〜からわずか…後に」。出来事の早さを強調できます。"
+    }
+  ]
+}

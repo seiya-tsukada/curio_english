@@ -1,0 +1,167 @@
+{
+  "id": "topic-bruce-lee-be-water",
+  "categoryId": "famous-quotes",
+  "titleEn": "Bruce Lee's \"Be Water, My Friend\"",
+  "titleJa": "ブルース・リーの「水になれ、友よ」",
+  "subtitleJa": "アクションスターが語った、しなやかに生きるための哲学。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-07",
+  "sentences": [
+    {
+      "id": "sent-bruce-lee-be-water-1",
+      "english": "Bruce Lee was a martial arts star who changed action movies forever.",
+      "japanese": "ブルース・リーは、アクション映画を永遠に変えた武術のスターでした。",
+      "additionalInfoEn": "Films like Enter the Dragon (1973) made him a world-famous icon.",
+      "additionalInfoJa": "『燃えよドラゴン』（1973年）などの映画で、彼は世界的なアイコンになりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "martial",
+          "pos": "形容詞",
+          "meaningJa": "武術の、戦いの"
+        },
+        {
+          "word": "changed",
+          "pos": "動詞",
+          "meaningJa": "変えた"
+        },
+        {
+          "word": "forever",
+          "pos": "副詞",
+          "meaningJa": "永遠に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "martial arts",
+        "ja": "武術、格闘技"
+      },
+      "explanationJa": "「martial arts」は空手やカンフーなどの「武術」をまとめて表す言葉です。"
+    },
+    {
+      "id": "sent-bruce-lee-be-water-2",
+      "english": "In a 1971 TV show, he told a student, \"Be water, my friend.\"",
+      "japanese": "1971年のテレビ番組で、彼は弟子に「水になれ、友よ」と語りかけました。",
+      "additionalInfoEn": "He played a martial arts teacher in the American series Longstreet and shared the idea in an interview that year.",
+      "additionalInfoJa": "彼はアメリカのドラマ『鬼探偵ロングストリート』で武術の師匠を演じ、同じ年のインタビューでもこの考えを語りました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "show",
+          "pos": "名詞",
+          "meaningJa": "番組"
+        },
+        {
+          "word": "told",
+          "pos": "動詞",
+          "meaningJa": "言った、伝えた（tellの過去形）"
+        },
+        {
+          "word": "friend",
+          "pos": "名詞",
+          "meaningJa": "友だち"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "my friend",
+        "ja": "友よ、ねえきみ"
+      },
+      "explanationJa": "「my friend」は呼びかけとして使うと、親しみをこめた「ねえ、きみ」という響きになります。"
+    },
+    {
+      "id": "sent-bruce-lee-be-water-3",
+      "english": "He explained that water takes the shape of any cup or bottle.",
+      "japanese": "彼は、水はどんなカップやボトルにも入れば、その形になると説明しました。",
+      "additionalInfoEn": "He also pointed out that water can flow gently or crash with great power.",
+      "additionalInfoJa": "また、水は穏やかに流れることも、すさまじい力でぶつかることもできると指摘しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "explained",
+          "pos": "動詞",
+          "meaningJa": "説明した"
+        },
+        {
+          "word": "shape",
+          "pos": "名詞",
+          "meaningJa": "形"
+        },
+        {
+          "word": "bottle",
+          "pos": "名詞",
+          "meaningJa": "ボトル、瓶"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "takes the shape of ~",
+        "ja": "〜の形になる"
+      },
+      "explanationJa": "「take the shape of 〜」で「〜の形をとる、〜の形になる」という意味です。"
+    },
+    {
+      "id": "sent-bruce-lee-be-water-4",
+      "english": "His point was that fighters should stay flexible and adapt to anything.",
+      "japanese": "彼が伝えたかったのは、戦う人は柔軟でいて、どんなことにも適応すべきだということでした。",
+      "additionalInfoEn": "He even created his own fighting style, Jeet Kune Do, built around this idea.",
+      "additionalInfoJa": "彼はこの考えを軸に、「截拳道（ジークンドー）」という独自の武術まで生み出しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "point",
+          "pos": "名詞",
+          "meaningJa": "要点、言いたいこと"
+        },
+        {
+          "word": "flexible",
+          "pos": "形容詞",
+          "meaningJa": "柔軟な"
+        },
+        {
+          "word": "adapt",
+          "pos": "動詞",
+          "meaningJa": "適応する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "adapt to ~",
+        "ja": "〜に適応する"
+      },
+      "explanationJa": "「My point is that 〜」は「私が言いたいのは〜ということです」と要点を伝える便利な表現です。"
+    },
+    {
+      "id": "sent-bruce-lee-be-water-5",
+      "english": "Bruce Lee was also a child actor who appeared in many Hong Kong films.",
+      "japanese": "ブルース・リーは子役でもあり、香港の多くの映画に出演していました。",
+      "additionalInfoEn": "He was born in San Francisco in 1940, while his father, an opera singer, was on tour.",
+      "additionalInfoJa": "彼は1940年、オペラ歌手の父が巡業中だったサンフランシスコで生まれました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "child",
+          "pos": "名詞",
+          "meaningJa": "子ども"
+        },
+        {
+          "word": "actor",
+          "pos": "名詞",
+          "meaningJa": "俳優"
+        },
+        {
+          "word": "appeared",
+          "pos": "動詞",
+          "meaningJa": "出演した、現れた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "appeared in ~",
+        "ja": "〜に出演した"
+      },
+      "explanationJa": "「appear in + 映画・番組」で「〜に出演する」。「現れる」以外の大事な使い方です。"
+    }
+  ]
+}

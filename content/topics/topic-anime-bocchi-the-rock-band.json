@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-bocchi-the-rock-band",
+  "categoryId": "anime",
+  "titleEn": "Bocchi the Rock!: A Shy Girl With a Guitar",
+  "titleJa": "「ぼっち・ざ・ろっく！」人見知りのギタリスト",
+  "subtitleJa": "内気な女の子のバンド物語に隠れた、本物のロックバンドへのリスペクト。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-25",
+  "sentences": [
+    {
+      "id": "sent-anime-bocchi-the-rock-band-1",
+      "english": "Bocchi the Rock! is a 2022 anime about a very shy high school girl.",
+      "japanese": "「ぼっち・ざ・ろっく！」は、とても人見知りな女子高校生を描いた2022年のアニメです。",
+      "additionalInfoEn": "Her name is Hitori Gotoh, and her nickname \"Bocchi\" means \"loner\" in Japanese slang.",
+      "additionalInfoJa": "彼女の名前は後藤ひとりで、あだ名の「ぼっち」は日本語のくだけた言葉で「ひとりぼっち」という意味です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "shy",
+          "pos": "形容詞",
+          "meaningJa": "恥ずかしがりの、人見知りの"
+        },
+        {
+          "word": "very",
+          "pos": "副詞",
+          "meaningJa": "とても"
+        },
+        {
+          "word": "about",
+          "pos": "前置詞",
+          "meaningJa": "〜について"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "an anime about ~",
+        "ja": "〜についてのアニメ"
+      },
+      "explanationJa": "「shy」は「恥ずかしがりの、内気な」。人の性格を表すよく使う形容詞です。"
+    },
+    {
+      "id": "sent-anime-bocchi-the-rock-band-2",
+      "english": "She practices guitar alone for hours and is secretly a popular online guitarist.",
+      "japanese": "彼女は何時間も一人でギターを練習していて、実はネットで人気のギタリストです。",
+      "additionalInfoEn": "She posts videos as \"guitarhero,\" but she is too nervous to play with others.",
+      "additionalInfoJa": "「guitarhero」という名前で動画を投稿していますが、緊張しすぎて人と一緒に演奏できません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "practices",
+          "pos": "動詞",
+          "meaningJa": "練習する"
+        },
+        {
+          "word": "alone",
+          "pos": "副詞",
+          "meaningJa": "一人で"
+        },
+        {
+          "word": "secretly",
+          "pos": "副詞",
+          "meaningJa": "ひそかに、実は"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for hours",
+        "ja": "何時間も"
+      },
+      "explanationJa": "「for hours」で「何時間も」。「for days（何日も）」「for years（何年も）」も同じ形です。"
+    },
+    {
+      "id": "sent-anime-bocchi-the-rock-band-3",
+      "english": "One day, she is pulled into a band called Kessoku Band.",
+      "japanese": "ある日、彼女は「結束バンド」というバンドに引っぱりこまれます。",
+      "additionalInfoEn": "\"Kessoku\" means \"unity,\" which is a funny name for a band with such a shy guitarist.",
+      "additionalInfoJa": "「結束」は「団結」という意味で、これほど人見知りなギタリストがいるバンドにしてはおもしろい名前です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "pulled",
+          "pos": "動詞",
+          "meaningJa": "引っぱられた"
+        },
+        {
+          "word": "band",
+          "pos": "名詞",
+          "meaningJa": "バンド"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "〜という名前の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a band called ~",
+        "ja": "〜というバンド"
+      },
+      "explanationJa": "「名詞 + called 〜」で「〜と呼ばれる…」。named と同じように名前を紹介できます。"
+    },
+    {
+      "id": "sent-anime-bocchi-the-rock-band-4",
+      "english": "The members' family names come from the Japanese rock band Asian Kung-Fu Generation.",
+      "japanese": "メンバーの名字は、日本のロックバンド「ASIAN KUNG-FU GENERATION」から取られています。",
+      "additionalInfoEn": "Gotoh, Ijichi, Yamada, and Kita match the family names of the real band's members.",
+      "additionalInfoJa": "後藤、伊地知、山田、喜多は、実在のバンドメンバーの名字と同じです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "family names",
+          "pos": "名詞",
+          "meaningJa": "名字"
+        },
+        {
+          "word": "come from",
+          "pos": "句動詞",
+          "meaningJa": "〜に由来する"
+        },
+        {
+          "word": "rock",
+          "pos": "名詞",
+          "meaningJa": "ロック（音楽）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "come from ~",
+        "ja": "〜から来ている"
+      },
+      "explanationJa": "「family name」は「名字」。英語圏では名字が後ろに来るので「last name」とも言います。"
+    },
+    {
+      "id": "sent-anime-bocchi-the-rock-band-5",
+      "english": "The show's songs were released as a real album, which became very popular.",
+      "japanese": "作品の曲は本物のアルバムとして発売され、とても人気になりました。",
+      "additionalInfoEn": "The album was simply named \"Kessoku Band\" and came out in December 2022.",
+      "additionalInfoJa": "アルバムはシンプルに『結束バンド』と名付けられ、2022年12月に発売されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "released",
+          "pos": "動詞",
+          "meaningJa": "発売された"
+        },
+        {
+          "word": "real",
+          "pos": "形容詞",
+          "meaningJa": "本物の"
+        },
+        {
+          "word": "album",
+          "pos": "名詞",
+          "meaningJa": "アルバム"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "were released as ~",
+        "ja": "〜として発売された"
+      },
+      "explanationJa": "「release」は「発売する、公開する」。音楽や映画の話でとてもよく使われます。"
+    }
+  ]
+}

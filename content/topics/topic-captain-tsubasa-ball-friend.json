@@ -1,0 +1,167 @@
+{
+  "id": "topic-captain-tsubasa-ball-friend",
+  "categoryId": "manga",
+  "titleEn": "Captain Tsubasa: \"The Ball Is My Friend\"",
+  "titleJa": "キャプテン翼「ボールは友達」",
+  "subtitleJa": "サッカーのなかった時代に夢を描いた漫画が、世界のスター選手を育てました。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-16",
+  "sentences": [
+    {
+      "id": "sent-captain-tsubasa-ball-friend-1",
+      "english": "Captain Tsubasa is a soccer manga that started in 1981.",
+      "japanese": "『キャプテン翼』は、1981年に始まったサッカー漫画です。",
+      "additionalInfoEn": "The artist, Yoichi Takahashi, fell in love with soccer while watching the 1978 World Cup.",
+      "additionalInfoJa": "作者の高橋陽一さんは、1978年のワールドカップを見てサッカーに夢中になりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "soccer",
+          "pos": "名詞",
+          "meaningJa": "サッカー"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "started in 1981",
+        "ja": "1981年に始まった"
+      },
+      "explanationJa": "アメリカ英語では soccer、イギリス英語では football と言うことが多いです。"
+    },
+    {
+      "id": "sent-captain-tsubasa-ball-friend-2",
+      "english": "The hero, Tsubasa, loves soccer more than anything else.",
+      "japanese": "主人公の翼は、何よりもサッカーが大好きです。",
+      "additionalInfoEn": "He always carries a ball and even sleeps with it.",
+      "additionalInfoJa": "彼はいつもボールを持ち歩き、一緒に寝ることさえあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "hero",
+          "pos": "名詞",
+          "meaningJa": "主人公"
+        },
+        {
+          "word": "loves",
+          "pos": "動詞",
+          "meaningJa": "大好きだ"
+        },
+        {
+          "word": "anything",
+          "pos": "代名詞",
+          "meaningJa": "何でも"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "more than anything else",
+        "ja": "何よりも"
+      },
+      "explanationJa": "「more than anything else」で「他の何よりも」。大好きな気持ちを強く伝えられます。"
+    },
+    {
+      "id": "sent-captain-tsubasa-ball-friend-3",
+      "english": "His famous motto is simple: \"The ball is my friend.\"",
+      "japanese": "彼の有名なモットーはシンプルです。「ボールは友達」。",
+      "additionalInfoEn": "In Japanese, it is 「ボールは友達」, and he treats the ball with care.",
+      "additionalInfoJa": "日本語では「ボールは友達」で、翼はボールを大切に扱います。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "motto",
+          "pos": "名詞",
+          "meaningJa": "モットー、座右の銘"
+        },
+        {
+          "word": "simple",
+          "pos": "形容詞",
+          "meaningJa": "シンプルな、単純な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is simple",
+        "ja": "シンプルだ"
+      },
+      "explanationJa": "コロン（:）は「つまり」「それは」という合図。後ろに具体的な内容が続きます。"
+    },
+    {
+      "id": "sent-captain-tsubasa-ball-friend-4",
+      "english": "When it began, Japan did not even have a professional soccer league.",
+      "japanese": "連載が始まった頃、日本にはプロのサッカーリーグさえありませんでした。",
+      "additionalInfoEn": "The J.League started in 1993, and many of its players grew up reading this manga.",
+      "additionalInfoJa": "Jリーグは1993年に始まり、その選手の多くがこの漫画を読んで育ちました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "professional",
+          "pos": "形容詞",
+          "meaningJa": "プロの"
+        },
+        {
+          "word": "league",
+          "pos": "名詞",
+          "meaningJa": "リーグ"
+        },
+        {
+          "word": "even",
+          "pos": "副詞",
+          "meaningJa": "〜さえ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "did not even have",
+        "ja": "〜さえなかった"
+      },
+      "explanationJa": "「not even」で「〜さえない」。驚きや意外さを強めるのに使います。"
+    },
+    {
+      "id": "sent-captain-tsubasa-ball-friend-5",
+      "english": "Stars like Fernando Torres say the manga made them want to play soccer.",
+      "japanese": "フェルナンド・トーレスのようなスター選手も、この漫画でサッカーをしたくなったと話しています。",
+      "additionalInfoEn": "In Spain it is called \"Oliver y Benji,\" and in Italy it is \"Holly e Benji.\"",
+      "additionalInfoJa": "スペインでは『Oliver y Benji』、イタリアでは『Holly e Benji』というタイトルで知られています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Stars",
+          "pos": "名詞",
+          "meaningJa": "スター、人気者"
+        },
+        {
+          "word": "say",
+          "pos": "動詞",
+          "meaningJa": "言う"
+        },
+        {
+          "word": "want",
+          "pos": "動詞",
+          "meaningJa": "〜したいと思う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made them want to ~",
+        "ja": "彼らに〜したいと思わせた"
+      },
+      "explanationJa": "「make + 人 + 動詞の原形」で「人に〜させる」。気持ちの変化を言うときに便利です。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-one-piece-pirate-king",
+  "categoryId": "manga",
+  "titleEn": "One Piece: \"I'm Gonna Be King of the Pirates!\"",
+  "titleJa": "ワンピース「海賊王におれはなる!!」",
+  "subtitleJa": "第1話から変わらない、ルフィのまっすぐな夢の言葉。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-25",
+  "sentences": [
+    {
+      "id": "sent-one-piece-pirate-king-1",
+      "english": "One Piece is a pirate adventure manga by Eiichiro Oda.",
+      "japanese": "『ONE PIECE』は、尾田栄一郎さんによる海賊の冒険漫画です。",
+      "additionalInfoEn": "It started in Weekly Shonen Jump in 1997 and is still running today.",
+      "additionalInfoJa": "1997年に「週刊少年ジャンプ」で始まり、今も連載が続いています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "pirate",
+          "pos": "名詞",
+          "meaningJa": "海賊"
+        },
+        {
+          "word": "adventure",
+          "pos": "名詞",
+          "meaningJa": "冒険"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による、〜作の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a manga by ~",
+        "ja": "〜作の漫画"
+      },
+      "explanationJa": "「by + 人」で「〜が作った・〜作の」。本や映画の作者を紹介するときの定番です。"
+    },
+    {
+      "id": "sent-one-piece-pirate-king-2",
+      "english": "The hero, Luffy, is a cheerful boy with a body like rubber.",
+      "japanese": "主人公のルフィは、ゴムのような体をもつ明るい少年です。",
+      "additionalInfoEn": "He got this power by eating a strange fruit called the Gum-Gum Fruit.",
+      "additionalInfoJa": "「ゴムゴムの実」という不思議な果実を食べて、この力を手に入れました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "hero",
+          "pos": "名詞",
+          "meaningJa": "主人公、ヒーロー"
+        },
+        {
+          "word": "cheerful",
+          "pos": "形容詞",
+          "meaningJa": "明るい、陽気な"
+        },
+        {
+          "word": "rubber",
+          "pos": "名詞",
+          "meaningJa": "ゴム"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a body like rubber",
+        "ja": "ゴムのような体"
+      },
+      "explanationJa": "「like + 名詞」で「〜のような」。たとえを言うときにとても便利な形です。"
+    },
+    {
+      "id": "sent-one-piece-pirate-king-3",
+      "english": "In the very first chapter, he shouts, \"I'm gonna be King of the Pirates!\"",
+      "japanese": "第1話で、彼は「海賊王におれはなる!!」と叫びます。",
+      "additionalInfoEn": "The original Japanese line is 「海賊王におれはなる!!」, and fans repeat it with joy.",
+      "additionalInfoJa": "原作の日本語は「海賊王におれはなる!!」で、ファンは喜んでこのセリフをまねします。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "chapter",
+          "pos": "名詞",
+          "meaningJa": "（漫画の）話、章"
+        },
+        {
+          "word": "shouts",
+          "pos": "動詞",
+          "meaningJa": "叫ぶ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "I'm gonna be ~",
+        "ja": "〜になってやる"
+      },
+      "explanationJa": "「gonna」は「going to」のくだけた形。話し言葉で「〜するつもりだ」という強い気持ちを表します。"
+    },
+    {
+      "id": "sent-one-piece-pirate-king-4",
+      "english": "He also wears a straw hat that a pirate named Shanks gave him.",
+      "japanese": "彼は、シャンクスという海賊からもらった麦わら帽子もかぶっています。",
+      "additionalInfoEn": "Luffy promised to return the hat someday as a great pirate.",
+      "additionalInfoJa": "ルフィは、いつか立派な海賊になってその帽子を返すと約束しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "wears",
+          "pos": "動詞",
+          "meaningJa": "身につけている、かぶっている"
+        },
+        {
+          "word": "straw",
+          "pos": "名詞",
+          "meaningJa": "麦わら"
+        },
+        {
+          "word": "gave",
+          "pos": "動詞",
+          "meaningJa": "与えた（giveの過去形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a pirate named ~",
+        "ja": "〜という名前の海賊"
+      },
+      "explanationJa": "「named + 名前」で「〜という名前の」。人やペットを紹介するときによく使います。"
+    },
+    {
+      "id": "sent-one-piece-pirate-king-5",
+      "english": "One Piece holds a world record for the most copies of a comic series by one author.",
+      "japanese": "『ONE PIECE』は、一人の作者による漫画シリーズとして最も多く発行された世界記録をもっています。",
+      "additionalInfoEn": "Guinness World Records first recognized this in 2015, and the number has kept growing.",
+      "additionalInfoJa": "ギネス世界記録が2015年に初めてこれを認定し、その数は今も伸び続けています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "holds",
+          "pos": "動詞",
+          "meaningJa": "（記録などを）保持する"
+        },
+        {
+          "word": "record",
+          "pos": "名詞",
+          "meaningJa": "記録"
+        },
+        {
+          "word": "copies",
+          "pos": "名詞",
+          "meaningJa": "（本の）部数、冊"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "holds a world record",
+        "ja": "世界記録をもっている"
+      },
+      "explanationJa": "記録を「もっている」は have よりも hold を使うのが自然です。"
+    }
+  ]
+}

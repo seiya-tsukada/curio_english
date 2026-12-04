@@ -11,9 +11,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from style import svg  # noqa: E402
-import drawings_samples, drawings_space_tech, drawings_history_world, drawings_business_psychology  # noqa: E402
+import drawings_samples, drawings_space_tech, drawings_history_world, drawings_business_psychology, drawings_sports_pop_quotes  # noqa: E402
 
-DRAWINGS = {**drawings_samples.D, **drawings_space_tech.D, **drawings_history_world.D, **drawings_business_psychology.D}
+DRAWINGS = {**drawings_samples.D, **drawings_space_tech.D, **drawings_history_world.D, **drawings_business_psychology.D, **drawings_sports_pop_quotes.D}
 IMAGES = HERE.parent.parent / "public" / "images"
 
 for name, (bg, fill, ink, seed) in DRAWINGS.items():

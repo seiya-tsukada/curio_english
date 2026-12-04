@@ -1,0 +1,167 @@
+{
+  "id": "topic-sakamoto-days-retired-hitman",
+  "categoryId": "manga",
+  "titleEn": "Sakamoto Days: The Legendary Hitman Who Runs a Shop",
+  "titleJa": "SAKAMOTO DAYS、伝説の殺し屋は商店の店主",
+  "subtitleJa": "恋をして引退した最強の男が、家族と店を守るために戦います。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-30",
+  "sentences": [
+    {
+      "id": "sent-sakamoto-days-retired-hitman-1",
+      "english": "Sakamoto Days is an action manga by Yuto Suzuki that started in 2020.",
+      "japanese": "『SAKAMOTO DAYS』は、2020年に始まった鈴木祐斗さんのアクション漫画です。",
+      "additionalInfoEn": "It runs in Weekly Shonen Jump and became a Netflix anime in 2025.",
+      "additionalInfoJa": "「週刊少年ジャンプ」で連載中で、2025年にはNetflixでアニメになりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "action",
+          "pos": "名詞",
+          "meaningJa": "アクション"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "an action manga",
+        "ja": "アクション漫画"
+      },
+      "explanationJa": "a と an の使い分け：action のように母音で始まる語の前では an を使います。"
+    },
+    {
+      "id": "sent-sakamoto-days-retired-hitman-2",
+      "english": "Taro Sakamoto was once the greatest hitman in the world.",
+      "japanese": "坂本太郎は、かつて世界最強の殺し屋でした。",
+      "additionalInfoEn": "Every criminal feared him, and nobody could beat him.",
+      "additionalInfoJa": "すべての悪党が彼を恐れ、誰も彼に勝てませんでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "once",
+          "pos": "副詞",
+          "meaningJa": "かつて"
+        },
+        {
+          "word": "greatest",
+          "pos": "形容詞",
+          "meaningJa": "最も偉大な、最強の"
+        },
+        {
+          "word": "hitman",
+          "pos": "名詞",
+          "meaningJa": "殺し屋"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was once ~",
+        "ja": "かつて〜だった"
+      },
+      "explanationJa": "「once」は「一度」のほか、「かつて・昔は」という意味でもよく使います。"
+    },
+    {
+      "id": "sent-sakamoto-days-retired-hitman-3",
+      "english": "Then he fell in love with a shop clerk and quit his job.",
+      "japanese": "その後、彼はお店の店員に恋をして、仕事を辞めました。",
+      "additionalInfoEn": "He got married, had a daughter, and opened a small neighborhood store.",
+      "additionalInfoJa": "結婚して娘が生まれ、町の小さな商店を開きました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "fell in love",
+          "pos": "句動詞",
+          "meaningJa": "恋に落ちた"
+        },
+        {
+          "word": "clerk",
+          "pos": "名詞",
+          "meaningJa": "店員"
+        },
+        {
+          "word": "quit",
+          "pos": "動詞",
+          "meaningJa": "辞めた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "fell in love with ~",
+        "ja": "〜に恋をした"
+      },
+      "explanationJa": "「fall in love with + 人」で「〜に恋をする」。fell は fall の過去形です。"
+    },
+    {
+      "id": "sent-sakamoto-days-retired-hitman-4",
+      "english": "Now he is a quiet, chubby shopkeeper who loves his family.",
+      "japanese": "今の彼は、家族を愛する、物静かでぽっちゃりした店主です。",
+      "additionalInfoEn": "Funnily, when he fights hard, he becomes slim again for a short time.",
+      "additionalInfoJa": "おもしろいことに、本気で戦うと、少しの間だけまたスリムな姿に戻ります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "quiet",
+          "pos": "形容詞",
+          "meaningJa": "物静かな"
+        },
+        {
+          "word": "chubby",
+          "pos": "形容詞",
+          "meaningJa": "ぽっちゃりした"
+        },
+        {
+          "word": "shopkeeper",
+          "pos": "名詞",
+          "meaningJa": "店主"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "loves his family",
+        "ja": "家族を愛している"
+      },
+      "explanationJa": "「chubby」は「ぽっちゃりした」という、やわらかく親しみのある言い方です。"
+    },
+    {
+      "id": "sent-sakamoto-days-retired-hitman-5",
+      "english": "He fights his old enemies with everyday things like pens and shopping bags.",
+      "japanese": "彼はペンや買い物袋のような身近な物を使って、昔の敵と戦います。",
+      "additionalInfoEn": "Because of his promise to his wife, he never kills anyone.",
+      "additionalInfoJa": "妻との約束があるので、彼は決して誰も殺しません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "enemies",
+          "pos": "名詞",
+          "meaningJa": "敵"
+        },
+        {
+          "word": "everyday",
+          "pos": "形容詞",
+          "meaningJa": "日常の、身近な"
+        },
+        {
+          "word": "things",
+          "pos": "名詞",
+          "meaningJa": "物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "things like ~",
+        "ja": "〜のような物"
+      },
+      "explanationJa": "「everyday」は1語なら形容詞で「日常の」。every day（毎日）と区別しましょう。"
+    }
+  ]
+}

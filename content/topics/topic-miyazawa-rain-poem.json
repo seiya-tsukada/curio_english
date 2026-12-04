@@ -1,0 +1,167 @@
+{
+  "id": "topic-miyazawa-rain-poem",
+  "categoryId": "famous-quotes",
+  "titleEn": "Miyazawa Kenji's Secret Notebook Poem",
+  "titleJa": "宮沢賢治「雨ニモマケズ」が見つかった場所",
+  "subtitleJa": "誰もが知る詩は、発表されることなく手帳に眠っていた。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-12",
+  "sentences": [
+    {
+      "id": "sent-miyazawa-rain-poem-1",
+      "english": "Miyazawa Kenji was a poet and storyteller from Iwate, in northern Japan.",
+      "japanese": "宮沢賢治は、東北地方の岩手県出身の詩人であり童話作家です。",
+      "additionalInfoEn": "He wrote much-loved stories like Night on the Galactic Railroad.",
+      "additionalInfoJa": "彼は『銀河鉄道の夜』など、多くの人に愛される物語を書きました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "poet",
+          "pos": "名詞",
+          "meaningJa": "詩人"
+        },
+        {
+          "word": "storyteller",
+          "pos": "名詞",
+          "meaningJa": "物語作家、語り手"
+        },
+        {
+          "word": "northern",
+          "pos": "形容詞",
+          "meaningJa": "北の、北部の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "from Iwate",
+        "ja": "岩手出身の"
+      },
+      "explanationJa": "「from + 地名」で「〜出身の」。自己紹介でも「I'm from Osaka.」のように使います。"
+    },
+    {
+      "id": "sent-miyazawa-rain-poem-2",
+      "english": "His most famous poem begins, \"Not losing to the rain, not losing to the wind.\"",
+      "japanese": "彼の最も有名な詩は「雨に負けず、風に負けず」という言葉で始まります。",
+      "additionalInfoEn": "The original is 「雨ニモマケズ　風ニモマケズ」; the English here is a translation of the meaning.",
+      "additionalInfoJa": "原文は「雨ニモマケズ　風ニモマケズ」です。ここでの英語は意味を訳したものです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "losing",
+          "pos": "動詞",
+          "meaningJa": "負けること"
+        },
+        {
+          "word": "wind",
+          "pos": "名詞",
+          "meaningJa": "風"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "losing to ~",
+        "ja": "〜に負けること"
+      },
+      "explanationJa": "「lose to + 相手」で「〜に負ける」。スポーツの試合などでもよく使います。"
+    },
+    {
+      "id": "sent-miyazawa-rain-poem-3",
+      "english": "Surprisingly, he never published it; it was found in a notebook after his death.",
+      "japanese": "意外なことに、彼はこの詩を発表しておらず、亡くなった後に手帳の中から見つかりました。",
+      "additionalInfoEn": "He wrote it in 1931 while sick in bed, and it was discovered in his trunk after he died in 1933.",
+      "additionalInfoJa": "彼は1931年、病床でこれを書き、1933年に亡くなった後、トランクの中から発見されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "published",
+          "pos": "動詞",
+          "meaningJa": "発表した、出版した"
+        },
+        {
+          "word": "found",
+          "pos": "動詞",
+          "meaningJa": "見つけられた（findの過去分詞）"
+        },
+        {
+          "word": "notebook",
+          "pos": "名詞",
+          "meaningJa": "手帳、ノート"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was found in ~",
+        "ja": "〜の中で見つかった"
+      },
+      "explanationJa": "「was found」は受け身で「見つけられた」。誰が見つけたかより、見つかった事実を強調します。"
+    },
+    {
+      "id": "sent-miyazawa-rain-poem-4",
+      "english": "The poem describes a quiet person who helps others and asks for nothing.",
+      "japanese": "この詩は、他人を助け、何も求めない物静かな人の姿を描いています。",
+      "additionalInfoEn": "It ends with the speaker wishing to become that kind of person.",
+      "additionalInfoJa": "詩は、そういう人になりたいという願いで締めくくられます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "describes",
+          "pos": "動詞",
+          "meaningJa": "描く、説明する"
+        },
+        {
+          "word": "quiet",
+          "pos": "形容詞",
+          "meaningJa": "物静かな"
+        },
+        {
+          "word": "others",
+          "pos": "代名詞",
+          "meaningJa": "他人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "asks for nothing",
+        "ja": "何も求めない"
+      },
+      "explanationJa": "「ask for 〜」で「〜を求める」。「ask for nothing」で「何も求めない」となります。"
+    },
+    {
+      "id": "sent-miyazawa-rain-poem-5",
+      "english": "During his life, he sold very few books and was almost unknown.",
+      "japanese": "生きている間、彼の本はほとんど売れず、彼はほぼ無名の存在でした。",
+      "additionalInfoEn": "He even paid to publish his first poetry collection, Spring and Asura, in 1924.",
+      "additionalInfoJa": "彼は1924年、最初の詩集『春と修羅』を自費で出版したほどでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "During",
+          "pos": "前置詞",
+          "meaningJa": "〜の間に"
+        },
+        {
+          "word": "sold",
+          "pos": "動詞",
+          "meaningJa": "売った（sellの過去形）"
+        },
+        {
+          "word": "unknown",
+          "pos": "形容詞",
+          "meaningJa": "無名の、知られていない"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "very few",
+        "ja": "ほとんど〜ない"
+      },
+      "explanationJa": "「few」は「ほとんどない」、「a few」は「少しある」。「a」の有無で意味が変わるので注意しましょう。"
+    }
+  ]
+}

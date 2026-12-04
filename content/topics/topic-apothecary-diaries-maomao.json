@@ -1,0 +1,167 @@
+{
+  "id": "topic-apothecary-diaries-maomao",
+  "categoryId": "manga",
+  "titleEn": "The Apothecary Diaries: A Mystery Solved With Medicine",
+  "titleJa": "薬屋のひとりごと、薬の知識で謎を解く少女",
+  "subtitleJa": "後宮に売られた薬師の少女が、毒と薬の知識で事件を解き明かします。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-11-03",
+  "sentences": [
+    {
+      "id": "sent-apothecary-diaries-maomao-1",
+      "english": "The Apothecary Diaries began as a web novel by Natsu Hyuuga.",
+      "japanese": "『薬屋のひとりごと』は、日向夏さんのウェブ小説として始まりました。",
+      "additionalInfoEn": "It later became a series of light novels, two manga versions, and an anime.",
+      "additionalInfoJa": "その後、ライトノベルのシリーズ、2つの漫画版、そしてアニメになりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "web",
+          "pos": "名詞",
+          "meaningJa": "ウェブ、インターネット"
+        },
+        {
+          "word": "novel",
+          "pos": "名詞",
+          "meaningJa": "小説"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began as ~",
+        "ja": "〜として始まった"
+      },
+      "explanationJa": "「begin as ~」で「〜として始まる」。物事の出発点を説明するときに便利です。"
+    },
+    {
+      "id": "sent-apothecary-diaries-maomao-2",
+      "english": "Surprisingly, two different publishers have run separate manga versions at the same time.",
+      "japanese": "驚くことに、2つの異なる出版社が、別々の漫画版を同時に連載してきました。",
+      "additionalInfoEn": "Each version has its own artist, so fans can compare two styles of the same story.",
+      "additionalInfoJa": "それぞれに違う漫画家がいるので、ファンは同じ物語の2つの絵柄を比べられます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "publishers",
+          "pos": "名詞",
+          "meaningJa": "出版社"
+        },
+        {
+          "word": "separate",
+          "pos": "形容詞",
+          "meaningJa": "別々の"
+        },
+        {
+          "word": "versions",
+          "pos": "名詞",
+          "meaningJa": "版、バージョン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at the same time",
+        "ja": "同時に"
+      },
+      "explanationJa": "「at the same time」は「同時に」。「一方で」という意味でも使われます。"
+    },
+    {
+      "id": "sent-apothecary-diaries-maomao-3",
+      "english": "The heroine, Maomao, is a young apothecary in an empire inspired by ancient China.",
+      "japanese": "ヒロインの猫猫（マオマオ）は、古代中国をモデルにした帝国に暮らす若い薬師です。",
+      "additionalInfoEn": "She is kidnapped and sold to work as a maid in the emperor's inner palace.",
+      "additionalInfoJa": "彼女はさらわれ、皇帝の後宮で下働きの侍女として働くことになります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "apothecary",
+          "pos": "名詞",
+          "meaningJa": "薬師、薬剤師"
+        },
+        {
+          "word": "empire",
+          "pos": "名詞",
+          "meaningJa": "帝国"
+        },
+        {
+          "word": "inspired",
+          "pos": "動詞",
+          "meaningJa": "着想を得た"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "inspired by ~",
+        "ja": "〜に着想を得た"
+      },
+      "explanationJa": "「inspired by ~」は「〜から着想を得た・〜をモデルにした」。作品紹介によく使います。"
+    },
+    {
+      "id": "sent-apothecary-diaries-maomao-4",
+      "english": "Using her knowledge of medicine and poison, she quietly solves mysteries in the palace.",
+      "japanese": "薬と毒の知識を使い、彼女は宮廷の謎を静かに解いていきます。",
+      "additionalInfoEn": "A beautiful official named Jinshi notices her talent and keeps giving her new cases.",
+      "additionalInfoJa": "壬氏（ジンシ）という美しい宦官が彼女の才能に気づき、次々と新しい事件を持ちこみます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "knowledge",
+          "pos": "名詞",
+          "meaningJa": "知識"
+        },
+        {
+          "word": "poison",
+          "pos": "名詞",
+          "meaningJa": "毒"
+        },
+        {
+          "word": "solves",
+          "pos": "動詞",
+          "meaningJa": "解決する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "solve mysteries",
+        "ja": "謎を解く"
+      },
+      "explanationJa": "文頭の「Using ~,」は分詞構文で「〜を使って」。動作の方法をスマートに表せます。"
+    },
+    {
+      "id": "sent-apothecary-diaries-maomao-5",
+      "english": "Oddly, Maomao loves poison so much that she tests it on her own arm.",
+      "japanese": "おかしなことに、猫猫は毒が大好きすぎて、自分の腕で毒を試してしまいます。",
+      "additionalInfoEn": "The Japanese title, 「薬屋のひとりごと」, means \"The Apothecary's Monologue.\"",
+      "additionalInfoJa": "日本語のタイトル「薬屋のひとりごと」は、「薬屋の独り言」という意味です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Oddly",
+          "pos": "副詞",
+          "meaningJa": "奇妙なことに"
+        },
+        {
+          "word": "tests",
+          "pos": "動詞",
+          "meaningJa": "試す"
+        },
+        {
+          "word": "arm",
+          "pos": "名詞",
+          "meaningJa": "腕"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "so much that ~",
+        "ja": "あまりに〜なので…"
+      },
+      "explanationJa": "「so much that + 文」で「とても〜なので…」。好きの度合いが極端なことを表せます。"
+    }
+  ]
+}

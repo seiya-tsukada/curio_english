@@ -1,0 +1,167 @@
+{
+  "id": "topic-cricket-hat-trick",
+  "categoryId": "sports",
+  "titleEn": "Where \"Hat Trick\" Comes From",
+  "titleJa": "「ハットトリック」の意外な由来",
+  "subtitleJa": "3点取ると「帽子」？ 言葉のルーツはクリケットにありました。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-21",
+  "sentences": [
+    {
+      "id": "sent-cricket-hat-trick-1",
+      "english": "In soccer, scoring three goals in one game is called a hat trick.",
+      "japanese": "サッカーでは、1試合で3ゴールを決めることを「ハットトリック」と呼びます。",
+      "additionalInfoEn": "The term is also used in ice hockey, rugby, and many other sports.",
+      "additionalInfoJa": "この言葉は、アイスホッケーやラグビーなど、多くのスポーツでも使われます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "scoring",
+          "pos": "動詞",
+          "meaningJa": "得点すること"
+        },
+        {
+          "word": "goals",
+          "pos": "名詞",
+          "meaningJa": "ゴール、得点"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "呼ばれる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is called",
+        "ja": "〜と呼ばれる"
+      },
+      "explanationJa": "「scoring three goals」のように、動詞の -ing 形は「〜すること」として主語になれます。"
+    },
+    {
+      "id": "sent-cricket-hat-trick-2",
+      "english": "But the phrase actually comes from cricket, not soccer.",
+      "japanese": "でも実はこの言葉は、サッカーではなくクリケットから来ています。",
+      "additionalInfoEn": "In cricket, a bowler makes a hat trick by getting three batters out with three balls in a row.",
+      "additionalInfoJa": "クリケットでは、投手が3球連続で3人の打者をアウトにするとハットトリックになります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "phrase",
+          "pos": "名詞",
+          "meaningJa": "言い回し、フレーズ"
+        },
+        {
+          "word": "actually",
+          "pos": "副詞",
+          "meaningJa": "実は"
+        },
+        {
+          "word": "comes from",
+          "pos": "句動詞",
+          "meaningJa": "〜から来ている"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from",
+        "ja": "〜に由来する"
+      },
+      "explanationJa": "「A, not B」で「BではなくA」。短く対比できる便利な形です。"
+    },
+    {
+      "id": "sent-cricket-hat-trick-3",
+      "english": "In 1858, an English bowler named H. H. Stephenson did exactly that.",
+      "japanese": "1858年、H・H・スティーブンソンというイギリスの投手が、まさにそれを成し遂げました。",
+      "additionalInfoEn": "Taking three wickets with three balls in a row was, and still is, very rare.",
+      "additionalInfoJa": "3球連続で3つのウィケットを取るのは、当時も今もとても珍しいことです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "English",
+          "pos": "形容詞",
+          "meaningJa": "イングランドの"
+        },
+        {
+          "word": "bowler",
+          "pos": "名詞",
+          "meaningJa": "（クリケットの）投手"
+        },
+        {
+          "word": "exactly",
+          "pos": "副詞",
+          "meaningJa": "まさに、ちょうど"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "did exactly that",
+        "ja": "まさにそれをやった"
+      },
+      "explanationJa": "「exactly」は「正確に」のほか、「まさに」と強調する働きもあります。"
+    },
+    {
+      "id": "sent-cricket-hat-trick-4",
+      "english": "Fans collected money and gave him a new hat as a prize.",
+      "japanese": "ファンがお金を集めて、ご褒美として彼に新しい帽子を贈りました。",
+      "additionalInfoEn": "The hat was a fun way to celebrate such an amazing achievement.",
+      "additionalInfoJa": "帽子は、そんなすごい偉業を祝う楽しい方法でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "collected",
+          "pos": "動詞",
+          "meaningJa": "集めた"
+        },
+        {
+          "word": "hat",
+          "pos": "名詞",
+          "meaningJa": "帽子"
+        },
+        {
+          "word": "prize",
+          "pos": "名詞",
+          "meaningJa": "賞品、ご褒美"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as a prize",
+        "ja": "賞品として"
+      },
+      "explanationJa": "「as + 名詞」で「〜として」。役割や立場を表すときに使います。"
+    },
+    {
+      "id": "sent-cricket-hat-trick-5",
+      "english": "Today, people even use \"hat trick\" for three successes of any kind.",
+      "japanese": "今では、どんな分野でも3回の成功を「ハットトリック」と呼ぶことがあります。",
+      "additionalInfoEn": "For example, winning a title three years in a row can be called a hat trick.",
+      "additionalInfoJa": "たとえば、3年連続でタイトルを取ることもハットトリックと呼ばれます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "even",
+          "pos": "副詞",
+          "meaningJa": "〜さえ、〜まで"
+        },
+        {
+          "word": "successes",
+          "pos": "名詞",
+          "meaningJa": "成功（複数形）"
+        },
+        {
+          "word": "kind",
+          "pos": "名詞",
+          "meaningJa": "種類"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "of any kind",
+        "ja": "どんな種類の〜でも"
+      },
+      "explanationJa": "「in a row」は「連続で」。「three days in a row（3日連続）」のように使えます。"
+    }
+  ]
+}

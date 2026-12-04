@@ -1,0 +1,167 @@
+{
+  "id": "topic-gehrig-luckiest-man",
+  "categoryId": "famous-quotes",
+  "titleEn": "Lou Gehrig, \"The Luckiest Man\"",
+  "titleJa": "ルー・ゲーリッグ「私は世界一の幸せ者です」",
+  "subtitleJa": "病に倒れた鉄人が、引退の日にファンへ贈った感謝の言葉。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-04",
+  "sentences": [
+    {
+      "id": "sent-gehrig-luckiest-man-1",
+      "english": "Lou Gehrig was a star first baseman for the New York Yankees.",
+      "japanese": "ルー・ゲーリッグは、ニューヨーク・ヤンキースのスター一塁手でした。",
+      "additionalInfoEn": "He batted alongside Babe Ruth in one of baseball's most powerful lineups.",
+      "additionalInfoJa": "彼は、野球史上屈指の強力打線でベーブ・ルースと並んで打席に立ちました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "star",
+          "pos": "名詞",
+          "meaningJa": "スター"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "一番目の"
+        },
+        {
+          "word": "baseman",
+          "pos": "名詞",
+          "meaningJa": "（野球の）塁手"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "first baseman",
+        "ja": "一塁手"
+      },
+      "explanationJa": "野球の「一塁手」は「first baseman」。「second baseman」なら二塁手です。"
+    },
+    {
+      "id": "sent-gehrig-luckiest-man-2",
+      "english": "He played in 2,130 games in a row, earning the nickname \"the Iron Horse.\"",
+      "japanese": "彼は2130試合連続で出場し、「鉄の馬（アイアン・ホース）」というあだ名をつけられました。",
+      "additionalInfoEn": "His record lasted 56 years, until Cal Ripken Jr. broke it in 1995.",
+      "additionalInfoJa": "その記録は、1995年にカル・リプケン・ジュニアが破るまで56年間続きました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "played",
+          "pos": "動詞",
+          "meaningJa": "出場した、プレーした"
+        },
+        {
+          "word": "row",
+          "pos": "名詞",
+          "meaningJa": "列、連続"
+        },
+        {
+          "word": "nickname",
+          "pos": "名詞",
+          "meaningJa": "あだ名"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in a row",
+        "ja": "連続で"
+      },
+      "explanationJa": "「in a row」で「連続して」。「three days in a row（3日連続）」のように使えます。"
+    },
+    {
+      "id": "sent-gehrig-luckiest-man-3",
+      "english": "In 1939, he had to retire because of a rare and serious disease.",
+      "japanese": "1939年、彼はまれで重い病気のために引退しなければなりませんでした。",
+      "additionalInfoEn": "The illness, ALS, is still often called \"Lou Gehrig's disease\" in the US.",
+      "additionalInfoJa": "その病気ALSは、アメリカでは今も「ルー・ゲーリッグ病」とよく呼ばれています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "retire",
+          "pos": "動詞",
+          "meaningJa": "引退する"
+        },
+        {
+          "word": "rare",
+          "pos": "形容詞",
+          "meaningJa": "まれな"
+        },
+        {
+          "word": "disease",
+          "pos": "名詞",
+          "meaningJa": "病気"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "because of ~",
+        "ja": "〜のために、〜が原因で"
+      },
+      "explanationJa": "「because of + 名詞」で「〜が原因で」。後ろに文が来るときは「because」だけを使います。"
+    },
+    {
+      "id": "sent-gehrig-luckiest-man-4",
+      "english": "At Yankee Stadium, he told fans he was \"the luckiest man on the face of the earth.\"",
+      "japanese": "ヤンキー・スタジアムで、彼はファンに自分は「この地球上で最も幸運な男」だと語りました。",
+      "additionalInfoEn": "He gave the speech on July 4, 1939, in front of more than 60,000 people.",
+      "additionalInfoJa": "彼は1939年7月4日、6万人を超える観客の前でこのスピーチをしました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Stadium",
+          "pos": "名詞",
+          "meaningJa": "スタジアム、球場"
+        },
+        {
+          "word": "fans",
+          "pos": "名詞",
+          "meaningJa": "ファン（複数形）"
+        },
+        {
+          "word": "luckiest",
+          "pos": "形容詞",
+          "meaningJa": "最も幸運な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "on the face of the earth",
+        "ja": "この地球上で"
+      },
+      "explanationJa": "「on the face of the earth」は「この世で、地球上で」という強調の決まり文句です。"
+    },
+    {
+      "id": "sent-gehrig-luckiest-man-5",
+      "english": "Instead of complaining, he thanked his family, teammates, and fans.",
+      "japanese": "彼は不満を言う代わりに、家族やチームメイト、ファンに感謝しました。",
+      "additionalInfoEn": "That same year, the Yankees retired his number 4, the first retired number in baseball history.",
+      "additionalInfoJa": "同じ年、ヤンキースは彼の背番号4を永久欠番にしました。野球史上初の永久欠番でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "complaining",
+          "pos": "動詞",
+          "meaningJa": "不満を言うこと"
+        },
+        {
+          "word": "thanked",
+          "pos": "動詞",
+          "meaningJa": "感謝した"
+        },
+        {
+          "word": "teammates",
+          "pos": "名詞",
+          "meaningJa": "チームメイト（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Instead of ~ing",
+        "ja": "〜する代わりに"
+      },
+      "explanationJa": "「Instead of + 動詞ing」で「〜する代わりに」。前置詞の後ろなのでing形にします。"
+    }
+  ]
+}

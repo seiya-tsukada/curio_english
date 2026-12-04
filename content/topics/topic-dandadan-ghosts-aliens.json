@@ -1,0 +1,167 @@
+{
+  "id": "topic-dandadan-ghosts-aliens",
+  "categoryId": "manga",
+  "titleEn": "Dandadan: Ghosts vs. Aliens",
+  "titleJa": "ダンダダン、幽霊派と宇宙人派のケンカから始まる物語",
+  "subtitleJa": "幽霊を信じる少女と宇宙人を信じる少年の、ぶっ飛んだ青春オカルト漫画。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-02",
+  "sentences": [
+    {
+      "id": "sent-dandadan-ghosts-aliens-1",
+      "english": "Dandadan is a manga by Yukinobu Tatsu that started on Shonen Jump+ in 2021.",
+      "japanese": "『ダンダダン』は、2021年に「少年ジャンプ+」で始まった龍幸伸さんの漫画です。",
+      "additionalInfoEn": "Before this hit, Tatsu worked as an assistant for the creator of Chainsaw Man.",
+      "additionalInfoJa": "このヒット作の前、龍さんは『チェンソーマン』の作者のアシスタントをしていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "started on ~",
+        "ja": "〜で始まった"
+      },
+      "explanationJa": "アプリやウェブ上の連載は「on + サービス名」で表すのが自然です。"
+    },
+    {
+      "id": "sent-dandadan-ghosts-aliens-2",
+      "english": "Momo believes in ghosts, while her classmate Okarun believes in aliens.",
+      "japanese": "モモは幽霊を信じていますが、同級生のオカルンは宇宙人を信じています。",
+      "additionalInfoEn": "Okarun's real name is Ken Takakura, the same as a famous actor Momo loves.",
+      "additionalInfoJa": "オカルンの本名は高倉健で、モモが大好きな有名俳優と同じ名前です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "believes in",
+          "pos": "句動詞",
+          "meaningJa": "〜の存在を信じる"
+        },
+        {
+          "word": "ghosts",
+          "pos": "名詞",
+          "meaningJa": "幽霊"
+        },
+        {
+          "word": "aliens",
+          "pos": "名詞",
+          "meaningJa": "宇宙人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "believe in ~",
+        "ja": "〜の存在を信じる"
+      },
+      "explanationJa": "「believe in ~」は「〜の存在を信じる」。believe ~ だと「（言葉を）信じる」になります。"
+    },
+    {
+      "id": "sent-dandadan-ghosts-aliens-3",
+      "english": "To prove each other wrong, they visit a haunted tunnel and an alien hot spot.",
+      "japanese": "お互いが間違っていると証明するため、二人は心霊トンネルと宇宙人の目撃スポットを訪れます。",
+      "additionalInfoEn": "Shockingly, they discover that both ghosts and aliens are real.",
+      "additionalInfoJa": "衝撃的なことに、幽霊も宇宙人も本当にいることがわかってしまいます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "prove",
+          "pos": "動詞",
+          "meaningJa": "証明する"
+        },
+        {
+          "word": "haunted",
+          "pos": "形容詞",
+          "meaningJa": "幽霊の出る"
+        },
+        {
+          "word": "tunnel",
+          "pos": "名詞",
+          "meaningJa": "トンネル"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "prove ~ wrong",
+        "ja": "〜が間違っていると証明する"
+      },
+      "explanationJa": "「prove + 人 + wrong」で「人が間違っていると証明する」。会話でもよく使います。"
+    },
+    {
+      "id": "sent-dandadan-ghosts-aliens-4",
+      "english": "One early enemy is Turbo Granny, a figure from a real Japanese urban legend.",
+      "japanese": "序盤の敵の一人は、実際の日本の都市伝説から生まれた「ターボババア」です。",
+      "additionalInfoEn": "In the legend, an old woman runs alongside cars on the highway at incredible speed.",
+      "additionalInfoJa": "その伝説では、おばあさんが高速道路で信じられない速さで車と並んで走るといいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "early",
+          "pos": "形容詞",
+          "meaningJa": "初期の、序盤の"
+        },
+        {
+          "word": "enemy",
+          "pos": "名詞",
+          "meaningJa": "敵"
+        },
+        {
+          "word": "urban legend",
+          "pos": "名詞",
+          "meaningJa": "都市伝説"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "an urban legend",
+        "ja": "都市伝説"
+      },
+      "explanationJa": "「urban」は「都市の」。urban legend で「都市伝説」というそのままの意味になります。"
+    },
+    {
+      "id": "sent-dandadan-ghosts-aliens-5",
+      "english": "Its wild action and sweet romance became even more popular with the 2024 anime.",
+      "japanese": "その激しいアクションと甘いラブストーリーは、2024年のアニメでさらに人気になりました。",
+      "additionalInfoEn": "The anime was made by Science SARU, a studio known for its unique, energetic style.",
+      "additionalInfoJa": "アニメは、個性的でエネルギッシュな作風で知られるサイエンスSARUが制作しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "wild",
+          "pos": "形容詞",
+          "meaningJa": "激しい、とんでもない"
+        },
+        {
+          "word": "romance",
+          "pos": "名詞",
+          "meaningJa": "恋愛、ロマンス"
+        },
+        {
+          "word": "popular",
+          "pos": "形容詞",
+          "meaningJa": "人気のある"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "even more popular",
+        "ja": "さらに人気に"
+      },
+      "explanationJa": "「even + 比較級」で「さらに〜」。比較の気持ちを強めるときに使います。"
+    }
+  ]
+}

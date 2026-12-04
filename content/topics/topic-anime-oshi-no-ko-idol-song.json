@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-oshi-no-ko-idol-song",
+  "categoryId": "anime",
+  "titleEn": "\"Idol\": The Anime Song That Topped a Global Chart",
+  "titleJa": "YOASOBI「アイドル」世界チャートを制したアニメソング",
+  "subtitleJa": "アニメ『【推しの子】』の主題歌が、日本語の曲として新しい記録を作った。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-12",
+  "sentences": [
+    {
+      "id": "sent-anime-oshi-no-ko-idol-song-1",
+      "english": "Oshi no Ko is a 2023 anime about the bright and dark sides of show business.",
+      "japanese": "「【推しの子】」は、芸能界の光と影を描いた2023年のアニメです。",
+      "additionalInfoEn": "It was made by the studio Doga Kobo, and its first episode was about 90 minutes long.",
+      "additionalInfoJa": "動画工房が制作し、第1話は約90分という長さでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "bright",
+          "pos": "形容詞",
+          "meaningJa": "明るい"
+        },
+        {
+          "word": "sides",
+          "pos": "名詞",
+          "meaningJa": "側面"
+        },
+        {
+          "word": "show business",
+          "pos": "名詞",
+          "meaningJa": "芸能界"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the bright and dark sides of ~",
+        "ja": "〜の光と影"
+      },
+      "explanationJa": "「side」は「側、面」。「bright side（明るい面）」「dark side（暗い面）」のように使います。"
+    },
+    {
+      "id": "sent-anime-oshi-no-ko-idol-song-2",
+      "english": "Its opening song, \"Idol,\" was written and performed by the duo YOASOBI.",
+      "japanese": "オープニング曲「アイドル」は、YOASOBIが作詞作曲し歌いました。",
+      "additionalInfoEn": "YOASOBI is known for creating songs based on short stories.",
+      "additionalInfoJa": "YOASOBIは、短い小説をもとに曲を作ることで知られています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "written",
+          "pos": "動詞",
+          "meaningJa": "書かれた"
+        },
+        {
+          "word": "performed",
+          "pos": "動詞",
+          "meaningJa": "演奏された"
+        },
+        {
+          "word": "duo",
+          "pos": "名詞",
+          "meaningJa": "2人組"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "written and performed by ~",
+        "ja": "〜が作って歌った"
+      },
+      "explanationJa": "受け身は「by + 人」で誰がしたかを示します。動詞を and で2つ並べることもできます。"
+    },
+    {
+      "id": "sent-anime-oshi-no-ko-idol-song-3",
+      "english": "\"Idol\" was based on a short story by Aka Akasaka, the creator of Oshi no Ko.",
+      "japanese": "「アイドル」は、「【推しの子】」の原作者・赤坂アカさんが書いた短編小説をもとにしています。",
+      "additionalInfoEn": "The story is titled \"45510,\" and it was written especially for the song.",
+      "additionalInfoJa": "その小説のタイトルは「45510」で、この曲のために特別に書かれました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "based on",
+          "pos": "句動詞",
+          "meaningJa": "〜にもとづいた"
+        },
+        {
+          "word": "creator",
+          "pos": "名詞",
+          "meaningJa": "生みの親、作者"
+        },
+        {
+          "word": "story",
+          "pos": "名詞",
+          "meaningJa": "物語"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be based on ~",
+        "ja": "〜にもとづいている"
+      },
+      "explanationJa": "「be based on 〜」は「〜をもとにしている」。映画や歌の原作を説明するときの定番です。"
+    },
+    {
+      "id": "sent-anime-oshi-no-ko-idol-song-4",
+      "english": "In 2023, it topped Billboard's Global Excl. US chart, a first for a Japanese-language song.",
+      "japanese": "2023年、この曲はビルボードの「Global Excl. US」チャートで1位になりました。日本語の曲では初めてのことです。",
+      "additionalInfoEn": "It also stayed at number one on Japan's Billboard Hot 100 for many weeks.",
+      "additionalInfoJa": "日本のビルボード・ホット100でも、何週にもわたって1位を守りました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "topped",
+          "pos": "動詞",
+          "meaningJa": "1位になった"
+        },
+        {
+          "word": "chart",
+          "pos": "名詞",
+          "meaningJa": "ヒットチャート"
+        },
+        {
+          "word": "first",
+          "pos": "名詞",
+          "meaningJa": "初めてのこと"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a first for ~",
+        "ja": "〜として初めてのこと"
+      },
+      "explanationJa": "「top」は動詞で「〜の首位に立つ」という意味。「topped the chart」で「チャート1位になった」です。"
+    },
+    {
+      "id": "sent-anime-oshi-no-ko-idol-song-5",
+      "english": "Its fast, complex melody also became a popular challenge for singers online.",
+      "japanese": "その速くて複雑なメロディーは、ネット上で歌い手たちの人気チャレンジにもなりました。",
+      "additionalInfoEn": "Many people posted cover videos to show off how well they could sing it.",
+      "additionalInfoJa": "多くの人が、どれだけ上手に歌えるかを見せる「歌ってみた」動画を投稿しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "complex",
+          "pos": "形容詞",
+          "meaningJa": "複雑な"
+        },
+        {
+          "word": "melody",
+          "pos": "名詞",
+          "meaningJa": "メロディー"
+        },
+        {
+          "word": "challenge",
+          "pos": "名詞",
+          "meaningJa": "挑戦"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a popular challenge",
+        "ja": "人気のチャレンジ"
+      },
+      "explanationJa": "「challenge」は名詞で「挑戦、腕だめし」。SNSの「〇〇チャレンジ」もこの意味です。"
+    }
+  ]
+}

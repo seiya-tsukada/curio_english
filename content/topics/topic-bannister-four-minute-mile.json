@@ -1,0 +1,167 @@
+{
+  "id": "topic-bannister-four-minute-mile",
+  "categoryId": "sports",
+  "titleEn": "Breaking the Four-Minute Mile",
+  "titleJa": "「1マイル4分の壁」が破られた日",
+  "subtitleJa": "不可能と言われた記録が破られると、何が起きたのでしょう。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-20",
+  "sentences": [
+    {
+      "id": "sent-bannister-four-minute-mile-1",
+      "english": "For years, many believed running a mile in under four minutes was impossible.",
+      "japanese": "長年、多くの人が1マイルを4分以内で走るのは不可能だと信じていました。",
+      "additionalInfoEn": "A mile is about 1,609 meters, roughly four laps of a standard track.",
+      "additionalInfoJa": "1マイルは約1609メートルで、標準的なトラックのおよそ4周分です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "believed",
+          "pos": "動詞",
+          "meaningJa": "信じていた"
+        },
+        {
+          "word": "under",
+          "pos": "前置詞",
+          "meaningJa": "〜未満で"
+        },
+        {
+          "word": "impossible",
+          "pos": "形容詞",
+          "meaningJa": "不可能な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in under four minutes",
+        "ja": "4分を切って"
+      },
+      "explanationJa": "「in under + 時間」で「〜を切るタイムで」。記録の話でよく使います。"
+    },
+    {
+      "id": "sent-bannister-four-minute-mile-2",
+      "english": "On May 6, 1954, a British medical student named Roger Bannister tried anyway.",
+      "japanese": "1954年5月6日、ロジャー・バニスターというイギリスの医学生が、それでも挑みました。",
+      "additionalInfoEn": "He fit his training around his busy hospital and university schedule.",
+      "additionalInfoJa": "彼は病院と大学の忙しい予定の合間をぬってトレーニングしていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "British",
+          "pos": "形容詞",
+          "meaningJa": "イギリスの"
+        },
+        {
+          "word": "medical",
+          "pos": "形容詞",
+          "meaningJa": "医学の"
+        },
+        {
+          "word": "anyway",
+          "pos": "副詞",
+          "meaningJa": "それでも、とにかく"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "tried anyway",
+        "ja": "それでも挑戦した"
+      },
+      "explanationJa": "文末の「anyway」は「（困難があっても）それでも」という気持ちを表します。"
+    },
+    {
+      "id": "sent-bannister-four-minute-mile-3",
+      "english": "With help from two pacemakers, he finished in 3 minutes 59.4 seconds.",
+      "japanese": "2人のペースメーカーの助けを借りて、彼は3分59秒4でゴールしました。",
+      "additionalInfoEn": "His friends Chris Brasher and Chris Chataway took turns setting the pace.",
+      "additionalInfoJa": "友人のクリス・ブラッシャーとクリス・チャタウェイが、交代でペースを作りました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "help",
+          "pos": "名詞",
+          "meaningJa": "助け"
+        },
+        {
+          "word": "pacemakers",
+          "pos": "名詞",
+          "meaningJa": "ペースメーカー（先導役）"
+        },
+        {
+          "word": "finished",
+          "pos": "動詞",
+          "meaningJa": "ゴールした、終えた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "With help from",
+        "ja": "〜の助けを借りて"
+      },
+      "explanationJa": "「with help from + 人」で「〜の助けを得て」。感謝を伝える場面でも使えます。"
+    },
+    {
+      "id": "sent-bannister-four-minute-mile-4",
+      "english": "Amazingly, his record lasted only 46 days before someone beat it.",
+      "japanese": "驚いたことに、彼の記録はたった46日で破られました。",
+      "additionalInfoEn": "Australian runner John Landy ran 3 minutes 58.0 seconds in Finland.",
+      "additionalInfoJa": "オーストラリアのジョン・ランディが、フィンランドで3分58秒0を記録したのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Amazingly",
+          "pos": "副詞",
+          "meaningJa": "驚いたことに"
+        },
+        {
+          "word": "record",
+          "pos": "名詞",
+          "meaningJa": "記録"
+        },
+        {
+          "word": "beat",
+          "pos": "動詞",
+          "meaningJa": "破った、打ち負かした"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "lasted only 46 days",
+        "ja": "わずか46日しか続かなかった"
+      },
+      "explanationJa": "文頭の「Amazingly,」は、話し手の驚きを文全体にかけるコメントの副詞です。"
+    },
+    {
+      "id": "sent-bannister-four-minute-mile-5",
+      "english": "Since then, more than a thousand runners have broken the four-minute barrier.",
+      "japanese": "それ以来、1000人以上のランナーが4分の壁を破ってきました。",
+      "additionalInfoEn": "Bannister himself went on to become a respected doctor of the brain and nerves.",
+      "additionalInfoJa": "バニスター自身は、その後、尊敬される神経科の医師になりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Since then",
+          "pos": "副詞句",
+          "meaningJa": "それ以来"
+        },
+        {
+          "word": "broken",
+          "pos": "動詞",
+          "meaningJa": "破った（breakの過去分詞）"
+        },
+        {
+          "word": "barrier",
+          "pos": "名詞",
+          "meaningJa": "壁、障壁"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Since then",
+        "ja": "それ以来"
+      },
+      "explanationJa": "「Since then」は現在完了（have + 過去分詞）と相性が良く、「それ以来ずっと」を表します。"
+    }
+  ]
+}

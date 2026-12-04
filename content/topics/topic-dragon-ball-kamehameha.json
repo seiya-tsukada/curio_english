@@ -1,0 +1,167 @@
+{
+  "id": "topic-dragon-ball-kamehameha",
+  "categoryId": "manga",
+  "titleEn": "Dragon Ball: The Shout \"Kamehameha!\"",
+  "titleJa": "ドラゴンボール「かめはめ波!」",
+  "subtitleJa": "世界中の子どもがまねした必殺技の名前には、意外なルーツがありました。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-18",
+  "sentences": [
+    {
+      "id": "sent-dragon-ball-kamehameha-1",
+      "english": "Dragon Ball is a manga by Akira Toriyama that began in 1984.",
+      "japanese": "『ドラゴンボール』は、1984年に始まった鳥山明さんの漫画です。",
+      "additionalInfoEn": "Toriyama was also famous for Dr. Slump and the character designs of Dragon Quest.",
+      "additionalInfoJa": "鳥山さんは『Dr.スランプ』や、「ドラゴンクエスト」のキャラクターデザインでも有名でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった（beginの過去形）"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began in 1984",
+        "ja": "1984年に始まった"
+      },
+      "explanationJa": "年の前には in を使います。「in 1984」で「1984年に」です。"
+    },
+    {
+      "id": "sent-dragon-ball-kamehameha-2",
+      "english": "Its most famous shout is \"Kamehameha!\" when a hero fires a beam of energy.",
+      "japanese": "最も有名な叫び声は、ヒーローがエネルギーの光線を放つときの「かめはめ波!」です。",
+      "additionalInfoEn": "Fans all over the world copy the pose with their hands together at their side.",
+      "additionalInfoJa": "世界中のファンが、両手を体の横で合わせるあのポーズをまねしています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "shout",
+          "pos": "名詞",
+          "meaningJa": "叫び声"
+        },
+        {
+          "word": "fires",
+          "pos": "動詞",
+          "meaningJa": "発射する、撃つ"
+        },
+        {
+          "word": "energy",
+          "pos": "名詞",
+          "meaningJa": "エネルギー"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a beam of energy",
+        "ja": "エネルギーの光線"
+      },
+      "explanationJa": "「a beam of ~」で「〜の光線」。a beam of light（一筋の光）のようにも使います。"
+    },
+    {
+      "id": "sent-dragon-ball-kamehameha-3",
+      "english": "The name comes from Kamehameha, a famous king of Hawaii.",
+      "japanese": "この名前は、ハワイの有名な王様カメハメハから来ています。",
+      "additionalInfoEn": "Toriyama said his wife suggested the name when he was looking for a good one.",
+      "additionalInfoJa": "鳥山さんは、良い名前を探していたときに奥さんが提案してくれたと語っています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "name",
+          "pos": "名詞",
+          "meaningJa": "名前"
+        },
+        {
+          "word": "comes from",
+          "pos": "句動詞",
+          "meaningJa": "〜に由来する"
+        },
+        {
+          "word": "king",
+          "pos": "名詞",
+          "meaningJa": "王様"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from ~",
+        "ja": "〜に由来する"
+      },
+      "explanationJa": "「come from」は出身だけでなく、言葉や名前の「由来」を言うときにも使えます。"
+    },
+    {
+      "id": "sent-dragon-ball-kamehameha-4",
+      "english": "In the story, an old master spent fifty years learning the move.",
+      "japanese": "物語の中では、年老いた師匠がこの技を身につけるのに50年かけました。",
+      "additionalInfoEn": "The master is Master Roshi, also called the Turtle Hermit, or Kame-sennin in Japanese.",
+      "additionalInfoJa": "その師匠は亀仙人で、英語では「Master Roshi」や「Turtle Hermit」と呼ばれます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "master",
+          "pos": "名詞",
+          "meaningJa": "師匠、達人"
+        },
+        {
+          "word": "spent",
+          "pos": "動詞",
+          "meaningJa": "（時間を）費やした"
+        },
+        {
+          "word": "move",
+          "pos": "名詞",
+          "meaningJa": "技"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "spent fifty years learning",
+        "ja": "50年かけて身につけた"
+      },
+      "explanationJa": "「spend + 時間 + 〜ing」で「〜するのに時間を使う」という意味になります。"
+    },
+    {
+      "id": "sent-dragon-ball-kamehameha-5",
+      "english": "But young Goku copies it right away and blows up a car!",
+      "japanese": "ところが幼い悟空は、すぐにそれをまねして車を吹き飛ばしてしまいます！",
+      "additionalInfoEn": "This funny scene shows how special Goku's talent is from the very beginning.",
+      "additionalInfoJa": "このおもしろい場面は、悟空の才能が最初からどれほど特別かを示しています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "copies",
+          "pos": "動詞",
+          "meaningJa": "まねする"
+        },
+        {
+          "word": "right away",
+          "pos": "副詞",
+          "meaningJa": "すぐに"
+        },
+        {
+          "word": "blows up",
+          "pos": "句動詞",
+          "meaningJa": "爆破する、吹き飛ばす"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "right away",
+        "ja": "すぐに"
+      },
+      "explanationJa": "「right away」は「今すぐ・ただちに」。会話でもよく使う便利な表現です。"
+    }
+  ]
+}

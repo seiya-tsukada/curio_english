@@ -1,0 +1,167 @@
+{
+  "id": "topic-ashita-no-joe-white-ash",
+  "categoryId": "manga",
+  "titleEn": "Ashita no Joe: Burning Down to White Ash",
+  "titleJa": "あしたのジョー「真っ白な灰」になるまで",
+  "subtitleJa": "燃え尽きるまで闘うことを選んだボクサーと、伝説のラストシーン。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-09-01",
+  "sentences": [
+    {
+      "id": "sent-ashita-no-joe-white-ash-1",
+      "english": "Ashita no Joe is a boxing manga that ran from 1968 to 1973.",
+      "japanese": "『あしたのジョー』は、1968年から1973年まで連載されたボクシング漫画です。",
+      "additionalInfoEn": "The story was written by Asao Takamori and drawn by Tetsuya Chiba.",
+      "additionalInfoJa": "原作は高森朝雄さん、作画はちばてつやさんが担当しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "boxing",
+          "pos": "名詞",
+          "meaningJa": "ボクシング"
+        },
+        {
+          "word": "ran",
+          "pos": "動詞",
+          "meaningJa": "連載された"
+        },
+        {
+          "word": "from",
+          "pos": "前置詞",
+          "meaningJa": "〜から"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "from 1968 to 1973",
+        "ja": "1968年から1973年まで"
+      },
+      "explanationJa": "「from A to B」で「AからBまで」。期間や距離を言うときの基本の形です。"
+    },
+    {
+      "id": "sent-ashita-no-joe-white-ash-2",
+      "english": "Its hero, Joe Yabuki, is a wild young drifter who discovers boxing in a poor Tokyo neighborhood.",
+      "japanese": "主人公の矢吹丈は、東京の貧しい下町でボクシングと出会う、荒っぽい流れ者の若者です。",
+      "additionalInfoEn": "A former boxer named Danpei Tange sees his talent and decides to train him.",
+      "additionalInfoJa": "元ボクサーの丹下段平が彼の才能を見抜き、鍛えることを決めます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "drifter",
+          "pos": "名詞",
+          "meaningJa": "流れ者"
+        },
+        {
+          "word": "discovers",
+          "pos": "動詞",
+          "meaningJa": "出会う、見つける"
+        },
+        {
+          "word": "neighborhood",
+          "pos": "名詞",
+          "meaningJa": "地域、近所"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "discovers boxing",
+        "ja": "ボクシングと出会う"
+      },
+      "explanationJa": "「discover」は「発見する」のほか、趣味や才能に「初めて出会う」ときにも使えます。"
+    },
+    {
+      "id": "sent-ashita-no-joe-white-ash-3",
+      "english": "When a friend asks him to live a normal life, Joe explains his feelings.",
+      "japanese": "ある人が普通の人生を送ってほしいと頼んだとき、ジョーは自分の気持ちを語ります。",
+      "additionalInfoEn": "He says he wants to burn so completely that only pure white ash remains.",
+      "additionalInfoJa": "彼は、真っ白な灰だけが残るまで完全に燃え尽きたいと言うのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "normal",
+          "pos": "形容詞",
+          "meaningJa": "普通の"
+        },
+        {
+          "word": "explains",
+          "pos": "動詞",
+          "meaningJa": "説明する"
+        },
+        {
+          "word": "feelings",
+          "pos": "名詞",
+          "meaningJa": "気持ち"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "live a normal life",
+        "ja": "普通の生活を送る"
+      },
+      "explanationJa": "「live a ~ life」で「〜な人生を送る」。live a happy life のように形容詞を入れ替えられます。"
+    },
+    {
+      "id": "sent-ashita-no-joe-white-ash-4",
+      "english": "The Japanese phrase 「真っ白な灰」, meaning \"pure white ash,\" became a symbol of giving everything.",
+      "japanese": "「真っ白な灰」という言葉は、すべてを出し切ることの象徴になりました。",
+      "additionalInfoEn": "Today, Japanese people say 「燃え尽きた」, or \"burned out,\" after trying their very best.",
+      "additionalInfoJa": "今でも日本人は、全力を尽くした後に「燃え尽きた」と言います。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "phrase",
+          "pos": "名詞",
+          "meaningJa": "言い回し、表現"
+        },
+        {
+          "word": "symbol",
+          "pos": "名詞",
+          "meaningJa": "象徴"
+        },
+        {
+          "word": "giving",
+          "pos": "動詞",
+          "meaningJa": "与えること、出し切ること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a symbol of ~",
+        "ja": "〜の象徴"
+      },
+      "explanationJa": "「a symbol of + 名詞」で「〜の象徴」。平和の象徴なら a symbol of peace です。"
+    },
+    {
+      "id": "sent-ashita-no-joe-white-ash-5",
+      "english": "The manga was so loved that fans once held a real funeral for Joe's fictional rival.",
+      "japanese": "この漫画はとても愛され、ファンがジョーの架空のライバルのために本当の葬儀を開いたほどです。",
+      "additionalInfoEn": "In 1970, hundreds of readers gathered to say goodbye to the boxer Rikiishi.",
+      "additionalInfoJa": "1970年、何百人もの読者がボクサー力石徹に別れを告げるために集まりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "loved",
+          "pos": "動詞",
+          "meaningJa": "愛された"
+        },
+        {
+          "word": "funeral",
+          "pos": "名詞",
+          "meaningJa": "葬儀"
+        },
+        {
+          "word": "fictional",
+          "pos": "形容詞",
+          "meaningJa": "架空の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "so ~ that ...",
+        "ja": "とても〜なので…"
+      },
+      "explanationJa": "「so + 形容詞 + that ...」で「とても〜なので…」。結果を強調する定番の構文です。"
+    }
+  ]
+}

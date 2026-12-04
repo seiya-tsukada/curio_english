@@ -1,0 +1,167 @@
+{
+  "id": "topic-ohtani-two-way",
+  "categoryId": "sports",
+  "titleEn": "Shohei Ohtani and the Two-Way Dream",
+  "titleJa": "大谷翔平と「二刀流」の挑戦",
+  "subtitleJa": "投げて打つ。不可能と言われた挑戦が、記録を塗りかえました。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-09-03",
+  "sentences": [
+    {
+      "id": "sent-ohtani-two-way-1",
+      "english": "Shohei Ohtani became famous for doing something most experts thought impossible in modern baseball.",
+      "japanese": "大谷翔平は、現代の野球ではほとんどの専門家が不可能だと考えていたことで有名になりました。",
+      "additionalInfoEn": "He both pitches and hits at the highest level, a role called a two-way player.",
+      "additionalInfoJa": "彼は最高レベルで投げて打つ、いわゆる「二刀流（two-way player）」の選手です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "experts",
+          "pos": "名詞",
+          "meaningJa": "専門家"
+        },
+        {
+          "word": "impossible",
+          "pos": "形容詞",
+          "meaningJa": "不可能な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became famous for",
+        "ja": "〜で有名になった"
+      },
+      "explanationJa": "「something (that) most experts thought impossible」は、名詞の後ろに説明が続く形です。"
+    },
+    {
+      "id": "sent-ohtani-two-way-2",
+      "english": "Comparisons with Babe Ruth were natural, since Ruth also pitched and hit about a century ago.",
+      "japanese": "ベーブ・ルースと比べられるのは自然なことでした。ルースも約100年前に投げて打っていたからです。",
+      "additionalInfoEn": "Ruth was a star pitcher before he became a legendary home run hitter.",
+      "additionalInfoJa": "ルースは伝説的なホームラン打者になる前、スター投手でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "Comparisons",
+          "pos": "名詞",
+          "meaningJa": "比較"
+        },
+        {
+          "word": "natural",
+          "pos": "形容詞",
+          "meaningJa": "自然な、当然の"
+        },
+        {
+          "word": "century",
+          "pos": "名詞",
+          "meaningJa": "世紀、100年"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Comparisons with",
+        "ja": "〜との比較"
+      },
+      "explanationJa": "「since」は「〜以来」のほかに、「〜なので」と理由を表す使い方もあります。"
+    },
+    {
+      "id": "sent-ohtani-two-way-3",
+      "english": "In 2021, Ohtani was unanimously voted the American League's Most Valuable Player.",
+      "japanese": "2021年、大谷は満場一致でアメリカン・リーグの最優秀選手（MVP）に選ばれました。",
+      "additionalInfoEn": "He won the award unanimously again in 2023, becoming the first player ever to do it twice.",
+      "additionalInfoJa": "2023年にも満場一致で受賞し、それを2度成し遂げた史上初の選手になりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "unanimously",
+          "pos": "副詞",
+          "meaningJa": "満場一致で"
+        },
+        {
+          "word": "voted",
+          "pos": "動詞",
+          "meaningJa": "投票で選ばれた"
+        },
+        {
+          "word": "Valuable",
+          "pos": "形容詞",
+          "meaningJa": "価値のある"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was voted",
+        "ja": "投票で選ばれた"
+      },
+      "explanationJa": "「be voted + 肩書き」で「投票で〜に選ばれる」。賞や役職の話でよく使います。"
+    },
+    {
+      "id": "sent-ohtani-two-way-4",
+      "english": "In 2023, he also led Japan to the World Baseball Classic title and was named MVP.",
+      "japanese": "2023年には、日本をワールド・ベースボール・クラシック優勝に導き、MVPにも選ばれました。",
+      "additionalInfoEn": "He ended the final by striking out Mike Trout, his teammate on the Angels at the time.",
+      "additionalInfoJa": "決勝の最後は、当時エンゼルスのチームメイトだったマイク・トラウトを三振にとって締めくくりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "led",
+          "pos": "動詞",
+          "meaningJa": "導いた（leadの過去形）"
+        },
+        {
+          "word": "title",
+          "pos": "名詞",
+          "meaningJa": "タイトル、優勝"
+        },
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "選ばれた、指名された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "led Japan to the title",
+        "ja": "日本を優勝に導いた"
+      },
+      "explanationJa": "「lead A to B」で「AをBへ導く」。過去形は「led」で、発音は「レッド」です。"
+    },
+    {
+      "id": "sent-ohtani-two-way-5",
+      "english": "In 2024, he became the first player to hit 50 homers and steal 50 bases in a season.",
+      "japanese": "2024年には、1シーズンで50本塁打・50盗塁を達成した史上初の選手になりました。",
+      "additionalInfoEn": "Playing for the Dodgers, he finished with 54 home runs and 59 stolen bases.",
+      "additionalInfoJa": "ドジャースでプレーした彼は、最終的に54本塁打、59盗塁を記録しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "homers",
+          "pos": "名詞",
+          "meaningJa": "ホームラン（口語）"
+        },
+        {
+          "word": "steal",
+          "pos": "動詞",
+          "meaningJa": "盗塁する、盗む"
+        },
+        {
+          "word": "bases",
+          "pos": "名詞",
+          "meaningJa": "塁、ベース"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the first player to",
+        "ja": "〜した最初の選手"
+      },
+      "explanationJa": "「the first + 名詞 + to 動詞」で「〜した最初の…」。記録の話で大活躍する形です。"
+    }
+  ]
+}

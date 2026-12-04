@@ -1,0 +1,167 @@
+{
+  "id": "topic-newton-giants-shoulders",
+  "categoryId": "famous-quotes",
+  "titleEn": "Newton and the Shoulders of Giants",
+  "titleJa": "ニュートン「巨人の肩の上に立つ」",
+  "subtitleJa": "天才科学者の謙虚な言葉は、実は何百年も前からあった。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-23",
+  "sentences": [
+    {
+      "id": "sent-newton-giants-shoulders-1",
+      "english": "Isaac Newton is famous for his laws of motion and gravity.",
+      "japanese": "アイザック・ニュートンは、運動の法則と重力の研究で有名です。",
+      "additionalInfoEn": "His big book on these ideas, often called the Principia, was published in 1687.",
+      "additionalInfoJa": "これらの考えをまとめた大著、通称『プリンキピア』は1687年に出版されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "laws",
+          "pos": "名詞",
+          "meaningJa": "法則（複数形）"
+        },
+        {
+          "word": "gravity",
+          "pos": "名詞",
+          "meaningJa": "重力"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is famous for ~",
+        "ja": "〜で有名だ"
+      },
+      "explanationJa": "「be famous for + 名詞」で「〜で有名だ」。何で知られているかを紹介するときの定番表現です。"
+    },
+    {
+      "id": "sent-newton-giants-shoulders-2",
+      "english": "He once wrote, \"If I have seen further it is by standing on the shoulders of Giants.\"",
+      "japanese": "彼はかつて「私がより遠くを見渡せたのだとすれば、それは巨人の肩の上に立っていたからです」と書きました。",
+      "additionalInfoEn": "He wrote it in the 1670s in a letter to fellow scientist Robert Hooke.",
+      "additionalInfoJa": "彼はこれを1670年代、同じ科学者のロバート・フックにあてた手紙に書きました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "once",
+          "pos": "副詞",
+          "meaningJa": "かつて、一度"
+        },
+        {
+          "word": "further",
+          "pos": "副詞",
+          "meaningJa": "より遠くに"
+        },
+        {
+          "word": "shoulders",
+          "pos": "名詞",
+          "meaningJa": "肩（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "He once wrote",
+        "ja": "彼はかつて〜と書いた"
+      },
+      "explanationJa": "「once」は文の途中に置くと「かつて、以前に」という意味になります。"
+    },
+    {
+      "id": "sent-newton-giants-shoulders-3",
+      "english": "He meant that he built his ideas on the work of earlier thinkers.",
+      "japanese": "彼は、自分の考えは先人たちの研究の上に築かれたのだと言いたかったのです。",
+      "additionalInfoEn": "Today, Google Scholar shows the phrase \"Stand on the shoulders of giants\" on its search page.",
+      "additionalInfoJa": "現在、論文検索サービスのGoogle Scholarは、検索ページに「巨人の肩の上に立つ」という言葉を掲げています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "built",
+          "pos": "動詞",
+          "meaningJa": "築いた（buildの過去形）"
+        },
+        {
+          "word": "ideas",
+          "pos": "名詞",
+          "meaningJa": "考え（複数形）"
+        },
+        {
+          "word": "earlier",
+          "pos": "形容詞",
+          "meaningJa": "以前の、先の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "built A on B",
+        "ja": "Bの上にAを築いた"
+      },
+      "explanationJa": "「He meant that 〜」で「彼は〜という意味で言った」。言葉の真意を説明するときに使えます。"
+    },
+    {
+      "id": "sent-newton-giants-shoulders-4",
+      "english": "But the image of giants and shoulders was already centuries old.",
+      "japanese": "でも、巨人と肩というたとえは、すでに何百年も前からありました。",
+      "additionalInfoEn": "In the 1100s, French scholar Bernard of Chartres compared people to dwarfs on giants' shoulders.",
+      "additionalInfoJa": "1100年代、フランスの学者シャルトルのベルナルドゥスは、人間を巨人の肩に乗った小人にたとえていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "image",
+          "pos": "名詞",
+          "meaningJa": "イメージ、たとえ"
+        },
+        {
+          "word": "already",
+          "pos": "副詞",
+          "meaningJa": "すでに"
+        },
+        {
+          "word": "centuries",
+          "pos": "名詞",
+          "meaningJa": "世紀（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "centuries old",
+        "ja": "何世紀も前からある"
+      },
+      "explanationJa": "「数字 + years old」と同じように、「centuries old」で「何世紀もの歴史がある」と言えます。"
+    },
+    {
+      "id": "sent-newton-giants-shoulders-5",
+      "english": "Later in life, Newton ran England's Royal Mint and hunted down coin forgers.",
+      "japanese": "晩年のニュートンは、イングランドの王立造幣局を率い、偽金づくりを追い詰めました。",
+      "additionalInfoEn": "He took the job very seriously and even questioned suspects himself.",
+      "additionalInfoJa": "彼はこの仕事にとても真剣に取り組み、容疑者を自ら取り調べることさえありました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "ran",
+          "pos": "動詞",
+          "meaningJa": "運営した（runの過去形）"
+        },
+        {
+          "word": "hunted",
+          "pos": "動詞",
+          "meaningJa": "追った、狩った"
+        },
+        {
+          "word": "forgers",
+          "pos": "名詞",
+          "meaningJa": "偽造者（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Later in life",
+        "ja": "晩年に、人生の後半に"
+      },
+      "explanationJa": "「run」は「走る」のほかに「（組織や会社を）運営する」という意味でもよく使われます。"
+    }
+  ]
+}

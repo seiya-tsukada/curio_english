@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-dandadan-science-saru",
+  "categoryId": "anime",
+  "titleEn": "Dandadan: Aliens, Ghosts, and a Viral Opening Song",
+  "titleJa": "「ダンダダン」宇宙人と幽霊と話題のオープニング",
+  "subtitleJa": "個性派スタジオと人気ユニットが組んだ、勢いあふれるアニメ。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-12",
+  "sentences": [
+    {
+      "id": "sent-anime-dandadan-science-saru-1",
+      "english": "Dandadan is a 2024 anime about ghosts, aliens, and two very different teens.",
+      "japanese": "「ダンダダン」は、幽霊と宇宙人、そして性格のまったく違う2人の10代を描いた2024年のアニメです。",
+      "additionalInfoEn": "Momo believes in ghosts, Okarun believes in aliens, and both turn out to be real.",
+      "additionalInfoJa": "モモは幽霊を、オカルンは宇宙人を信じていますが、なんと両方とも本当に存在していました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "ghosts",
+          "pos": "名詞",
+          "meaningJa": "幽霊"
+        },
+        {
+          "word": "aliens",
+          "pos": "名詞",
+          "meaningJa": "宇宙人"
+        },
+        {
+          "word": "different",
+          "pos": "形容詞",
+          "meaningJa": "違う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "very different",
+        "ja": "まったく違う"
+      },
+      "explanationJa": "「teens」は13〜19歳の「10代の若者」。thirteen から nineteen まで -teen がつくからです。"
+    },
+    {
+      "id": "sent-anime-dandadan-science-saru-2",
+      "english": "The anime was made by Science SARU, a studio known for bold, colorful animation.",
+      "japanese": "アニメは、大胆でカラフルな映像で知られるサイエンスSARUが制作しました。",
+      "additionalInfoEn": "The studio was co-founded by director Masaaki Yuasa in 2013.",
+      "additionalInfoJa": "このスタジオは2013年、湯浅政明監督らによって設立されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "known for",
+          "pos": "句動詞",
+          "meaningJa": "〜で知られる"
+        },
+        {
+          "word": "bold",
+          "pos": "形容詞",
+          "meaningJa": "大胆な"
+        },
+        {
+          "word": "colorful",
+          "pos": "形容詞",
+          "meaningJa": "色あざやかな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "known for ~",
+        "ja": "〜で知られている"
+      },
+      "explanationJa": "「be known for 〜」は「〜で有名だ」。何で知られているかを for の後に置きます。"
+    },
+    {
+      "id": "sent-anime-dandadan-science-saru-3",
+      "english": "Its opening song, \"Otonoke,\" was performed by the hip-hop duo Creepy Nuts.",
+      "japanese": "オープニング曲「オトノケ」は、ヒップホップユニットのCreepy Nutsが歌いました。",
+      "additionalInfoEn": "Creepy Nuts had already gone viral with \"Bling-Bang-Bang-Born\" for another anime.",
+      "additionalInfoJa": "Creepy Nutsは、別のアニメの主題歌「Bling-Bang-Bang-Born」ですでに大きな話題になっていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "opening",
+          "pos": "形容詞",
+          "meaningJa": "オープニングの"
+        },
+        {
+          "word": "performed",
+          "pos": "動詞",
+          "meaningJa": "演奏された"
+        },
+        {
+          "word": "hip-hop",
+          "pos": "形容詞",
+          "meaningJa": "ヒップホップの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was performed by ~",
+        "ja": "〜によって演奏された"
+      },
+      "explanationJa": "「perform」は「演奏する、上演する」。歌やダンス、劇など幅広く使えます。"
+    },
+    {
+      "id": "sent-anime-dandadan-science-saru-4",
+      "english": "The song spread quickly online and became popular far beyond Japan.",
+      "japanese": "この曲はネットであっという間に広まり、日本をはるかに越えて人気になりました。",
+      "additionalInfoEn": "Many overseas fans discovered Creepy Nuts for the first time through this song.",
+      "additionalInfoJa": "多くの海外ファンが、この曲で初めてCreepy Nutsを知りました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "spread",
+          "pos": "動詞",
+          "meaningJa": "広まった"
+        },
+        {
+          "word": "quickly",
+          "pos": "副詞",
+          "meaningJa": "すばやく"
+        },
+        {
+          "word": "beyond",
+          "pos": "前置詞",
+          "meaningJa": "〜を越えて"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "far beyond ~",
+        "ja": "〜をはるかに越えて"
+      },
+      "explanationJa": "「spread」は過去形も過去分詞も spread のまま。形が変わらない動詞です。"
+    },
+    {
+      "id": "sent-anime-dandadan-science-saru-5",
+      "english": "A second season followed in July 2025, keeping the strange adventures going.",
+      "japanese": "2025年7月には第2期が続き、奇妙な冒険はさらに続いていきました。",
+      "additionalInfoEn": "Before the TV broadcast began, the first episodes were shown early in theaters.",
+      "additionalInfoJa": "テレビ放送が始まる前に、最初の数話が映画館で先行上映されました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "season",
+          "pos": "名詞",
+          "meaningJa": "（番組の）シーズン、期"
+        },
+        {
+          "word": "followed",
+          "pos": "動詞",
+          "meaningJa": "続いた"
+        },
+        {
+          "word": "strange",
+          "pos": "形容詞",
+          "meaningJa": "奇妙な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "keep ~ going",
+        "ja": "〜を続けさせる"
+      },
+      "explanationJa": "「keep + 名詞 + going」で「〜を止めずに続けさせる」。会話を続けるときにも使えます。"
+    }
+  ]
+}

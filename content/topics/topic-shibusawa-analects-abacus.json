@@ -1,0 +1,167 @@
+{
+  "id": "topic-shibusawa-analects-abacus",
+  "categoryId": "famous-quotes",
+  "titleEn": "Shibusawa Eiichi's \"Analects and Abacus\"",
+  "titleJa": "渋沢栄一『論語と算盤』に込めた思い",
+  "subtitleJa": "日本資本主義の父が説いた、道徳と利益を両立させる考え方。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-08-01",
+  "sentences": [
+    {
+      "id": "sent-shibusawa-analects-abacus-1",
+      "english": "Shibusawa Eiichi is often called the father of Japanese capitalism.",
+      "japanese": "渋沢栄一は、日本資本主義の父とよく呼ばれます。",
+      "additionalInfoEn": "He was involved in founding around 500 companies, including Japan's first modern bank.",
+      "additionalInfoJa": "彼は、日本初の近代的な銀行を含め、約500もの企業の設立に関わりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "father",
+          "pos": "名詞",
+          "meaningJa": "父、生みの親"
+        },
+        {
+          "word": "capitalism",
+          "pos": "名詞",
+          "meaningJa": "資本主義"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the father of ~",
+        "ja": "〜の父、〜の生みの親"
+      },
+      "explanationJa": "「the father of 〜」は「〜の創始者、生みの親」という意味で、分野の開拓者によく使われます。"
+    },
+    {
+      "id": "sent-shibusawa-analects-abacus-2",
+      "english": "In 1916, he published a book whose title means \"The Analects and the Abacus.\"",
+      "japanese": "1916年、彼は『論語と算盤』という意味のタイトルの本を出版しました。",
+      "additionalInfoEn": "The Analects are Confucius's teachings, while an abacus is a tool for calculating money.",
+      "additionalInfoJa": "論語は孔子の教えで、算盤（そろばん）はお金を計算するための道具です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "published",
+          "pos": "動詞",
+          "meaningJa": "出版した"
+        },
+        {
+          "word": "title",
+          "pos": "名詞",
+          "meaningJa": "タイトル、題名"
+        },
+        {
+          "word": "Abacus",
+          "pos": "名詞",
+          "meaningJa": "そろばん"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "whose title means ~",
+        "ja": "そのタイトルが〜を意味する"
+      },
+      "explanationJa": "「whose」は「その〜が」という所有を表す関係代名詞で、前の名詞（book）の情報を付け足しています。"
+    },
+    {
+      "id": "sent-shibusawa-analects-abacus-3",
+      "english": "Its central argument is that business and morality should go hand in hand.",
+      "japanese": "その中心となる主張は、ビジネスと道徳は手を取り合って進むべきだということです。",
+      "additionalInfoEn": "He believed that wealth gained through dishonest means would never last.",
+      "additionalInfoJa": "彼は、不正な手段で得た富は決して長続きしないと考えていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "central",
+          "pos": "形容詞",
+          "meaningJa": "中心的な"
+        },
+        {
+          "word": "argument",
+          "pos": "名詞",
+          "meaningJa": "主張、論"
+        },
+        {
+          "word": "morality",
+          "pos": "名詞",
+          "meaningJa": "道徳"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "go hand in hand",
+        "ja": "密接に結びついている、両立する"
+      },
+      "explanationJa": "「go hand in hand」は「手に手をとって進む」、つまり「切り離せない、両立する」という意味の慣用句です。"
+    },
+    {
+      "id": "sent-shibusawa-analects-abacus-4",
+      "english": "He summed up this belief as the \"unity of morality and economy.\"",
+      "japanese": "彼はこの信念を「道徳と経済の一致」という言葉にまとめました。",
+      "additionalInfoEn": "In Japanese, this idea is known as 「道徳経済合一」.",
+      "additionalInfoJa": "日本語では、この考え方は「道徳経済合一」として知られています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "summed",
+          "pos": "動詞",
+          "meaningJa": "（sum upで）要約した"
+        },
+        {
+          "word": "belief",
+          "pos": "名詞",
+          "meaningJa": "信念"
+        },
+        {
+          "word": "unity",
+          "pos": "名詞",
+          "meaningJa": "一致、統一"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "summed up A as B",
+        "ja": "AをBとまとめた"
+      },
+      "explanationJa": "「sum up」で「要約する、まとめる」。プレゼンの最後に「To sum up, 〜」と言うのも定番です。"
+    },
+    {
+      "id": "sent-shibusawa-analects-abacus-5",
+      "english": "In 2024, his portrait began appearing on Japan's new 10,000-yen banknote.",
+      "japanese": "2024年、彼の肖像が日本の新しい一万円札に登場しました。",
+      "additionalInfoEn": "He was also nominated for the Nobel Peace Prize for his work building friendship between Japan and the US.",
+      "additionalInfoJa": "彼は日米の友好関係を築いた功績で、ノーベル平和賞の候補にもなりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "portrait",
+          "pos": "名詞",
+          "meaningJa": "肖像、肖像画"
+        },
+        {
+          "word": "appearing",
+          "pos": "動詞",
+          "meaningJa": "登場すること"
+        },
+        {
+          "word": "banknote",
+          "pos": "名詞",
+          "meaningJa": "紙幣"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began appearing",
+        "ja": "登場し始めた"
+      },
+      "explanationJa": "「begin + 動詞ing」も「begin to + 動詞」も「〜し始める」で、意味はほぼ同じです。"
+    }
+  ]
+}

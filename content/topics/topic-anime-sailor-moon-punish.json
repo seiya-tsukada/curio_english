@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-sailor-moon-punish",
+  "categoryId": "anime",
+  "titleEn": "\"In the Name of the Moon!\": Sailor Moon's Famous Pose",
+  "titleJa": "「月にかわっておしおきよ！」セーラームーンの決めゼリフ",
+  "subtitleJa": "世界中の子どもがまねした、あのポーズとセリフの背景。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-20",
+  "sentences": [
+    {
+      "id": "sent-anime-sailor-moon-punish-1",
+      "english": "Sailor Moon is a magical girl anime that began in Japan in 1992.",
+      "japanese": "「美少女戦士セーラームーン」は、1992年に日本で始まった魔法少女アニメです。",
+      "additionalInfoEn": "It was based on a manga by Naoko Takeuchi and made by Toei Animation.",
+      "additionalInfoJa": "武内直子さんのマンガをもとに、東映アニメーションが制作しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "magical",
+          "pos": "形容詞",
+          "meaningJa": "魔法の"
+        },
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began in 1992",
+        "ja": "1992年に始まった"
+      },
+      "explanationJa": "「begin」の過去形は began です。「begin – began – begun」と変化します。"
+    },
+    {
+      "id": "sent-anime-sailor-moon-punish-2",
+      "english": "The hero, Usagi Tsukino, is a 14-year-old girl who often cries and oversleeps.",
+      "japanese": "主人公の月野うさぎは、よく泣いてよく寝坊する14歳の女の子です。",
+      "additionalInfoEn": "A talking black cat named Luna helps her become Sailor Moon.",
+      "additionalInfoJa": "言葉を話す黒猫のルナが、彼女がセーラームーンになる手助けをします。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "hero",
+          "pos": "名詞",
+          "meaningJa": "主人公"
+        },
+        {
+          "word": "cries",
+          "pos": "動詞",
+          "meaningJa": "泣く"
+        },
+        {
+          "word": "oversleeps",
+          "pos": "動詞",
+          "meaningJa": "寝坊する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a 14-year-old girl",
+        "ja": "14歳の女の子"
+      },
+      "explanationJa": "「14-year-old」のようにハイフンでつなぐと形容詞になり、year は単数形のままです。"
+    },
+    {
+      "id": "sent-anime-sailor-moon-punish-3",
+      "english": "Before every fight, she strikes a pose and says, \"In the name of the Moon, I'll punish you!\"",
+      "japanese": "戦いの前には毎回ポーズを決めて、「月にかわっておしおきよ！」と言います。",
+      "additionalInfoEn": "The original Japanese line is \"Tsuki ni kawatte oshioki yo!\"",
+      "additionalInfoJa": "日本語の元のセリフは「月にかわっておしおきよ！」です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "fight",
+          "pos": "名詞",
+          "meaningJa": "戦い"
+        },
+        {
+          "word": "pose",
+          "pos": "名詞",
+          "meaningJa": "ポーズ"
+        },
+        {
+          "word": "punish",
+          "pos": "動詞",
+          "meaningJa": "罰する、こらしめる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "strike a pose",
+        "ja": "ポーズを決める"
+      },
+      "explanationJa": "「strike a pose」は「ポーズを決める」というおなじみの表現。strike は「打つ」以外の意味も多い単語です。"
+    },
+    {
+      "id": "sent-anime-sailor-moon-punish-4",
+      "english": "Usagi later teams up with other Sailor Guardians, each linked to a planet.",
+      "japanese": "うさぎはやがて、それぞれ惑星と結びついたほかのセーラー戦士たちと手を組みます。",
+      "additionalInfoEn": "Sailor Mercury, Mars, Jupiter, and Venus each have their own powers and personalities.",
+      "additionalInfoJa": "セーラーマーキュリー、マーズ、ジュピター、ヴィーナスには、それぞれ独自の力と個性があります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "teams up",
+          "pos": "句動詞",
+          "meaningJa": "手を組む"
+        },
+        {
+          "word": "linked",
+          "pos": "形容詞",
+          "meaningJa": "結びついた"
+        },
+        {
+          "word": "planet",
+          "pos": "名詞",
+          "meaningJa": "惑星"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "team up with ~",
+        "ja": "〜と手を組む"
+      },
+      "explanationJa": "「team up with 〜」は「〜とチームを組む、協力する」。日常会話でもよく使います。"
+    },
+    {
+      "id": "sent-anime-sailor-moon-punish-5",
+      "english": "The show became a hit around the world and inspired later magical girl stories.",
+      "japanese": "この作品は世界中でヒットし、その後の魔法少女作品にも影響を与えました。",
+      "additionalInfoEn": "In 2014, a new anime called Sailor Moon Crystal was made for the 20th anniversary.",
+      "additionalInfoJa": "2014年には、20周年を記念して新しいアニメ「美少女戦士セーラームーンCrystal」が作られました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "hit",
+          "pos": "名詞",
+          "meaningJa": "ヒット作"
+        },
+        {
+          "word": "inspired",
+          "pos": "動詞",
+          "meaningJa": "影響を与えた、ひらめきを与えた"
+        },
+        {
+          "word": "later",
+          "pos": "形容詞",
+          "meaningJa": "のちの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "around the world",
+        "ja": "世界中で"
+      },
+      "explanationJa": "「become a hit」で「ヒットする」。歌や映画、商品などに幅広く使えます。"
+    }
+  ]
+}

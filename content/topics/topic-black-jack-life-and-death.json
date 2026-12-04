@@ -1,0 +1,167 @@
+{
+  "id": "topic-black-jack-life-and-death",
+  "categoryId": "manga",
+  "titleEn": "Black Jack: A Question About Life and Death",
+  "titleJa": "ブラック・ジャック「おこがましいとは思わんかね」",
+  "subtitleJa": "天才外科医の恩師が投げかけた、命をめぐる深い問い。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-07-11",
+  "sentences": [
+    {
+      "id": "sent-black-jack-life-and-death-1",
+      "english": "Black Jack is a medical manga by Osamu Tezuka, often called the God of Manga.",
+      "japanese": "『ブラック・ジャック』は、「漫画の神様」と呼ばれる手塚治虫さんの医療漫画です。",
+      "additionalInfoEn": "It ran in Weekly Shonen Champion from 1973 to 1983.",
+      "additionalInfoJa": "1973年から1983年まで「週刊少年チャンピオン」で連載されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "medical",
+          "pos": "形容詞",
+          "meaningJa": "医療の"
+        },
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "〜と呼ばれる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "often called ~",
+        "ja": "よく〜と呼ばれる"
+      },
+      "explanationJa": "「often called ~」は「よく〜と呼ばれる」。人や物の異名を紹介するのに便利です。"
+    },
+    {
+      "id": "sent-black-jack-life-and-death-2",
+      "english": "Surprisingly, Tezuka himself had a medical license and a doctorate in medicine.",
+      "japanese": "驚くことに、手塚さん自身が医師免許と医学博士号をもっていました。",
+      "additionalInfoEn": "He chose to draw manga instead of working as a doctor.",
+      "additionalInfoJa": "彼は医師として働く代わりに、漫画を描く道を選びました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "驚くことに"
+        },
+        {
+          "word": "license",
+          "pos": "名詞",
+          "meaningJa": "免許"
+        },
+        {
+          "word": "doctorate",
+          "pos": "名詞",
+          "meaningJa": "博士号"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a medical license",
+        "ja": "医師免許"
+      },
+      "explanationJa": "「Surprisingly,」を文頭に置くと、意外な事実をこれから話す合図になります。"
+    },
+    {
+      "id": "sent-black-jack-life-and-death-3",
+      "english": "The hero is a brilliant surgeon who works without a license and charges huge fees.",
+      "japanese": "主人公は、無免許で働き、法外な手術代を請求する天才外科医です。",
+      "additionalInfoEn": "Despite his cold image, he often uses his skills to save people who need help.",
+      "additionalInfoJa": "冷たいイメージとは裏腹に、彼は助けが必要な人を救うためによくその腕をふるいます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "brilliant",
+          "pos": "形容詞",
+          "meaningJa": "優れた、天才的な"
+        },
+        {
+          "word": "surgeon",
+          "pos": "名詞",
+          "meaningJa": "外科医"
+        },
+        {
+          "word": "fees",
+          "pos": "名詞",
+          "meaningJa": "料金、報酬"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "charges huge fees",
+        "ja": "高額な料金を請求する"
+      },
+      "explanationJa": "「charge」は「（料金を）請求する」。charge a fee で「料金を取る」という定番の組み合わせです。"
+    },
+    {
+      "id": "sent-black-jack-life-and-death-4",
+      "english": "In one famous episode, his old teacher asks a question that stays with readers.",
+      "japanese": "ある有名なエピソードで、彼の恩師が読者の心に残る問いを投げかけます。",
+      "additionalInfoEn": "The teacher is Dr. Honma, the surgeon who once saved Black Jack's life as a child.",
+      "additionalInfoJa": "その恩師は、子どもの頃のブラック・ジャックの命を救った外科医、本間先生です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "episode",
+          "pos": "名詞",
+          "meaningJa": "話、エピソード"
+        },
+        {
+          "word": "teacher",
+          "pos": "名詞",
+          "meaningJa": "先生、師"
+        },
+        {
+          "word": "stays",
+          "pos": "動詞",
+          "meaningJa": "残る"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stays with readers",
+        "ja": "読者の心に残る"
+      },
+      "explanationJa": "「stay with + 人」で「（記憶や印象が）人の心に残る」という意味になります。"
+    },
+    {
+      "id": "sent-black-jack-life-and-death-5",
+      "english": "He asks if it is arrogant for humans to control life and death freely.",
+      "japanese": "彼は「人間が生き物の生き死にを自由にしようなんて、おこがましいとは思わんかね」と問いかけます。",
+      "additionalInfoEn": "The original line is 「人間が生きものの生き死にを自由にしようなんて おこがましいとは思わんかね」.",
+      "additionalInfoJa": "原作のセリフは「人間が生きものの生き死にを自由にしようなんて おこがましいとは思わんかね」です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "arrogant",
+          "pos": "形容詞",
+          "meaningJa": "傲慢な、おこがましい"
+        },
+        {
+          "word": "control",
+          "pos": "動詞",
+          "meaningJa": "支配する、思いのままにする"
+        },
+        {
+          "word": "freely",
+          "pos": "副詞",
+          "meaningJa": "自由に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "asks if ~",
+        "ja": "〜かどうか尋ねる"
+      },
+      "explanationJa": "「ask if + 文」で「〜かどうか尋ねる」。質問の内容を間接的に伝える形です。"
+    }
+  ]
+}

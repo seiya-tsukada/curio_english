@@ -1,0 +1,167 @@
+{
+  "id": "topic-marie-antoinette-cake",
+  "categoryId": "famous-quotes",
+  "titleEn": "Did Marie Antoinette Say \"Let Them Eat Cake\"?",
+  "titleJa": "マリー・アントワネットは「ケーキを食べればいい」と言ったのか",
+  "subtitleJa": "有名すぎる一言は、実は本人の言葉ではなかった。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-13",
+  "sentences": [
+    {
+      "id": "sent-marie-antoinette-cake-1",
+      "english": "Many people believe Queen Marie Antoinette said, \"Let them eat cake.\"",
+      "japanese": "多くの人は、王妃マリー・アントワネットが「ケーキを食べればいいじゃない」と言ったと信じています。",
+      "additionalInfoEn": "The story says she said it when told that poor people had no bread.",
+      "additionalInfoJa": "その話では、貧しい人々にはパンがないと聞かされたときに、彼女がそう言ったとされています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "believe",
+          "pos": "動詞",
+          "meaningJa": "信じる"
+        },
+        {
+          "word": "Queen",
+          "pos": "名詞",
+          "meaningJa": "女王、王妃"
+        },
+        {
+          "word": "cake",
+          "pos": "名詞",
+          "meaningJa": "ケーキ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Let them ~",
+        "ja": "彼らに〜させてやれ"
+      },
+      "explanationJa": "「let + 人 + 動詞の原形」で「人に〜させてあげる」。「Let me know.」なども同じ形です。"
+    },
+    {
+      "id": "sent-marie-antoinette-cake-2",
+      "english": "However, historians have found no proof that she ever said it.",
+      "japanese": "しかし、歴史家たちは、彼女が実際にそう言ったという証拠を見つけていません。",
+      "additionalInfoEn": "No record from her time shows her saying these words.",
+      "additionalInfoJa": "彼女の時代のどの記録にも、彼女がこの言葉を口にしたことは残っていません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "historians",
+          "pos": "名詞",
+          "meaningJa": "歴史家（複数形）"
+        },
+        {
+          "word": "proof",
+          "pos": "名詞",
+          "meaningJa": "証拠"
+        },
+        {
+          "word": "ever",
+          "pos": "副詞",
+          "meaningJa": "かつて、一度でも"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "no proof that ~",
+        "ja": "〜という証拠はない"
+      },
+      "explanationJa": "「proof that + 文」で「〜という証拠」。「that」以下が証拠の中身を説明しています。"
+    },
+    {
+      "id": "sent-marie-antoinette-cake-3",
+      "english": "A similar line appears in a book by philosopher Jean-Jacques Rousseau.",
+      "japanese": "似たようなセリフが、哲学者ジャン＝ジャック・ルソーの本に出てきます。",
+      "additionalInfoEn": "In his Confessions, he wrote that \"a great princess\" told poor people to eat brioche.",
+      "additionalInfoJa": "彼は『告白』の中で、「ある高貴な姫君」が貧しい人々にブリオッシュを食べるよう言ったと書いています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "similar",
+          "pos": "形容詞",
+          "meaningJa": "似ている"
+        },
+        {
+          "word": "appears",
+          "pos": "動詞",
+          "meaningJa": "現れる、登場する"
+        },
+        {
+          "word": "philosopher",
+          "pos": "名詞",
+          "meaningJa": "哲学者"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a similar line",
+        "ja": "似たようなセリフ"
+      },
+      "explanationJa": "「line」には「線」のほかに、映画や劇の「セリフ」という意味もあります。"
+    },
+    {
+      "id": "sent-marie-antoinette-cake-4",
+      "english": "Rousseau wrote that part when Marie Antoinette was still a child in Austria.",
+      "japanese": "ルソーがその部分を書いたのは、マリー・アントワネットがまだオーストリアにいた子どもの頃でした。",
+      "additionalInfoEn": "She was the fifteenth child of Empress Maria Theresa and moved to France at 14.",
+      "additionalInfoJa": "彼女は女帝マリア・テレジアの15番目の子どもで、14歳でフランスに嫁ぎました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "wrote",
+          "pos": "動詞",
+          "meaningJa": "書いた"
+        },
+        {
+          "word": "still",
+          "pos": "副詞",
+          "meaningJa": "まだ"
+        },
+        {
+          "word": "child",
+          "pos": "名詞",
+          "meaningJa": "子ども"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was still a child",
+        "ja": "まだ子どもだった"
+      },
+      "explanationJa": "「still」は「まだ（〜のまま）」。状態が続いていることを表します。"
+    },
+    {
+      "id": "sent-marie-antoinette-cake-5",
+      "english": "Also, the French word was brioche, a rich, buttery bread, not cake.",
+      "japanese": "しかも、フランス語の原文はケーキではなく、バターたっぷりのパン「ブリオッシュ」でした。",
+      "additionalInfoEn": "The tale spread because it made a disliked queen look cruel and out of touch.",
+      "additionalInfoJa": "この話が広まったのは、嫌われていた王妃を冷酷で世間知らずに見せたからでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "French",
+          "pos": "形容詞",
+          "meaningJa": "フランス語の"
+        },
+        {
+          "word": "rich",
+          "pos": "形容詞",
+          "meaningJa": "（食べ物が）濃厚な"
+        },
+        {
+          "word": "buttery",
+          "pos": "形容詞",
+          "meaningJa": "バターたっぷりの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "A, not B",
+        "ja": "BではなくA"
+      },
+      "explanationJa": "「A, not B」で「BではなくA」。大事な訂正を短く伝えたいときに便利な形です。"
+    }
+  ]
+}

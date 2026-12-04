@@ -1,0 +1,167 @@
+{
+  "id": "topic-edison-things-wont-work",
+  "categoryId": "famous-quotes",
+  "titleEn": "What Edison Really Said About Failure",
+  "titleJa": "エジソンが本当に言った「失敗」の言葉",
+  "subtitleJa": "「1万通りのうまくいかない方法」の元になった実際の場面。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-06",
+  "sentences": [
+    {
+      "id": "sent-edison-things-wont-work-1",
+      "english": "Thomas Edison is famous for inventions like the phonograph and a practical light bulb.",
+      "japanese": "トーマス・エジソンは、蓄音機や実用的な電球などの発明で有名です。",
+      "additionalInfoEn": "He received more than 1,000 US patents during his life.",
+      "additionalInfoJa": "彼は生涯で1,000件を超えるアメリカの特許を取得しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "inventions",
+          "pos": "名詞",
+          "meaningJa": "発明（複数形）"
+        },
+        {
+          "word": "practical",
+          "pos": "形容詞",
+          "meaningJa": "実用的な"
+        },
+        {
+          "word": "bulb",
+          "pos": "名詞",
+          "meaningJa": "電球"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "light bulb",
+        "ja": "電球"
+      },
+      "explanationJa": "「practical」は「実際に役立つ、実用的な」。「現実的な」という意味でもよく使われます。"
+    },
+    {
+      "id": "sent-edison-things-wont-work-2",
+      "english": "In the early 1900s, his team tested thousands of materials for a new battery.",
+      "japanese": "1900年代初め、彼のチームは新しい蓄電池のために何千もの素材を試しました。",
+      "additionalInfoEn": "Edison spent years trying to build a better storage battery.",
+      "additionalInfoJa": "エジソンは、よりよい蓄電池を作ろうと何年も取り組みました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "early",
+          "pos": "形容詞",
+          "meaningJa": "初めの、初期の"
+        },
+        {
+          "word": "tested",
+          "pos": "動詞",
+          "meaningJa": "試した"
+        },
+        {
+          "word": "materials",
+          "pos": "名詞",
+          "meaningJa": "素材、材料（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "thousands of ~",
+        "ja": "何千もの〜"
+      },
+      "explanationJa": "「thousands of + 複数名詞」で「何千もの〜」。具体的な数より「とてもたくさん」を強調します。"
+    },
+    {
+      "id": "sent-edison-things-wont-work-3",
+      "english": "When a helper felt sorry for him, Edison said, \"I know several thousand things that won't work.\"",
+      "japanese": "助手が彼を気の毒に思うと、エジソンは「うまくいかないことを何千も知ったのだ」と言いました。",
+      "additionalInfoEn": "According to a 1910 biography, he first replied that he had gotten a lot of results.",
+      "additionalInfoJa": "1910年の伝記によると、彼はまず「たくさんの成果を得たじゃないか」と答えたそうです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "helper",
+          "pos": "名詞",
+          "meaningJa": "助手、手伝う人"
+        },
+        {
+          "word": "sorry",
+          "pos": "形容詞",
+          "meaningJa": "気の毒に思って"
+        },
+        {
+          "word": "several",
+          "pos": "形容詞",
+          "meaningJa": "いくつかの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "felt sorry for ~",
+        "ja": "〜を気の毒に思った"
+      },
+      "explanationJa": "「feel sorry for + 人」で「〜をかわいそうに思う」。「謝る」の意味ではない点に注意しましょう。"
+    },
+    {
+      "id": "sent-edison-things-wont-work-4",
+      "english": "To him, every failed test was useful information, not a waste of time.",
+      "japanese": "彼にとって、失敗した実験はどれも役に立つ情報であり、時間の無駄ではありませんでした。",
+      "additionalInfoEn": "Today, the story is often retold with a rounder number, as \"10,000 ways that won't work.\"",
+      "additionalInfoJa": "今では、この話は「うまくいかない1万通りの方法」と、きりのいい数字で語り直されることが多いです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "failed",
+          "pos": "形容詞",
+          "meaningJa": "失敗した"
+        },
+        {
+          "word": "useful",
+          "pos": "形容詞",
+          "meaningJa": "役に立つ"
+        },
+        {
+          "word": "waste",
+          "pos": "名詞",
+          "meaningJa": "無駄"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a waste of time",
+        "ja": "時間の無駄"
+      },
+      "explanationJa": "「To + 人」を文頭に置くと「〜にとっては」という意味になり、その人の考え方を表せます。"
+    },
+    {
+      "id": "sent-edison-things-wont-work-5",
+      "english": "Surprisingly, Edison had trouble hearing for most of his life.",
+      "japanese": "意外なことに、エジソンは人生の大半、耳が聞こえにくい状態でした。",
+      "additionalInfoEn": "He sometimes said that his poor hearing helped him concentrate on his work.",
+      "additionalInfoJa": "彼は、耳が聞こえにくいおかげで仕事に集中できると話すこともありました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "意外なことに"
+        },
+        {
+          "word": "trouble",
+          "pos": "名詞",
+          "meaningJa": "困難、苦労"
+        },
+        {
+          "word": "hearing",
+          "pos": "動詞",
+          "meaningJa": "聞くこと"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "had trouble ~ing",
+        "ja": "〜するのに苦労した"
+      },
+      "explanationJa": "「have trouble + 動詞ing」で「〜するのに苦労する」。日常会話でもよく使う表現です。"
+    }
+  ]
+}

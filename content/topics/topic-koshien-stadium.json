@@ -1,0 +1,167 @@
+{
+  "id": "topic-koshien-stadium",
+  "categoryId": "sports",
+  "titleEn": "The Story Behind Koshien Stadium",
+  "titleJa": "甲子園という名前の由来",
+  "subtitleJa": "高校球児の聖地には、干支とツタと土の物語があります。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-19",
+  "sentences": [
+    {
+      "id": "sent-koshien-stadium-1",
+      "english": "Every summer, Japan's top high school baseball teams play at Koshien Stadium.",
+      "japanese": "毎年夏、日本の高校野球の強豪チームが甲子園球場でプレーします。",
+      "additionalInfoEn": "The stadium is in Nishinomiya, Hyogo, and it is also the home of the Hanshin Tigers.",
+      "additionalInfoJa": "球場は兵庫県西宮市にあり、阪神タイガースの本拠地でもあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "summer",
+          "pos": "名詞",
+          "meaningJa": "夏"
+        },
+        {
+          "word": "top",
+          "pos": "形容詞",
+          "meaningJa": "トップの、一流の"
+        },
+        {
+          "word": "teams",
+          "pos": "名詞",
+          "meaningJa": "チーム（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Every summer",
+        "ja": "毎年夏に"
+      },
+      "explanationJa": "「every + 季節・曜日」で「毎〜」。前に「in」や「on」はつけません。"
+    },
+    {
+      "id": "sent-koshien-stadium-2",
+      "english": "The stadium opened in 1924, a special year in the old calendar cycle.",
+      "japanese": "球場は1924年に開場しました。昔の暦のめぐりで特別な年です。",
+      "additionalInfoEn": "That year was called kinoe-ne, written 甲子, so the stadium was named Koshien.",
+      "additionalInfoJa": "その年は「甲子（きのえね）」と呼ばれ、そこから「甲子園」と名づけられました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "opened",
+          "pos": "動詞",
+          "meaningJa": "開いた、開場した"
+        },
+        {
+          "word": "calendar",
+          "pos": "名詞",
+          "meaningJa": "暦、カレンダー"
+        },
+        {
+          "word": "cycle",
+          "pos": "名詞",
+          "meaningJa": "周期、めぐり"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "opened in 1924",
+        "ja": "1924年に開いた"
+      },
+      "explanationJa": "コンマの後に名詞を続けて「1924, a special year」のように、前の語を言いかえて説明できます。"
+    },
+    {
+      "id": "sent-koshien-stadium-3",
+      "english": "Its outer walls are covered with ivy that changes color with the seasons.",
+      "japanese": "外壁は、季節とともに色を変えるツタに覆われています。",
+      "additionalInfoEn": "The leaves turn red in autumn and fall off in winter.",
+      "additionalInfoJa": "ツタの葉は秋には赤くなり、冬には落ちてしまいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "covered",
+          "pos": "形容詞",
+          "meaningJa": "覆われた"
+        },
+        {
+          "word": "ivy",
+          "pos": "名詞",
+          "meaningJa": "ツタ"
+        },
+        {
+          "word": "seasons",
+          "pos": "名詞",
+          "meaningJa": "季節"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be covered with",
+        "ja": "〜に覆われている"
+      },
+      "explanationJa": "「be covered with 〜」で「〜に覆われている」。景色を描写するときに便利です。"
+    },
+    {
+      "id": "sent-koshien-stadium-4",
+      "english": "After losing, many players scoop up the stadium dirt to take home.",
+      "japanese": "負けたあと、多くの選手が球場の土をすくって持ち帰ります。",
+      "additionalInfoEn": "The dirt reminds them of their summer and their dream of coming back.",
+      "additionalInfoJa": "その土は、彼らの夏や、またここに戻ってくるという夢を思い出させてくれます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "losing",
+          "pos": "動詞",
+          "meaningJa": "負けること"
+        },
+        {
+          "word": "scoop up",
+          "pos": "句動詞",
+          "meaningJa": "すくい上げる"
+        },
+        {
+          "word": "dirt",
+          "pos": "名詞",
+          "meaningJa": "土"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "take home",
+        "ja": "持ち帰る"
+      },
+      "explanationJa": "「After + 〜ing」で「〜したあとで」。主語を省いてすっきり言えます。"
+    },
+    {
+      "id": "sent-koshien-stadium-5",
+      "english": "For many players, just playing at Koshien is a lifelong dream.",
+      "japanese": "多くの選手にとって、甲子園でプレーすること自体が一生の夢です。",
+      "additionalInfoEn": "The summer tournament started in 1915, even before the stadium was built.",
+      "additionalInfoJa": "夏の大会は1915年に始まり、球場ができるより前から行われていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "just",
+          "pos": "副詞",
+          "meaningJa": "ただ〜するだけで"
+        },
+        {
+          "word": "playing",
+          "pos": "動詞",
+          "meaningJa": "プレーすること"
+        },
+        {
+          "word": "lifelong",
+          "pos": "形容詞",
+          "meaningJa": "一生の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a lifelong dream",
+        "ja": "一生の夢"
+      },
+      "explanationJa": "「just + 〜ing」が主語になると「〜するだけでも」というニュアンスが出ます。"
+    }
+  ]
+}

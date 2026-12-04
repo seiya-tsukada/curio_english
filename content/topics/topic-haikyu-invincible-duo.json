@@ -1,0 +1,167 @@
+{
+  "id": "topic-haikyu-invincible-duo",
+  "categoryId": "manga",
+  "titleEn": "Haikyu!!: \"As Long as I'm Here, You're Invincible\"",
+  "titleJa": "ハイキュー!!「俺がいれば、お前は最強だ」",
+  "subtitleJa": "背の低いアタッカーと天才セッター、正反対の二人をつなぐ一言。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-24",
+  "sentences": [
+    {
+      "id": "sent-haikyu-invincible-duo-1",
+      "english": "Haikyu!! is a volleyball manga by Haruichi Furudate.",
+      "japanese": "『ハイキュー!!』は、古舘春一さんによるバレーボール漫画です。",
+      "additionalInfoEn": "It ran in Weekly Shonen Jump from 2012 to 2020.",
+      "additionalInfoJa": "2012年から2020年まで「週刊少年ジャンプ」で連載されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "volleyball",
+          "pos": "名詞",
+          "meaningJa": "バレーボール"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a manga by ~",
+        "ja": "〜による漫画"
+      },
+      "explanationJa": "「Haikyu」は日本語の「排球」、つまりバレーボールを意味する言葉です。"
+    },
+    {
+      "id": "sent-haikyu-invincible-duo-2",
+      "english": "The hero, Hinata, is short, but he can jump very high.",
+      "japanese": "主人公の日向は背が低いですが、とても高く跳ぶことができます。",
+      "additionalInfoEn": "He dreams of becoming a star like a short player he once saw on TV.",
+      "additionalInfoJa": "彼は、昔テレビで見た小柄な選手のようなスターになることを夢見ています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "short",
+          "pos": "形容詞",
+          "meaningJa": "背が低い"
+        },
+        {
+          "word": "jump",
+          "pos": "動詞",
+          "meaningJa": "跳ぶ"
+        },
+        {
+          "word": "high",
+          "pos": "副詞",
+          "meaningJa": "高く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "very high",
+        "ja": "とても高く"
+      },
+      "explanationJa": "「short, but ~」のように but で対比すると、意外な長所が際立ちます。"
+    },
+    {
+      "id": "sent-haikyu-invincible-duo-3",
+      "english": "His teammate, Kageyama, is a genius setter with a difficult personality.",
+      "japanese": "チームメイトの影山は、気難しい性格の天才セッターです。",
+      "additionalInfoEn": "A setter passes the ball so that a teammate can hit it over the net.",
+      "additionalInfoJa": "セッターとは、仲間がネットの向こうへ打てるようにボールを上げる役割の選手です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "teammate",
+          "pos": "名詞",
+          "meaningJa": "チームメイト"
+        },
+        {
+          "word": "genius",
+          "pos": "名詞",
+          "meaningJa": "天才"
+        },
+        {
+          "word": "personality",
+          "pos": "名詞",
+          "meaningJa": "性格"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a difficult personality",
+        "ja": "気難しい性格"
+      },
+      "explanationJa": "「difficult」は「難しい」のほか、人について「扱いにくい・気難しい」という意味もあります。"
+    },
+    {
+      "id": "sent-haikyu-invincible-duo-4",
+      "english": "Kageyama tells Hinata, \"As long as I'm here, you're invincible.\"",
+      "japanese": "影山は日向に「俺がいれば、お前は最強だ」と言います。",
+      "additionalInfoEn": "The Japanese line is 「俺がいれば、お前は最強だ」, and it marks the start of their famous quick attack.",
+      "additionalInfoJa": "日本語のセリフは「俺がいれば、お前は最強だ」で、二人の有名な速攻の始まりを告げる言葉です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "tells",
+          "pos": "動詞",
+          "meaningJa": "言う、伝える"
+        },
+        {
+          "word": "As long as",
+          "pos": "接続詞",
+          "meaningJa": "〜する限り"
+        },
+        {
+          "word": "invincible",
+          "pos": "形容詞",
+          "meaningJa": "無敵の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "As long as I'm here",
+        "ja": "俺がいる限り"
+      },
+      "explanationJa": "「as long as ~」は「〜する限り・〜さえすれば」という条件を表します。"
+    },
+    {
+      "id": "sent-haikyu-invincible-duo-5",
+      "english": "After the manga became a hit, more students wanted to play volleyball.",
+      "japanese": "この漫画がヒットした後、バレーボールをやりたがる学生が増えました。",
+      "additionalInfoEn": "The anime and the 2024 movie also helped spread the sport's popularity.",
+      "additionalInfoJa": "アニメや2024年の映画も、バレーボール人気を広げる手助けをしました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "hit",
+          "pos": "名詞",
+          "meaningJa": "ヒット作、大当たり"
+        },
+        {
+          "word": "students",
+          "pos": "名詞",
+          "meaningJa": "学生、生徒"
+        },
+        {
+          "word": "wanted",
+          "pos": "動詞",
+          "meaningJa": "〜したがった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became a hit",
+        "ja": "ヒットした"
+      },
+      "explanationJa": "「become a hit」で「ヒットする・大当たりする」。歌や映画にも使えます。"
+    }
+  ]
+}

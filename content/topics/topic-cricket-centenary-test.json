@@ -1,0 +1,167 @@
+{
+  "id": "topic-cricket-centenary-test",
+  "categoryId": "sports",
+  "titleEn": "Cricket's Five-Day Matches and a Perfect Coincidence",
+  "titleJa": "5日間続くクリケットと奇跡の偶然",
+  "subtitleJa": "100年の時を越えて、まったく同じ点差が再現されました。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-11-06",
+  "sentences": [
+    {
+      "id": "sent-cricket-centenary-test-1",
+      "english": "A traditional Test match in cricket can last as long as five days.",
+      "japanese": "クリケットの伝統的な「テストマッチ」は、5日間も続くことがあります。",
+      "additionalInfoEn": "Players even stop for lunch and tea breaks during each day's play.",
+      "additionalInfoJa": "選手たちは毎日の試合の途中で、ランチやティーの休憩までとります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "traditional",
+          "pos": "形容詞",
+          "meaningJa": "伝統的な"
+        },
+        {
+          "word": "match",
+          "pos": "名詞",
+          "meaningJa": "試合"
+        },
+        {
+          "word": "last",
+          "pos": "動詞",
+          "meaningJa": "続く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as long as five days",
+        "ja": "5日間も"
+      },
+      "explanationJa": "「as long as + 期間」で「〜もの長さ」。長さを強調する言い方です。"
+    },
+    {
+      "id": "sent-cricket-centenary-test-2",
+      "english": "Surprisingly, after all that time, the match can still end in a draw.",
+      "japanese": "驚いたことに、それだけ時間をかけても、試合が引き分けで終わることがあります。",
+      "additionalInfoEn": "A draw happens when time runs out before either team can complete a win.",
+      "additionalInfoJa": "どちらのチームも勝利を決めきれないまま時間切れになると、引き分けになります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "驚いたことに"
+        },
+        {
+          "word": "still",
+          "pos": "副詞",
+          "meaningJa": "それでも"
+        },
+        {
+          "word": "draw",
+          "pos": "名詞",
+          "meaningJa": "引き分け"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "end in a draw",
+        "ja": "引き分けに終わる"
+      },
+      "explanationJa": "「end in + 結果」で「〜という結果に終わる」。「end in failure（失敗に終わる）」などにも使えます。"
+    },
+    {
+      "id": "sent-cricket-centenary-test-3",
+      "english": "The first official Test match was played between Australia and England in Melbourne in 1877.",
+      "japanese": "最初の公式テストマッチは、1877年にメルボルンでオーストラリアとイングランドの間で行われました。",
+      "additionalInfoEn": "Australia won that historic match by 45 runs.",
+      "additionalInfoJa": "オーストラリアがその歴史的な試合に45ラン差で勝ちました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "official",
+          "pos": "形容詞",
+          "meaningJa": "公式の"
+        },
+        {
+          "word": "played",
+          "pos": "動詞",
+          "meaningJa": "行われた"
+        },
+        {
+          "word": "between",
+          "pos": "前置詞",
+          "meaningJa": "〜の間で"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "between A and B",
+        "ja": "AとBの間で"
+      },
+      "explanationJa": "「be played」は試合が「行われる」。スポーツの受け身でよく使われます。"
+    },
+    {
+      "id": "sent-cricket-centenary-test-4",
+      "english": "A hundred years later, the two teams met in Melbourne again for a special Centenary Test.",
+      "japanese": "100年後、両チームは特別な「センテナリー（100周年）テスト」のため、再びメルボルンで対戦しました。",
+      "additionalInfoEn": "The celebration match was held in March 1977.",
+      "additionalInfoJa": "この記念試合は1977年3月に行われました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "later",
+          "pos": "副詞",
+          "meaningJa": "あとで"
+        },
+        {
+          "word": "met",
+          "pos": "動詞",
+          "meaningJa": "対戦した、会った"
+        },
+        {
+          "word": "Centenary",
+          "pos": "名詞",
+          "meaningJa": "100周年"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "A hundred years later",
+        "ja": "100年後"
+      },
+      "explanationJa": "「期間 + later」で「〜後に」。過去の出来事から見た「その〜後」を表します。"
+    },
+    {
+      "id": "sent-cricket-centenary-test-5",
+      "english": "Incredibly, Australia won by exactly 45 runs again, matching the original result.",
+      "japanese": "信じられないことに、オーストラリアはまたしてもちょうど45ラン差で勝ち、最初の試合と同じ結果になりました。",
+      "additionalInfoEn": "Fans still remember it as one of the greatest coincidences in sports history.",
+      "additionalInfoJa": "ファンは今でも、スポーツ史上屈指の偶然として覚えています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Incredibly",
+          "pos": "副詞",
+          "meaningJa": "信じられないことに"
+        },
+        {
+          "word": "matching",
+          "pos": "動詞",
+          "meaningJa": "一致すること"
+        },
+        {
+          "word": "original",
+          "pos": "形容詞",
+          "meaningJa": "最初の、元の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "matching the original result",
+        "ja": "最初の結果と一致して"
+      },
+      "explanationJa": "文末の「, matching 〜」は、前の出来事に「そして〜と一致した」と情報を加える分詞構文です。"
+    }
+  ]
+}

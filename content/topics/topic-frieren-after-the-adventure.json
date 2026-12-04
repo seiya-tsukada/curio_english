@@ -1,0 +1,167 @@
+{
+  "id": "topic-frieren-after-the-adventure",
+  "categoryId": "manga",
+  "titleEn": "Frieren: A Story That Starts After the Adventure",
+  "titleJa": "葬送のフリーレン、冒険が終わった後から始まる物語",
+  "subtitleJa": "千年以上生きるエルフが、仲間の死をきっかけに「人を知る」旅に出ます。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-09",
+  "sentences": [
+    {
+      "id": "sent-frieren-after-the-adventure-1",
+      "english": "Frieren: Beyond Journey's End is a fantasy manga that started in 2020.",
+      "japanese": "『葬送のフリーレン』は、2020年に始まったファンタジー漫画です。",
+      "additionalInfoEn": "The story is by Kanehito Yamada, and the art is by Tsukasa Abe.",
+      "additionalInfoJa": "原作は山田鐘人さん、作画はアベツカサさんです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "fantasy",
+          "pos": "名詞",
+          "meaningJa": "ファンタジー"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "started in 2020",
+        "ja": "2020年に始まった"
+      },
+      "explanationJa": "「Beyond Journey's End」は「旅の終わりのその先へ」という意味の英語タイトルです。"
+    },
+    {
+      "id": "sent-frieren-after-the-adventure-2",
+      "english": "Most fantasy stories end when the heroes beat the Demon King.",
+      "japanese": "多くのファンタジー物語は、勇者たちが魔王を倒したところで終わります。",
+      "additionalInfoEn": "Frieren does the opposite and begins right after that big victory.",
+      "additionalInfoJa": "『フリーレン』はその逆で、その大勝利の直後から物語が始まります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Most",
+          "pos": "形容詞",
+          "meaningJa": "ほとんどの"
+        },
+        {
+          "word": "end",
+          "pos": "動詞",
+          "meaningJa": "終わる"
+        },
+        {
+          "word": "beat",
+          "pos": "動詞",
+          "meaningJa": "倒す、打ち負かす"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Most ~ stories",
+        "ja": "ほとんどの〜な物語"
+      },
+      "explanationJa": "「most + 名詞」で「ほとんどの〜」。most people（ほとんどの人）のように使います。"
+    },
+    {
+      "id": "sent-frieren-after-the-adventure-3",
+      "english": "The hero is Frieren, an elf mage who can live for over a thousand years.",
+      "japanese": "主人公のフリーレンは、千年以上生きることのできるエルフの魔法使いです。",
+      "additionalInfoEn": "For her, a ten-year journey with friends feels very short.",
+      "additionalInfoJa": "彼女にとって、仲間との10年の旅はとても短く感じられます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "elf",
+          "pos": "名詞",
+          "meaningJa": "エルフ"
+        },
+        {
+          "word": "mage",
+          "pos": "名詞",
+          "meaningJa": "魔法使い"
+        },
+        {
+          "word": "thousand",
+          "pos": "名詞",
+          "meaningJa": "千"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "over a thousand years",
+        "ja": "千年以上"
+      },
+      "explanationJa": "「over + 数字」は「〜を超えて・〜以上」。more than とほぼ同じ意味です。"
+    },
+    {
+      "id": "sent-frieren-after-the-adventure-4",
+      "english": "When her human friend grows old and dies, she wishes she had known him better.",
+      "japanese": "人間の仲間が年を取って亡くなったとき、彼女はもっと彼を知っておけばよかったと思います。",
+      "additionalInfoEn": "So she starts a new journey to understand people and their short lives.",
+      "additionalInfoJa": "そこで彼女は、人間とその短い人生を理解するための新しい旅に出ます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "human",
+          "pos": "形容詞",
+          "meaningJa": "人間の"
+        },
+        {
+          "word": "grows",
+          "pos": "動詞",
+          "meaningJa": "（〜に）なる"
+        },
+        {
+          "word": "wishes",
+          "pos": "動詞",
+          "meaningJa": "〜ならよかったと思う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wishes she had known ~",
+        "ja": "〜を知っていればよかったと思う"
+      },
+      "explanationJa": "「wish + had + 過去分詞」で「〜していればよかったのに」という過去への後悔を表します。"
+    },
+    {
+      "id": "sent-frieren-after-the-adventure-5",
+      "english": "The manga won the Manga Taisho award in 2021.",
+      "japanese": "この漫画は、2021年にマンガ大賞を受賞しました。",
+      "additionalInfoEn": "The first episode of its anime aired in 2023 as a two-hour TV special.",
+      "additionalInfoJa": "アニメの第1話は、2023年に2時間のテレビスペシャルとして放送されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "won",
+          "pos": "動詞",
+          "meaningJa": "獲得した（winの過去形）"
+        },
+        {
+          "word": "award",
+          "pos": "名詞",
+          "meaningJa": "賞"
+        },
+        {
+          "word": "in",
+          "pos": "前置詞",
+          "meaningJa": "〜に（年）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "won the award",
+        "ja": "賞を獲得した"
+      },
+      "explanationJa": "「win an award」で「賞を取る」。win は試合だけでなく賞にも使えます。"
+    }
+  ]
+}

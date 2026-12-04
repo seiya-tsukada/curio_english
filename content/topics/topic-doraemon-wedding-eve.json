@@ -1,0 +1,167 @@
+{
+  "id": "topic-doraemon-wedding-eve",
+  "categoryId": "manga",
+  "titleEn": "Doraemon: A Father's Words on the Wedding Eve",
+  "titleJa": "ドラえもん「のび太の結婚前夜」のしずかパパの言葉",
+  "subtitleJa": "ドジなのび太の本当の良さを、しずかちゃんのお父さんが語ります。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-13",
+  "sentences": [
+    {
+      "id": "sent-doraemon-wedding-eve-1",
+      "english": "Doraemon is a manga about a robot cat who travels back from the future.",
+      "japanese": "『ドラえもん』は、未来からやって来たネコ型ロボットの漫画です。",
+      "additionalInfoEn": "Created by Fujiko F. Fujio, it first appeared in children's magazines in 1969.",
+      "additionalInfoJa": "藤子・F・不二雄さんが生み出し、1969年に子ども向けの雑誌で初めて登場しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "robot",
+          "pos": "名詞",
+          "meaningJa": "ロボット"
+        },
+        {
+          "word": "travels",
+          "pos": "動詞",
+          "meaningJa": "移動する、旅する"
+        },
+        {
+          "word": "future",
+          "pos": "名詞",
+          "meaningJa": "未来"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "from the future",
+        "ja": "未来から"
+      },
+      "explanationJa": "「travel back from ~」で「〜から戻ってくる」。時間旅行の話でよく使います。"
+    },
+    {
+      "id": "sent-doraemon-wedding-eve-2",
+      "english": "He comes to help Nobita, a kind but clumsy boy who often fails.",
+      "japanese": "彼は、やさしいけれどドジでよく失敗する少年、のび太を助けにやって来ます。",
+      "additionalInfoEn": "Doraemon's birthday is said to be September 3, 2112.",
+      "additionalInfoJa": "ドラえもんの誕生日は2112年9月3日とされています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "kind",
+          "pos": "形容詞",
+          "meaningJa": "やさしい"
+        },
+        {
+          "word": "clumsy",
+          "pos": "形容詞",
+          "meaningJa": "不器用な、ドジな"
+        },
+        {
+          "word": "fails",
+          "pos": "動詞",
+          "meaningJa": "失敗する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "kind but clumsy",
+        "ja": "やさしいけれどドジな"
+      },
+      "explanationJa": "「形容詞 + but + 形容詞」で、良い面と弱い面を一度に表現できます。"
+    },
+    {
+      "id": "sent-doraemon-wedding-eve-3",
+      "english": "In one story, Nobita uses a time machine to visit his own wedding eve.",
+      "japanese": "あるお話で、のび太はタイムマシンを使って自分の結婚式の前夜を見に行きます。",
+      "additionalInfoEn": "This story is called 「のび太の結婚前夜」, or \"The Night Before Nobita's Wedding.\"",
+      "additionalInfoJa": "このお話は「のび太の結婚前夜」というタイトルです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "time machine",
+          "pos": "名詞",
+          "meaningJa": "タイムマシン"
+        },
+        {
+          "word": "visit",
+          "pos": "動詞",
+          "meaningJa": "訪れる"
+        },
+        {
+          "word": "eve",
+          "pos": "名詞",
+          "meaningJa": "前夜"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wedding eve",
+        "ja": "結婚式の前夜"
+      },
+      "explanationJa": "「eve」は「前夜」。Christmas Eve（クリスマスイブ）の eve と同じ言葉です。"
+    },
+    {
+      "id": "sent-doraemon-wedding-eve-4",
+      "english": "There, Shizuka's father explains why Nobita is a good choice for his daughter.",
+      "japanese": "そこで、しずかちゃんのお父さんは、なぜのび太が娘にふさわしいのかを語ります。",
+      "additionalInfoEn": "He says Nobita wishes for others' happiness and feels sad at their misfortune.",
+      "additionalInfoJa": "お父さんは、のび太は人の幸せを願い、人の不幸を悲しむことのできる人だと言います。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "father",
+          "pos": "名詞",
+          "meaningJa": "父親"
+        },
+        {
+          "word": "choice",
+          "pos": "名詞",
+          "meaningJa": "選択、選ばれる人"
+        },
+        {
+          "word": "daughter",
+          "pos": "名詞",
+          "meaningJa": "娘"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "explains why ~",
+        "ja": "なぜ〜なのかを説明する"
+      },
+      "explanationJa": "「explain why + 文」で「なぜ〜なのかを説明する」。理由を伝えるときの便利な形です。"
+    },
+    {
+      "id": "sent-doraemon-wedding-eve-5",
+      "english": "In other words, being kind matters more than being smart or strong.",
+      "japanese": "つまり、賢さや強さよりも、やさしさのほうが大切だということです。",
+      "additionalInfoEn": "This episode was also used in the 3D movie \"Stand by Me Doraemon\" in 2014.",
+      "additionalInfoJa": "このお話は、2014年の3D映画『STAND BY ME ドラえもん』にも使われました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "In other words",
+          "pos": "副詞句",
+          "meaningJa": "言いかえれば、つまり"
+        },
+        {
+          "word": "matters",
+          "pos": "動詞",
+          "meaningJa": "重要である"
+        },
+        {
+          "word": "smart",
+          "pos": "形容詞",
+          "meaningJa": "賢い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "matters more than ~",
+        "ja": "〜よりも大切だ"
+      },
+      "explanationJa": "「matter」は動詞で「重要である」。What matters most is ~（一番大切なのは〜）もよく使います。"
+    }
+  ]
+}

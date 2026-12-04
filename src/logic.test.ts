@@ -14,8 +14,8 @@ import {
   toggleSavedVocab,
 } from './utils/storage';
 
-test('content dataset meets minimum 6 categories, 30 topics, and 150 sentences', () => {
-  assert.equal(CATEGORIES.length, 6);
+test('content dataset meets minimum 10 categories, 30 topics, and 150 sentences', () => {
+  assert.equal(CATEGORIES.length, 10);
   assert.ok(TOPICS.length >= 30, `Expected >=30 topics, got ${TOPICS.length}`);
   assert.ok(
     ALL_SENTENCES.length >= 150,

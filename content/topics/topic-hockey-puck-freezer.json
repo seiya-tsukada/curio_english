@@ -1,0 +1,167 @@
+{
+  "id": "topic-hockey-puck-freezer",
+  "categoryId": "sports",
+  "titleEn": "Why Hockey Pucks Are Frozen",
+  "titleJa": "アイスホッケーのパックは冷凍される",
+  "subtitleJa": "試合前に冷凍庫へ。パックを冷やすのにはわけがあります。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-13",
+  "sentences": [
+    {
+      "id": "sent-hockey-puck-freezer-1",
+      "english": "An ice hockey puck is a hard, flat disk made of black rubber.",
+      "japanese": "アイスホッケーのパックは、黒いゴムでできた硬くて平たい円盤です。",
+      "additionalInfoEn": "An official NHL puck is one inch thick and three inches across.",
+      "additionalInfoJa": "NHLの公式パックは、厚さ1インチ（約2.5センチ）、直径3インチ（約7.6センチ）です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "hard",
+          "pos": "形容詞",
+          "meaningJa": "硬い"
+        },
+        {
+          "word": "flat",
+          "pos": "形容詞",
+          "meaningJa": "平らな"
+        },
+        {
+          "word": "rubber",
+          "pos": "名詞",
+          "meaningJa": "ゴム"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made of",
+        "ja": "〜でできた"
+      },
+      "explanationJa": "「made of 〜」は材料がそのまま見えるとき、「made from 〜」は材料が変化しているときによく使います。"
+    },
+    {
+      "id": "sent-hockey-puck-freezer-2",
+      "english": "Before games, pucks are kept in a freezer to make them very cold.",
+      "japanese": "試合の前、パックはとても冷たくするために冷凍庫に保管されます。",
+      "additionalInfoEn": "Teams keep them well below freezing until they are needed.",
+      "additionalInfoJa": "使うときまで、チームは氷点下でしっかり冷やしておきます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "kept",
+          "pos": "動詞",
+          "meaningJa": "保管された（keepの過去分詞）"
+        },
+        {
+          "word": "freezer",
+          "pos": "名詞",
+          "meaningJa": "冷凍庫"
+        },
+        {
+          "word": "cold",
+          "pos": "形容詞",
+          "meaningJa": "冷たい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "make them very cold",
+        "ja": "それらをとても冷たくする"
+      },
+      "explanationJa": "「make + 物 + 形容詞」で「物を〜の状態にする」。「make you happy」などと同じ形です。"
+    },
+    {
+      "id": "sent-hockey-puck-freezer-3",
+      "english": "A frozen puck slides smoothly and does not bounce much on the ice.",
+      "japanese": "冷えたパックは氷の上をなめらかに滑り、あまり跳ねません。",
+      "additionalInfoEn": "A warm puck becomes a little bouncy, like a rubber ball.",
+      "additionalInfoJa": "温かいパックは、ゴムボールのように少し弾みやすくなります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "frozen",
+          "pos": "形容詞",
+          "meaningJa": "凍った"
+        },
+        {
+          "word": "slides",
+          "pos": "動詞",
+          "meaningJa": "滑る"
+        },
+        {
+          "word": "bounce",
+          "pos": "動詞",
+          "meaningJa": "跳ねる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "does not bounce much",
+        "ja": "あまり跳ねない"
+      },
+      "explanationJa": "「not 〜 much」で「あまり〜ない」。完全な否定ではなく程度を弱めます。"
+    },
+    {
+      "id": "sent-hockey-puck-freezer-4",
+      "english": "During a game, pucks warm up quickly, so officials change them often.",
+      "japanese": "試合中、パックはすぐに温まるので、審判はよく交換します。",
+      "additionalInfoEn": "In a professional game, dozens of pucks may be used.",
+      "additionalInfoJa": "プロの試合では、何十個ものパックが使われることもあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "During",
+          "pos": "前置詞",
+          "meaningJa": "〜のあいだ"
+        },
+        {
+          "word": "warm up",
+          "pos": "句動詞",
+          "meaningJa": "温まる"
+        },
+        {
+          "word": "officials",
+          "pos": "名詞",
+          "meaningJa": "審判員、役員"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "warm up quickly",
+        "ja": "すぐに温まる"
+      },
+      "explanationJa": "「during + 名詞」で「〜のあいだに」。後ろに文（主語＋動詞）を続けるときは「while」を使います。"
+    },
+    {
+      "id": "sent-hockey-puck-freezer-5",
+      "english": "A cold puck helps players pass and shoot more accurately.",
+      "japanese": "冷たいパックのおかげで、選手はより正確にパスやシュートができます。",
+      "additionalInfoEn": "The hardest shots can send a puck flying at over 150 kilometers per hour.",
+      "additionalInfoJa": "最も強いシュートでは、パックは時速150キロ以上で飛んでいきます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "helps",
+          "pos": "動詞",
+          "meaningJa": "助ける"
+        },
+        {
+          "word": "shoot",
+          "pos": "動詞",
+          "meaningJa": "シュートする"
+        },
+        {
+          "word": "accurately",
+          "pos": "副詞",
+          "meaningJa": "正確に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "helps players pass",
+        "ja": "選手がパスするのを助ける"
+      },
+      "explanationJa": "「help + 人 + 動詞の原形」で「人が〜するのを助ける」。to はなくてもOKです。"
+    }
+  ]
+}

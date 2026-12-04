@@ -1,0 +1,167 @@
+{
+  "id": "topic-blue-lock-egoist-strikers",
+  "categoryId": "manga",
+  "titleEn": "Blue Lock: Building the World's Most Selfish Striker",
+  "titleJa": "ブルーロック、世界一のエゴイストを生み出す計画",
+  "subtitleJa": "「チームワーク」ではなく「エゴ」を武器にする、型破りなサッカー漫画。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-06",
+  "sentences": [
+    {
+      "id": "sent-blue-lock-egoist-strikers-1",
+      "english": "Blue Lock is a soccer manga that began in Weekly Shonen Magazine in 2018.",
+      "japanese": "『ブルーロック』は、2018年に「週刊少年マガジン」で始まったサッカー漫画です。",
+      "additionalInfoEn": "The story is by Muneyuki Kaneshiro, and the art is by Yusuke Nomura.",
+      "additionalInfoJa": "原作は金城宗幸さん、作画はノ村優介さんです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "soccer",
+          "pos": "名詞",
+          "meaningJa": "サッカー"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "Weekly",
+          "pos": "形容詞",
+          "meaningJa": "週刊の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began in 2018",
+        "ja": "2018年に始まった"
+      },
+      "explanationJa": "「weekly」は「毎週の・週刊の」。monthly（月刊の）、daily（毎日の）も一緒に覚えましょう。"
+    },
+    {
+      "id": "sent-blue-lock-egoist-strikers-2",
+      "english": "In the story, Japan creates a strange project after losing at the World Cup.",
+      "japanese": "物語では、日本がワールドカップで敗れた後、奇妙なプロジェクトを立ち上げます。",
+      "additionalInfoEn": "The project is called Blue Lock, and it is led by an odd coach named Jinpachi Ego.",
+      "additionalInfoJa": "そのプロジェクトは「ブルーロック」と呼ばれ、絵心甚八という風変わりなコーチが率いています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "creates",
+          "pos": "動詞",
+          "meaningJa": "作り出す"
+        },
+        {
+          "word": "strange",
+          "pos": "形容詞",
+          "meaningJa": "奇妙な"
+        },
+        {
+          "word": "losing",
+          "pos": "動詞",
+          "meaningJa": "負けること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "after losing ~",
+        "ja": "〜で負けた後"
+      },
+      "explanationJa": "「after + 〜ing」で「〜した後で」。前置詞の後ろの動詞は ing 形になります。"
+    },
+    {
+      "id": "sent-blue-lock-egoist-strikers-3",
+      "english": "Three hundred young strikers compete in a facility, and only one can win.",
+      "japanese": "300人の若いストライカーが施設で競い合い、勝ち残れるのはたった一人です。",
+      "additionalInfoEn": "Players who lose are removed and may never play for Japan's national team.",
+      "additionalInfoJa": "負けた選手は脱落し、二度と日本代表としてプレーできないかもしれません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "strikers",
+          "pos": "名詞",
+          "meaningJa": "ストライカー、点取り屋"
+        },
+        {
+          "word": "compete",
+          "pos": "動詞",
+          "meaningJa": "競う"
+        },
+        {
+          "word": "facility",
+          "pos": "名詞",
+          "meaningJa": "施設"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "only one can win",
+        "ja": "勝てるのは一人だけ"
+      },
+      "explanationJa": "「compete」は「競争する」。名詞は competition（競争・大会）です。"
+    },
+    {
+      "id": "sent-blue-lock-egoist-strikers-4",
+      "english": "The coach believes a great striker must be an egoist, not a team player.",
+      "japanese": "コーチは、すごいストライカーはチームプレーヤーではなくエゴイストでなければならないと考えています。",
+      "additionalInfoEn": "This idea was surprising because Japanese sports stories usually praise teamwork.",
+      "additionalInfoJa": "日本のスポーツ漫画はふつうチームワークをたたえるので、この考えは意外でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "coach",
+          "pos": "名詞",
+          "meaningJa": "コーチ"
+        },
+        {
+          "word": "believes",
+          "pos": "動詞",
+          "meaningJa": "信じている、考えている"
+        },
+        {
+          "word": "egoist",
+          "pos": "名詞",
+          "meaningJa": "利己主義者、エゴイスト"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "A, not B",
+        "ja": "BではなくA"
+      },
+      "explanationJa": "「A, not B」で「BではなくA」。一番言いたいことを先に置く形です。"
+    },
+    {
+      "id": "sent-blue-lock-egoist-strikers-5",
+      "english": "Its anime started in October 2022, just before the real World Cup began.",
+      "japanese": "アニメは2022年10月、本物のワールドカップが始まる直前に放送が始まりました。",
+      "additionalInfoEn": "At that World Cup, Japan's real team surprised fans by beating Germany and Spain.",
+      "additionalInfoJa": "そのワールドカップで、日本代表はドイツとスペインに勝ってファンを驚かせました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "just",
+          "pos": "副詞",
+          "meaningJa": "ちょうど"
+        },
+        {
+          "word": "real",
+          "pos": "形容詞",
+          "meaningJa": "本物の、現実の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "just before ~",
+        "ja": "〜の直前に"
+      },
+      "explanationJa": "「just before ~」で「〜の直前に」。just は時間をぴったり強調します。"
+    }
+  ]
+}

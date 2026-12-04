@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-totoro-name-mixup",
+  "categoryId": "anime",
+  "titleEn": "How Totoro Got His Name",
+  "titleJa": "「トトロ」という名前のひみつ",
+  "subtitleJa": "メイが叫んだ「トトロ！」には、ちょっとかわいい由来が隠れていた。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-12",
+  "sentences": [
+    {
+      "id": "sent-anime-totoro-name-mixup-1",
+      "english": "My Neighbor Totoro is a 1988 Studio Ghibli film about two sisters in the countryside.",
+      "japanese": "「となりのトトロ」は、田舎で暮らす2人の姉妹を描いた1988年のスタジオジブリ作品です。",
+      "additionalInfoEn": "Satsuki and her little sister Mei move to an old house with their father.",
+      "additionalInfoJa": "サツキと妹のメイは、お父さんと一緒に古い家に引っ越してきます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Neighbor",
+          "pos": "名詞",
+          "meaningJa": "となりの人、隣人"
+        },
+        {
+          "word": "sisters",
+          "pos": "名詞",
+          "meaningJa": "姉妹（sisterの複数形）"
+        },
+        {
+          "word": "countryside",
+          "pos": "名詞",
+          "meaningJa": "田舎"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a film about ~",
+        "ja": "〜についての映画"
+      },
+      "explanationJa": "「about」は「〜について」。「a film about + 内容」で映画のあらすじを一言で紹介できます。"
+    },
+    {
+      "id": "sent-anime-totoro-name-mixup-2",
+      "english": "One day, little Mei finds a big, furry creature sleeping in the forest.",
+      "japanese": "ある日、小さなメイは、森で眠っている大きくてふわふわの生き物を見つけます。",
+      "additionalInfoEn": "Mei is only about four years old, but she is not afraid of the giant creature at all.",
+      "additionalInfoJa": "メイはまだ4歳ほどですが、その大きな生き物を少しもこわがりません。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "furry",
+          "pos": "形容詞",
+          "meaningJa": "毛がふさふさの"
+        },
+        {
+          "word": "creature",
+          "pos": "名詞",
+          "meaningJa": "生き物"
+        },
+        {
+          "word": "forest",
+          "pos": "名詞",
+          "meaningJa": "森"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "One day,",
+        "ja": "ある日、"
+      },
+      "explanationJa": "「find + 名詞 + -ing」で「〜が…しているのを見つける」という意味になります。"
+    },
+    {
+      "id": "sent-anime-totoro-name-mixup-3",
+      "english": "Mei happily tells her sister that the creature's name is \"Totoro!\"",
+      "japanese": "メイはうれしそうに、その生き物の名前は「トトロ！」だとお姉ちゃんに話します。",
+      "additionalInfoEn": "Satsuki guesses that Mei means the troll from one of their picture books.",
+      "additionalInfoJa": "サツキは、メイが絵本に出てくる「トロル」のことを言っているのだと考えます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "happily",
+          "pos": "副詞",
+          "meaningJa": "うれしそうに"
+        },
+        {
+          "word": "tells",
+          "pos": "動詞",
+          "meaningJa": "話す、伝える"
+        },
+        {
+          "word": "name",
+          "pos": "名詞",
+          "meaningJa": "名前"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "tells her sister that ~",
+        "ja": "姉に〜だと話す"
+      },
+      "explanationJa": "「tell + 人 + that 〜」で「人に〜だと伝える」。誰に話したかをすぐ後ろに置きます。"
+    },
+    {
+      "id": "sent-anime-totoro-name-mixup-4",
+      "english": "In Japanese, \"troll\" is pronounced \"tororu,\" which sounds a lot like Totoro.",
+      "japanese": "日本語では「troll」は「トロル」と発音され、「トトロ」にとてもよく似た響きです。",
+      "additionalInfoEn": "So the famous name may come from a little girl's cute way of saying a word.",
+      "additionalInfoJa": "つまり、あの有名な名前は、小さな女の子のかわいい言い方から生まれたのかもしれません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "pronounced",
+          "pos": "動詞",
+          "meaningJa": "発音される"
+        },
+        {
+          "word": "sounds",
+          "pos": "動詞",
+          "meaningJa": "〜に聞こえる"
+        },
+        {
+          "word": "like",
+          "pos": "前置詞",
+          "meaningJa": "〜のように"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "sounds a lot like ~",
+        "ja": "〜にとてもよく似て聞こえる"
+      },
+      "explanationJa": "「sound like 〜」は「〜のように聞こえる」。「a lot」を入れると「すごく似ている」と強調できます。"
+    },
+    {
+      "id": "sent-anime-totoro-name-mixup-5",
+      "english": "Today, Totoro's smiling face is the logo of Studio Ghibli itself.",
+      "japanese": "今では、トトロの笑顔はスタジオジブリそのもののロゴになっています。",
+      "additionalInfoEn": "You can see him at the start of Ghibli films and on countless toys and goods.",
+      "additionalInfoJa": "ジブリ映画の始まりや、数えきれないほどのおもちゃやグッズで、トトロの姿を見ることができます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "smiling",
+          "pos": "形容詞",
+          "meaningJa": "笑っている"
+        },
+        {
+          "word": "logo",
+          "pos": "名詞",
+          "meaningJa": "ロゴ"
+        },
+        {
+          "word": "itself",
+          "pos": "代名詞",
+          "meaningJa": "それ自体、そのもの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Studio Ghibli itself",
+        "ja": "スタジオジブリそのもの"
+      },
+      "explanationJa": "「名詞 + itself」で「〜そのもの」と強調できます。ここでは「ジブリという会社自体の」という意味です。"
+    }
+  ]
+}

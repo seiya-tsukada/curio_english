@@ -26,7 +26,7 @@ describe('validateTopicFiles', () => {
 
   test('reports schema errors with the file name', () => {
     const errors = validateTopicFiles([
-      { fileName: valid.fileName, data: { ...(valid.data as object), categoryId: 'sports' } },
+      { fileName: valid.fileName, data: { ...(valid.data as object), categoryId: 'not-a-category' } },
     ]);
     expect(errors).toHaveLength(1);
     expect(errors[0]).toContain(valid.fileName);

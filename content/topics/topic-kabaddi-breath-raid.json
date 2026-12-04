@@ -1,0 +1,167 @@
+{
+  "id": "topic-kabaddi-breath-raid",
+  "categoryId": "sports",
+  "titleEn": "Kabaddi: The Sport of Holding Your Breath",
+  "titleJa": "息を止めて攻める「カバディ」",
+  "subtitleJa": "鬼ごっことレスリングを合わせたような、南アジアの伝統スポーツ。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-14",
+  "sentences": [
+    {
+      "id": "sent-kabaddi-breath-raid-1",
+      "english": "Kabaddi is a team sport from South Asia that mixes tag and wrestling.",
+      "japanese": "カバディは、鬼ごっことレスリングを組み合わせたような南アジアのチームスポーツです。",
+      "additionalInfoEn": "It has ancient roots in India and is the national sport of Bangladesh.",
+      "additionalInfoJa": "インドに古くからのルーツがあり、バングラデシュでは国技になっています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "team",
+          "pos": "名詞",
+          "meaningJa": "チーム"
+        },
+        {
+          "word": "mixes",
+          "pos": "動詞",
+          "meaningJa": "組み合わせる"
+        },
+        {
+          "word": "tag",
+          "pos": "名詞",
+          "meaningJa": "鬼ごっこ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a team sport that ~",
+        "ja": "〜するチームスポーツ"
+      },
+      "explanationJa": "「that mixes 〜」は関係代名詞で、前の「a team sport」を詳しく説明しています。"
+    },
+    {
+      "id": "sent-kabaddi-breath-raid-2",
+      "english": "One player, called the raider, runs into the other team's half alone.",
+      "japanese": "「レイダー」と呼ばれる1人の選手が、ひとりで相手チームの陣地に入っていきます。",
+      "additionalInfoEn": "Each team has seven players on the court at a time.",
+      "additionalInfoJa": "コートには、各チーム7人の選手が同時に立ちます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "raider",
+          "pos": "名詞",
+          "meaningJa": "攻撃する人、レイダー"
+        },
+        {
+          "word": "half",
+          "pos": "名詞",
+          "meaningJa": "半分、（コートの）陣地"
+        },
+        {
+          "word": "alone",
+          "pos": "副詞",
+          "meaningJa": "ひとりで"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the other team's half",
+        "ja": "相手チームの陣地"
+      },
+      "explanationJa": "「the other + 名詞」で「（2つのうち）もう一方の〜」。2チームの対戦にぴったりです。"
+    },
+    {
+      "id": "sent-kabaddi-breath-raid-3",
+      "english": "The raider tags defenders and tries to get back without being caught.",
+      "japanese": "レイダーは守備側の選手にタッチし、捕まらずに自陣へ戻ろうとします。",
+      "additionalInfoEn": "Every defender who is tagged is out, and the raider's team scores points.",
+      "additionalInfoJa": "タッチされた守備側の選手はアウトになり、レイダーのチームに得点が入ります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "tags",
+          "pos": "動詞",
+          "meaningJa": "タッチする"
+        },
+        {
+          "word": "defenders",
+          "pos": "名詞",
+          "meaningJa": "守備側の選手"
+        },
+        {
+          "word": "caught",
+          "pos": "動詞",
+          "meaningJa": "捕まえられる（catchの過去分詞）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "without being caught",
+        "ja": "捕まらずに"
+      },
+      "explanationJa": "「without being + 過去分詞」で「〜されずに」。受け身の -ing 形です。"
+    },
+    {
+      "id": "sent-kabaddi-breath-raid-4",
+      "english": "Traditionally, the raider keeps chanting \"kabaddi\" to show they are not breathing in.",
+      "japanese": "伝統的に、レイダーは息を吸っていないことを示すため「カバディ」と唱え続けます。",
+      "additionalInfoEn": "Modern games also give each raid a time limit of 30 seconds.",
+      "additionalInfoJa": "現代の試合では、1回の攻撃に30秒の制限時間も設けられています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Traditionally",
+          "pos": "副詞",
+          "meaningJa": "伝統的に"
+        },
+        {
+          "word": "chanting",
+          "pos": "動詞",
+          "meaningJa": "唱えること"
+        },
+        {
+          "word": "breathing",
+          "pos": "動詞",
+          "meaningJa": "呼吸すること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "keeps chanting",
+        "ja": "唱え続ける"
+      },
+      "explanationJa": "「breathe in」は「息を吸う」、「breathe out」は「息を吐く」。名詞は「breath」です。"
+    },
+    {
+      "id": "sent-kabaddi-breath-raid-5",
+      "english": "Professional leagues have turned kabaddi into a big TV sport in India.",
+      "japanese": "プロリーグのおかげで、カバディはインドでテレビの人気スポーツになりました。",
+      "additionalInfoEn": "The Pro Kabaddi League started in 2014 and quickly drew huge audiences.",
+      "additionalInfoJa": "プロ・カバディ・リーグは2014年に始まり、すぐに大勢の視聴者を集めました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Professional",
+          "pos": "形容詞",
+          "meaningJa": "プロの"
+        },
+        {
+          "word": "leagues",
+          "pos": "名詞",
+          "meaningJa": "リーグ"
+        },
+        {
+          "word": "turned",
+          "pos": "動詞",
+          "meaningJa": "変えた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "turned A into B",
+        "ja": "AをBに変えた"
+      },
+      "explanationJa": "「turn A into B」で「AをBに変える」。変化をいきいきと伝えられます。"
+    }
+  ]
+}

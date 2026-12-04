@@ -1,0 +1,167 @@
+{
+  "id": "topic-jojo-good-grief",
+  "categoryId": "manga",
+  "titleEn": "JoJo's Bizarre Adventure: \"Good Grief\"",
+  "titleJa": "ジョジョの奇妙な冒険「やれやれだぜ」",
+  "subtitleJa": "クールな主人公の口ぐせと、世界に広がった「スタンド」の発明。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-02",
+  "sentences": [
+    {
+      "id": "sent-jojo-good-grief-1",
+      "english": "JoJo's Bizarre Adventure is a manga by Hirohiko Araki that began in 1987.",
+      "japanese": "『ジョジョの奇妙な冒険』は、1987年に始まった荒木飛呂彦さんの漫画です。",
+      "additionalInfoEn": "Each part has a new hero from the same family line, the Joestars.",
+      "additionalInfoJa": "各部ごとに、同じジョースター家の血を引く新しい主人公が登場します。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Bizarre",
+          "pos": "形容詞",
+          "meaningJa": "奇妙な"
+        },
+        {
+          "word": "Adventure",
+          "pos": "名詞",
+          "meaningJa": "冒険"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began in 1987",
+        "ja": "1987年に始まった"
+      },
+      "explanationJa": "「bizarre」は「とても奇妙な・風変わりな」。strange よりも強い驚きを表します。"
+    },
+    {
+      "id": "sent-jojo-good-grief-2",
+      "english": "In Part 3, the cool hero Jotaro Kujo often sighs, \"Good grief.\"",
+      "japanese": "第3部では、クールな主人公・空条承太郎がよく「やれやれだぜ」とため息をつきます。",
+      "additionalInfoEn": "In Japanese, his catchphrase is 「やれやれだぜ」.",
+      "additionalInfoJa": "日本語では、彼の口ぐせは「やれやれだぜ」です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "cool",
+          "pos": "形容詞",
+          "meaningJa": "クールな、かっこいい"
+        },
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく"
+        },
+        {
+          "word": "sighs",
+          "pos": "動詞",
+          "meaningJa": "ため息をつく"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Good grief",
+        "ja": "やれやれ"
+      },
+      "explanationJa": "「Good grief.」はあきれたときやうんざりしたときの「やれやれ」にあたる英語です。"
+    },
+    {
+      "id": "sent-jojo-good-grief-3",
+      "english": "Part 3 also introduced \"Stands,\" spirit-like powers that fight beside their users.",
+      "japanese": "第3部では、使い手のそばで戦う守護霊のような能力「スタンド」も登場しました。",
+      "additionalInfoEn": "Jotaro's Stand is called Star Platinum, and it punches incredibly fast.",
+      "additionalInfoJa": "承太郎のスタンドは「スタープラチナ」といい、信じられないほど速いパンチを繰り出します。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "introduced",
+          "pos": "動詞",
+          "meaningJa": "導入した、初登場させた"
+        },
+        {
+          "word": "powers",
+          "pos": "名詞",
+          "meaningJa": "能力"
+        },
+        {
+          "word": "beside",
+          "pos": "前置詞",
+          "meaningJa": "〜のそばで"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "fight beside ~",
+        "ja": "〜のそばで戦う"
+      },
+      "explanationJa": "「beside」は「〜のそばに」。besides（〜に加えて）と形が似ているので注意しましょう。"
+    },
+    {
+      "id": "sent-jojo-good-grief-4",
+      "english": "Many Stands and characters are named after Western bands and songs.",
+      "japanese": "多くのスタンドやキャラクターは、欧米のバンドや曲にちなんで名づけられています。",
+      "additionalInfoEn": "For example, one villain's Stand in Part 4 is called Killer Queen, like the song by Queen.",
+      "additionalInfoJa": "たとえば第4部の悪役のスタンドは、クイーンの曲と同じ「キラークイーン」という名前です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "named after",
+          "pos": "句動詞",
+          "meaningJa": "〜にちなんで名づけられた"
+        },
+        {
+          "word": "bands",
+          "pos": "名詞",
+          "meaningJa": "バンド"
+        },
+        {
+          "word": "songs",
+          "pos": "名詞",
+          "meaningJa": "歌、曲"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be named after ~",
+        "ja": "〜にちなんで名づけられる"
+      },
+      "explanationJa": "「be named after ~」で「〜にちなんで名づけられる」。人名や地名の由来でよく使います。"
+    },
+    {
+      "id": "sent-jojo-good-grief-5",
+      "english": "Araki's art is so stylish that he was even invited to the Louvre Museum.",
+      "japanese": "荒木さんの絵はとてもおしゃれで、ルーヴル美術館に招かれたことさえあります。",
+      "additionalInfoEn": "In 2009, he created a special comic for a Louvre exhibition about comics.",
+      "additionalInfoJa": "2009年、彼はルーヴルの漫画をテーマにした展覧会のために特別な作品を描きました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "stylish",
+          "pos": "形容詞",
+          "meaningJa": "おしゃれな"
+        },
+        {
+          "word": "invited",
+          "pos": "動詞",
+          "meaningJa": "招かれた"
+        },
+        {
+          "word": "Museum",
+          "pos": "名詞",
+          "meaningJa": "美術館、博物館"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was even invited to ~",
+        "ja": "〜に招かれたことさえある"
+      },
+      "explanationJa": "「even」を動詞の前に置くと「〜さえ」と、驚きを強調できます。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-tennis-love-score",
+  "categoryId": "sports",
+  "titleEn": "Why Zero Is \"Love\" in Tennis",
+  "titleJa": "テニスで0点を「ラブ」と呼ぶ理由",
+  "subtitleJa": "得点の呼び方には、今も解けない謎があります。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-29",
+  "sentences": [
+    {
+      "id": "sent-tennis-love-score-1",
+      "english": "In tennis, a score of zero points is called \"love.\"",
+      "japanese": "テニスでは、0点のことを「ラブ」と呼びます。",
+      "additionalInfoEn": "So a score of \"love-fifteen\" means zero to fifteen.",
+      "additionalInfoJa": "つまり「ラブ・フィフティーン」は、0対15という意味です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "score",
+          "pos": "名詞",
+          "meaningJa": "得点、スコア"
+        },
+        {
+          "word": "zero",
+          "pos": "名詞",
+          "meaningJa": "ゼロ"
+        },
+        {
+          "word": "points",
+          "pos": "名詞",
+          "meaningJa": "点（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is called",
+        "ja": "〜と呼ばれる"
+      },
+      "explanationJa": "「A is called B」で「AはBと呼ばれる」。名前や呼び方を説明する基本の形です。"
+    },
+    {
+      "id": "sent-tennis-love-score-2",
+      "english": "Nobody knows the origin for sure, but there are a few popular theories.",
+      "japanese": "由来ははっきりわかっていませんが、よく知られた説がいくつかあります。",
+      "additionalInfoEn": "Tennis scoring has been around for centuries, so its early history is unclear.",
+      "additionalInfoJa": "テニスの得点方法は何百年も前からあり、初期の歴史ははっきりしません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "origin",
+          "pos": "名詞",
+          "meaningJa": "起源、由来"
+        },
+        {
+          "word": "for sure",
+          "pos": "副詞句",
+          "meaningJa": "確かに、はっきりと"
+        },
+        {
+          "word": "theories",
+          "pos": "名詞",
+          "meaningJa": "説、理論（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for sure",
+        "ja": "確かに"
+      },
+      "explanationJa": "「Nobody knows for sure」は「確かなことは誰にもわからない」。会話でもよく使う言い方です。"
+    },
+    {
+      "id": "sent-tennis-love-score-3",
+      "english": "One idea says it comes from \"l'oeuf,\" the French word for egg.",
+      "japanese": "ひとつの説は、フランス語で卵を意味する「ルフ（l'oeuf）」から来たというものです。",
+      "additionalInfoEn": "An egg looks like a zero, but many historians doubt this story.",
+      "additionalInfoJa": "卵は0の形に似ていますが、この説を疑う歴史家も多くいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "idea",
+          "pos": "名詞",
+          "meaningJa": "考え、説"
+        },
+        {
+          "word": "French",
+          "pos": "形容詞",
+          "meaningJa": "フランス語の"
+        },
+        {
+          "word": "egg",
+          "pos": "名詞",
+          "meaningJa": "卵"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the French word for egg",
+        "ja": "卵を意味するフランス語"
+      },
+      "explanationJa": "「the 〇〇 word for 〜」で「〜を表す〇〇語の単語」。言葉の話題で便利です。"
+    },
+    {
+      "id": "sent-tennis-love-score-4",
+      "english": "Another says playing \"for love\" meant playing for nothing at all.",
+      "japanese": "別の説では、「for love（愛のために）」プレーするとは、何も得ずにプレーすることだったといいます。",
+      "additionalInfoEn": "In English, doing something \"for love\" can mean doing it without any reward.",
+      "additionalInfoJa": "英語で「for love」は、見返りなしに何かをするという意味にもなります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Another",
+          "pos": "代名詞",
+          "meaningJa": "もうひとつ（の説）"
+        },
+        {
+          "word": "meant",
+          "pos": "動詞",
+          "meaningJa": "意味した（meanの過去形）"
+        },
+        {
+          "word": "nothing",
+          "pos": "代名詞",
+          "meaningJa": "何もない、ゼロ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "nothing at all",
+        "ja": "まったく何もない"
+      },
+      "explanationJa": "「One 〜. Another 〜.」で「ひとつは〜。もうひとつは〜」と複数の説を並べられます。"
+    },
+    {
+      "id": "sent-tennis-love-score-5",
+      "english": "Even the scores 15, 30, and 40 are still a small mystery.",
+      "japanese": "15、30、40という得点の数え方も、いまだにちょっとした謎です。",
+      "additionalInfoEn": "One popular theory connects them to the quarters of a clock face.",
+      "additionalInfoJa": "時計の文字盤を4つに区切った目盛りと結びつける説が有名です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Even",
+          "pos": "副詞",
+          "meaningJa": "〜でさえ"
+        },
+        {
+          "word": "still",
+          "pos": "副詞",
+          "meaningJa": "まだ、いまだに"
+        },
+        {
+          "word": "mystery",
+          "pos": "名詞",
+          "meaningJa": "謎"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a small mystery",
+        "ja": "ちょっとした謎"
+      },
+      "explanationJa": "「Even + 名詞」は「〜でさえ」。意外さを強調したいときに文頭で使えます。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-frieren-madhouse",
+  "categoryId": "anime",
+  "titleEn": "Frieren: The Quiet Anime That Reached the Top",
+  "titleJa": "「葬送のフリーレン」静かなアニメが世界の評価で1位に",
+  "subtitleJa": "冒険の「その後」を描いたアニメが、世界のファンの心をつかんだ理由。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-07",
+  "sentences": [
+    {
+      "id": "sent-anime-frieren-madhouse-1",
+      "english": "Frieren: Beyond Journey's End became an anime in 2023, made by the studio Madhouse.",
+      "japanese": "「葬送のフリーレン」は2023年にアニメ化され、マッドハウスが制作しました。",
+      "additionalInfoEn": "It began with a special two-hour broadcast on Friday night TV in Japan.",
+      "additionalInfoJa": "日本では金曜夜のテレビで、2時間の特別放送から始まりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "became",
+          "pos": "動詞",
+          "meaningJa": "〜になった"
+        },
+        {
+          "word": "made",
+          "pos": "動詞",
+          "meaningJa": "作られた"
+        },
+        {
+          "word": "studio",
+          "pos": "名詞",
+          "meaningJa": "スタジオ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became an anime",
+        "ja": "アニメ化された"
+      },
+      "explanationJa": "「become + 名詞」で「〜になる」。「アニメ化された」は became an anime とシンプルに言えます。"
+    },
+    {
+      "id": "sent-anime-frieren-madhouse-2",
+      "english": "Its hero is an elf mage who lives far longer than her human friends.",
+      "japanese": "主人公は、人間の仲間よりもはるかに長く生きるエルフの魔法使いです。",
+      "additionalInfoEn": "The story begins after her group of heroes has already finished their great quest.",
+      "additionalInfoJa": "物語は、彼女たち勇者一行が大冒険をすでに終えたあとから始まります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "elf",
+          "pos": "名詞",
+          "meaningJa": "エルフ"
+        },
+        {
+          "word": "mage",
+          "pos": "名詞",
+          "meaningJa": "魔法使い"
+        },
+        {
+          "word": "longer",
+          "pos": "副詞",
+          "meaningJa": "より長く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "far longer than ~",
+        "ja": "〜よりはるかに長く"
+      },
+      "explanationJa": "比較級の前に「far」を置くと「はるかに〜」と差の大きさを強調できます。"
+    },
+    {
+      "id": "sent-anime-frieren-madhouse-3",
+      "english": "Instead of nonstop battles, the anime often focuses on quiet moments and memories.",
+      "japanese": "絶え間ないバトルのかわりに、このアニメは静かな時間や思い出に焦点を当てています。",
+      "additionalInfoEn": "Its calm music was composed by Evan Call, an American composer working in Japan.",
+      "additionalInfoJa": "穏やかな音楽は、日本で活動するアメリカ人作曲家エバン・コールさんが手がけました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Instead of",
+          "pos": "前置詞",
+          "meaningJa": "〜のかわりに"
+        },
+        {
+          "word": "focuses on",
+          "pos": "句動詞",
+          "meaningJa": "〜に焦点を当てる"
+        },
+        {
+          "word": "moments",
+          "pos": "名詞",
+          "meaningJa": "瞬間、ひととき"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "instead of ~",
+        "ja": "〜のかわりに"
+      },
+      "explanationJa": "「instead of + 名詞」で「〜ではなく」。比べながら特徴を伝えるのに便利です。"
+    },
+    {
+      "id": "sent-anime-frieren-madhouse-4",
+      "english": "Its opening song, \"The Brave,\" was performed by the popular duo YOASOBI.",
+      "japanese": "オープニング曲「勇者」は、人気デュオのYOASOBIが歌いました。",
+      "additionalInfoEn": "The song's Japanese title, \"Yuusha,\" means \"hero\" or \"brave one.\"",
+      "additionalInfoJa": "曲の日本語タイトル「勇者」は、「ヒーロー」や「勇敢な者」という意味です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "opening",
+          "pos": "形容詞",
+          "meaningJa": "オープニングの"
+        },
+        {
+          "word": "performed",
+          "pos": "動詞",
+          "meaningJa": "演奏された、歌われた"
+        },
+        {
+          "word": "duo",
+          "pos": "名詞",
+          "meaningJa": "2人組"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was performed by ~",
+        "ja": "〜によって歌われた"
+      },
+      "explanationJa": "「duo」は「2人組」。3人組は「trio（トリオ）」と言います。"
+    },
+    {
+      "id": "sent-anime-frieren-madhouse-5",
+      "english": "In 2024, it reached number one on MyAnimeList, a huge anime ranking site.",
+      "japanese": "2024年、この作品は巨大なアニメ評価サイト「MyAnimeList」で1位になりました。",
+      "additionalInfoEn": "It passed a classic series that had held the top spot for many years.",
+      "additionalInfoJa": "長年トップの座にあった名作シリーズを抜いたのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "reached",
+          "pos": "動詞",
+          "meaningJa": "到達した"
+        },
+        {
+          "word": "ranking",
+          "pos": "名詞",
+          "meaningJa": "ランキング"
+        },
+        {
+          "word": "site",
+          "pos": "名詞",
+          "meaningJa": "サイト"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "reached number one",
+        "ja": "1位になった"
+      },
+      "explanationJa": "「reach」は「〜に届く、到達する」。順位や目標に「達した」ときによく使います。"
+    }
+  ]
+}

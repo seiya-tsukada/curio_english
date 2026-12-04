@@ -1,0 +1,167 @@
+{
+  "id": "topic-marathon-distance-origin",
+  "categoryId": "sports",
+  "titleEn": "Why a Marathon Is 42.195 Kilometers",
+  "titleJa": "マラソンが42.195キロになった理由",
+  "subtitleJa": "中途半端な数字の裏には、ロンドン五輪の事情がありました。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-02",
+  "sentences": [
+    {
+      "id": "sent-marathon-distance-origin-1",
+      "english": "A marathon is exactly 42.195 kilometers, which is a strangely specific number.",
+      "japanese": "マラソンはちょうど42.195キロで、なんとも細かい数字です。",
+      "additionalInfoEn": "In miles, that is 26 miles and 385 yards.",
+      "additionalInfoJa": "マイルで言うと、26マイル385ヤードになります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "exactly",
+          "pos": "副詞",
+          "meaningJa": "ちょうど、正確に"
+        },
+        {
+          "word": "strangely",
+          "pos": "副詞",
+          "meaningJa": "妙に、不思議なほど"
+        },
+        {
+          "word": "specific",
+          "pos": "形容詞",
+          "meaningJa": "具体的な、細かい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a strangely specific number",
+        "ja": "妙に細かい数字"
+      },
+      "explanationJa": "「strangely + 形容詞」で「妙に〜な」。副詞が形容詞の度合いを説明しています。"
+    },
+    {
+      "id": "sent-marathon-distance-origin-2",
+      "english": "The race is named after a legend about a Greek messenger.",
+      "japanese": "この競走は、ギリシャの伝令についての伝説にちなんで名づけられました。",
+      "additionalInfoEn": "He supposedly ran from the town of Marathon to Athens to announce a victory.",
+      "additionalInfoJa": "彼は勝利を伝えるため、マラトンの町からアテネまで走ったとされています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "named after",
+          "pos": "句動詞",
+          "meaningJa": "〜にちなんで名づけられた"
+        },
+        {
+          "word": "legend",
+          "pos": "名詞",
+          "meaningJa": "伝説"
+        },
+        {
+          "word": "messenger",
+          "pos": "名詞",
+          "meaningJa": "伝令、使者"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is named after",
+        "ja": "〜にちなんで名づけられている"
+      },
+      "explanationJa": "「be named after 〜」は「〜にちなんで名づけられる」。人名や地名の由来でよく使います。"
+    },
+    {
+      "id": "sent-marathon-distance-origin-3",
+      "english": "At the first modern Olympics in 1896, the course was about 40 kilometers.",
+      "japanese": "1896年の第1回近代オリンピックでは、コースは約40キロでした。",
+      "additionalInfoEn": "For several Olympics after that, the length of the race kept changing.",
+      "additionalInfoJa": "その後のいくつかの大会でも、距離は毎回のように変わりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "modern",
+          "pos": "形容詞",
+          "meaningJa": "近代の、現代の"
+        },
+        {
+          "word": "Olympics",
+          "pos": "名詞",
+          "meaningJa": "オリンピック"
+        },
+        {
+          "word": "course",
+          "pos": "名詞",
+          "meaningJa": "コース"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "about 40 kilometers",
+        "ja": "約40キロ"
+      },
+      "explanationJa": "「about + 数字」で「約〜」。「around」もほぼ同じ意味で使えます。"
+    },
+    {
+      "id": "sent-marathon-distance-origin-4",
+      "english": "At the 1908 London Games, the course was planned to finish before the royal box.",
+      "japanese": "1908年のロンドン大会では、ロイヤルボックス（王族席）の前でゴールするようにコースが計画されました。",
+      "additionalInfoEn": "It started at Windsor Castle, and the total distance became 42.195 kilometers.",
+      "additionalInfoJa": "スタートはウィンザー城で、全体の距離は42.195キロになりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "planned",
+          "pos": "動詞",
+          "meaningJa": "計画された"
+        },
+        {
+          "word": "finish",
+          "pos": "動詞",
+          "meaningJa": "終わる、ゴールする"
+        },
+        {
+          "word": "royal",
+          "pos": "形容詞",
+          "meaningJa": "王室の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was planned to",
+        "ja": "〜するように計画された"
+      },
+      "explanationJa": "「be planned to + 動詞」で「〜する予定で計画される」。受け身と不定詞の組み合わせです。"
+    },
+    {
+      "id": "sent-marathon-distance-origin-5",
+      "english": "That London distance later became the official standard for every marathon.",
+      "japanese": "そのロンドンの距離が、のちにすべてのマラソンの公式な基準になりました。",
+      "additionalInfoEn": "The distance was officially fixed by the sport's world body in 1921.",
+      "additionalInfoJa": "この距離は、1921年に陸上競技の国際団体によって正式に定められました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "distance",
+          "pos": "名詞",
+          "meaningJa": "距離"
+        },
+        {
+          "word": "later",
+          "pos": "副詞",
+          "meaningJa": "のちに"
+        },
+        {
+          "word": "standard",
+          "pos": "名詞",
+          "meaningJa": "基準、標準"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became the official standard",
+        "ja": "公式の基準になった"
+      },
+      "explanationJa": "「later」は「あとで・のちに」。過去の話の流れで「その後」を表すのに便利です。"
+    }
+  ]
+}

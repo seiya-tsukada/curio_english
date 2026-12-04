@@ -1,0 +1,167 @@
+{
+  "id": "topic-clark-boys-ambitious",
+  "categoryId": "famous-quotes",
+  "titleEn": "\"Boys, Be Ambitious!\" in Sapporo",
+  "titleJa": "クラーク博士の「少年よ、大志を抱け」",
+  "subtitleJa": "わずか8か月の滞在で、北海道に残した別れの言葉。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-18",
+  "sentences": [
+    {
+      "id": "sent-clark-boys-ambitious-1",
+      "english": "William S. Clark was an American teacher who came to Sapporo in 1876.",
+      "japanese": "ウィリアム・S・クラークは、1876年に札幌へやって来たアメリカ人の教師でした。",
+      "additionalInfoEn": "He was invited to help start Sapporo Agricultural College, which is now Hokkaido University.",
+      "additionalInfoJa": "彼は札幌農学校、つまり現在の北海道大学の立ち上げを手伝うために招かれました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "American",
+          "pos": "形容詞",
+          "meaningJa": "アメリカの"
+        },
+        {
+          "word": "teacher",
+          "pos": "名詞",
+          "meaningJa": "教師"
+        },
+        {
+          "word": "came",
+          "pos": "動詞",
+          "meaningJa": "来た（comeの過去形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "came to Sapporo",
+        "ja": "札幌に来た"
+      },
+      "explanationJa": "「who came to 〜」の「who」は直前の「teacher」を説明しています。人について説明を足す便利な形です。"
+    },
+    {
+      "id": "sent-clark-boys-ambitious-2",
+      "english": "He taught there for only about eight months before going home.",
+      "japanese": "彼はそこでわずか8か月ほど教えたあと、母国へ帰りました。",
+      "additionalInfoEn": "He taught science subjects such as chemistry and botany.",
+      "additionalInfoJa": "彼は化学や植物学などの理科系の科目を教えていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "taught",
+          "pos": "動詞",
+          "meaningJa": "教えた（teachの過去形）"
+        },
+        {
+          "word": "only",
+          "pos": "副詞",
+          "meaningJa": "わずか、たった"
+        },
+        {
+          "word": "months",
+          "pos": "名詞",
+          "meaningJa": "月、か月（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "only about ~",
+        "ja": "わずか〜ほど"
+      },
+      "explanationJa": "「only about + 数字」で「わずか〜くらい」。短さや少なさを強調できます。"
+    },
+    {
+      "id": "sent-clark-boys-ambitious-3",
+      "english": "When he said goodbye to his students, he shouted, \"Boys, be ambitious!\"",
+      "japanese": "学生たちに別れを告げるとき、彼は「少年よ、大志を抱け！」と叫びました。",
+      "additionalInfoEn": "The farewell took place in April 1877 at Shimamatsu, south of Sapporo, reportedly from horseback.",
+      "additionalInfoJa": "この別れは1877年4月、札幌の南にある島松で、馬の上から告げられたと伝えられています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "goodbye",
+          "pos": "名詞",
+          "meaningJa": "さようなら、別れのあいさつ"
+        },
+        {
+          "word": "students",
+          "pos": "名詞",
+          "meaningJa": "学生（複数形）"
+        },
+        {
+          "word": "shouted",
+          "pos": "動詞",
+          "meaningJa": "叫んだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "said goodbye to ~",
+        "ja": "〜に別れを告げた"
+      },
+      "explanationJa": "「say goodbye to + 人」で「〜にさよならを言う、別れを告げる」という意味になります。"
+    },
+    {
+      "id": "sent-clark-boys-ambitious-4",
+      "english": "\"Ambitious\" means having big goals and a strong wish to reach them.",
+      "japanese": "「ambitious」とは、大きな目標と、それを達成したいという強い気持ちを持っていることです。",
+      "additionalInfoEn": "In Japanese, the phrase became famous as 「少年よ、大志を抱け」.",
+      "additionalInfoJa": "日本語では「少年よ、大志を抱け」という言葉として有名になりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "means",
+          "pos": "動詞",
+          "meaningJa": "〜を意味する"
+        },
+        {
+          "word": "goals",
+          "pos": "名詞",
+          "meaningJa": "目標（複数形）"
+        },
+        {
+          "word": "wish",
+          "pos": "名詞",
+          "meaningJa": "願い、望み"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "big goals",
+        "ja": "大きな目標"
+      },
+      "explanationJa": "「A means B」で「AはBという意味だ」。単語の意味を英語で説明するときに便利です。"
+    },
+    {
+      "id": "sent-clark-boys-ambitious-5",
+      "english": "Famous students like Nitobe Inazō arrived after he left, yet his spirit inspired them.",
+      "japanese": "新渡戸稲造のような有名な学生たちは彼が去った後に入学しましたが、彼の精神に影響を受けました。",
+      "additionalInfoEn": "Today, a statue of Clark pointing into the distance stands on Hitsujigaoka hill in Sapporo.",
+      "additionalInfoJa": "今では、遠くを指さすクラークの像が札幌の羊ヶ丘に立っています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "arrived",
+          "pos": "動詞",
+          "meaningJa": "到着した、やって来た"
+        },
+        {
+          "word": "spirit",
+          "pos": "名詞",
+          "meaningJa": "精神、心意気"
+        },
+        {
+          "word": "inspired",
+          "pos": "動詞",
+          "meaningJa": "刺激を与えた、奮い立たせた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "after he left",
+        "ja": "彼が去った後で"
+      },
+      "explanationJa": "「yet」は「それでも、けれども」という意味で、意外な内容をつなぐときに使います。"
+    }
+  ]
+}

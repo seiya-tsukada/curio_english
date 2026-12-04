@@ -1,0 +1,167 @@
+{
+  "id": "topic-ping-pong-origins",
+  "categoryId": "sports",
+  "titleEn": "Table Tennis Began at the Dinner Table",
+  "titleJa": "卓球はディナーの後の遊びだった",
+  "subtitleJa": "本を並べてネットに。卓球の意外な始まり。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-15",
+  "sentences": [
+    {
+      "id": "sent-ping-pong-origins-1",
+      "english": "Table tennis began as a fun after-dinner game in England.",
+      "japanese": "卓球は、イギリスで夕食後の楽しい遊びとして始まりました。",
+      "additionalInfoEn": "It became popular among wealthy families in the late 1800s.",
+      "additionalInfoJa": "1800年代後半に、裕福な家庭のあいだで人気になりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった（beginの過去形）"
+        },
+        {
+          "word": "fun",
+          "pos": "形容詞",
+          "meaningJa": "楽しい"
+        },
+        {
+          "word": "after-dinner",
+          "pos": "形容詞",
+          "meaningJa": "夕食後の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began as",
+        "ja": "〜として始まった"
+      },
+      "explanationJa": "「begin as 〜」で「〜として始まる」。物事の起源を話すときに便利です。"
+    },
+    {
+      "id": "sent-ping-pong-origins-2",
+      "english": "People used books as a net and lids of cigar boxes as paddles.",
+      "japanese": "人々は本をネット代わりに、葉巻の箱のふたをラケット代わりに使いました。",
+      "additionalInfoEn": "Some players even used a rounded champagne cork as the ball.",
+      "additionalInfoJa": "シャンパンのコルクを丸くしてボールにする人までいました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "books",
+          "pos": "名詞",
+          "meaningJa": "本（複数形）"
+        },
+        {
+          "word": "lids",
+          "pos": "名詞",
+          "meaningJa": "ふた"
+        },
+        {
+          "word": "paddles",
+          "pos": "名詞",
+          "meaningJa": "ラケット、パドル"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "used A as B",
+        "ja": "AをBとして使った"
+      },
+      "explanationJa": "「use A as B」で「AをBとして使う」。身近な物の代用を表すのにぴったりです。"
+    },
+    {
+      "id": "sent-ping-pong-origins-3",
+      "english": "The name \"Ping-Pong\" comes from the sound the ball makes.",
+      "japanese": "「ピンポン」という名前は、ボールが立てる音から来ています。",
+      "additionalInfoEn": "\"Ping-Pong\" was once a trademark owned by companies in Britain and the United States.",
+      "additionalInfoJa": "「ピンポン」はかつて、イギリスとアメリカの会社が持つ商標でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "name",
+          "pos": "名詞",
+          "meaningJa": "名前"
+        },
+        {
+          "word": "sound",
+          "pos": "名詞",
+          "meaningJa": "音"
+        },
+        {
+          "word": "makes",
+          "pos": "動詞",
+          "meaningJa": "（音を）立てる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the sound the ball makes",
+        "ja": "ボールが立てる音"
+      },
+      "explanationJa": "「the sound (that) the ball makes」のように、名詞の後ろに「主語＋動詞」を続けて説明できます。"
+    },
+    {
+      "id": "sent-ping-pong-origins-4",
+      "english": "In 2000, the official ball was made bigger to slow the game down.",
+      "japanese": "2000年、試合のスピードを落とすために、公式球が大きくされました。",
+      "additionalInfoEn": "It grew from 38 to 40 millimeters, making rallies easier to follow on TV.",
+      "additionalInfoJa": "直径が38ミリから40ミリになり、テレビでラリーを追いやすくなりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "official",
+          "pos": "形容詞",
+          "meaningJa": "公式の"
+        },
+        {
+          "word": "bigger",
+          "pos": "形容詞",
+          "meaningJa": "より大きい"
+        },
+        {
+          "word": "slow",
+          "pos": "動詞",
+          "meaningJa": "遅くする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "slow the game down",
+        "ja": "試合を遅くする"
+      },
+      "explanationJa": "句動詞「slow down」は、目的語を間にはさんで「slow the game down」とも言えます。"
+    },
+    {
+      "id": "sent-ping-pong-origins-5",
+      "english": "Today, millions of people around the world enjoy playing table tennis.",
+      "japanese": "今では、世界中の何百万人もの人が卓球を楽しんでいます。",
+      "additionalInfoEn": "Table tennis became an Olympic sport at the 1988 Seoul Games.",
+      "additionalInfoJa": "卓球は1988年のソウル五輪でオリンピック競技になりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "millions",
+          "pos": "名詞",
+          "meaningJa": "何百万"
+        },
+        {
+          "word": "around the world",
+          "pos": "副詞句",
+          "meaningJa": "世界中で"
+        },
+        {
+          "word": "enjoy",
+          "pos": "動詞",
+          "meaningJa": "楽しむ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "enjoy playing",
+        "ja": "プレーするのを楽しむ"
+      },
+      "explanationJa": "「enjoy」の後ろは「to 動詞」ではなく「〜ing」を使います。"
+    }
+  ]
+}

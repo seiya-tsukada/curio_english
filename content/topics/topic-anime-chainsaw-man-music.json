@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-chainsaw-man-music",
+  "categoryId": "anime",
+  "titleEn": "Chainsaw Man: An Anime With Twelve Ending Songs",
+  "titleJa": "「チェンソーマン」エンディングが12曲あるアニメ",
+  "subtitleJa": "MAPPAのアニメと劇場版『レゼ篇』を彩った、驚きの音楽の話。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-11",
+  "sentences": [
+    {
+      "id": "sent-anime-chainsaw-man-music-1",
+      "english": "The Chainsaw Man anime began in 2022, made by the studio MAPPA.",
+      "japanese": "アニメ「チェンソーマン」は2022年に始まり、MAPPAが制作しました。",
+      "additionalInfoEn": "MAPPA paid for the whole project by itself, which is unusual in the anime world.",
+      "additionalInfoJa": "MAPPAは制作費をすべて自社で出資しました。これはアニメ業界ではめずらしいことです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "studio",
+          "pos": "名詞",
+          "meaningJa": "スタジオ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made by ~",
+        "ja": "〜が制作した"
+      },
+      "explanationJa": "文の後ろに「, made by 〜」を加えると、「〜が作った」という情報を簡単に足せます。"
+    },
+    {
+      "id": "sent-anime-chainsaw-man-music-2",
+      "english": "Surprisingly, each of its twelve episodes had a different ending song.",
+      "japanese": "驚くことに、全12話それぞれに違うエンディング曲がありました。",
+      "additionalInfoEn": "Each ending also came with its own unique animation.",
+      "additionalInfoJa": "それぞれのエンディングには、独自の映像もつけられていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "驚くことに"
+        },
+        {
+          "word": "each",
+          "pos": "代名詞",
+          "meaningJa": "それぞれ"
+        },
+        {
+          "word": "different",
+          "pos": "形容詞",
+          "meaningJa": "違う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "each of ~",
+        "ja": "〜のそれぞれ"
+      },
+      "explanationJa": "「each of the + 複数名詞」は単数扱い。「each of its episodes has 〜」のように動詞に注意します。"
+    },
+    {
+      "id": "sent-anime-chainsaw-man-music-3",
+      "english": "The opening song, \"KICK BACK,\" was performed by the singer Kenshi Yonezu.",
+      "japanese": "オープニング曲「KICK BACK」は、歌手の米津玄師さんが歌いました。",
+      "additionalInfoEn": "It later became the first Japanese-language song to be certified gold in the US.",
+      "additionalInfoJa": "この曲はのちに、日本語の曲として初めてアメリカでゴールド認定を受けました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "opening",
+          "pos": "形容詞",
+          "meaningJa": "オープニングの"
+        },
+        {
+          "word": "performed",
+          "pos": "動詞",
+          "meaningJa": "演奏された"
+        },
+        {
+          "word": "singer",
+          "pos": "名詞",
+          "meaningJa": "歌手"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was performed by ~",
+        "ja": "〜によって歌われた"
+      },
+      "explanationJa": "「certified gold」は、売上などが基準に達して「ゴールド認定された」という意味です。"
+    },
+    {
+      "id": "sent-anime-chainsaw-man-music-4",
+      "english": "In 2025, the story continued in a movie called Chainsaw Man – The Movie: Reze Arc.",
+      "japanese": "2025年、物語は『チェンソーマン レゼ篇』という映画で続きました。",
+      "additionalInfoEn": "It was released in Japan in September 2025 and overseas a little later.",
+      "additionalInfoJa": "日本では2025年9月に公開され、海外では少し遅れて公開されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "continued",
+          "pos": "動詞",
+          "meaningJa": "続いた"
+        },
+        {
+          "word": "movie",
+          "pos": "名詞",
+          "meaningJa": "映画"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "〜という名前の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a movie called ~",
+        "ja": "〜という映画"
+      },
+      "explanationJa": "「continue」は「続く」。「The story continued in 〜」で「物語は〜で続いた」となります。"
+    },
+    {
+      "id": "sent-anime-chainsaw-man-music-5",
+      "english": "Yonezu also sang the movie's theme song, \"IRIS OUT,\" which quickly became a hit.",
+      "japanese": "米津さんは映画の主題歌「IRIS OUT」も歌い、この曲はすぐにヒットしました。",
+      "additionalInfoEn": "The song reached number one on Japan's Billboard Hot 100 chart.",
+      "additionalInfoJa": "この曲は日本のビルボード・ホット100で1位を獲得しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "theme song",
+          "pos": "名詞",
+          "meaningJa": "主題歌"
+        },
+        {
+          "word": "quickly",
+          "pos": "副詞",
+          "meaningJa": "すぐに"
+        },
+        {
+          "word": "hit",
+          "pos": "名詞",
+          "meaningJa": "ヒット曲"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became a hit",
+        "ja": "ヒットした"
+      },
+      "explanationJa": "「, which 〜」は前の内容に情報を付け足す使い方です。ここでは「その曲は〜」という意味です。"
+    }
+  ]
+}

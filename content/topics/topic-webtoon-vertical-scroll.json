@@ -1,0 +1,167 @@
+{
+  "id": "topic-webtoon-vertical-scroll",
+  "categoryId": "manga",
+  "titleEn": "Webtoons: Comics Made for Scrolling",
+  "titleJa": "ウェブトゥーン、スクロールで読む新しい漫画",
+  "subtitleJa": "スマホで縦に読むフルカラー漫画は、韓国から世界へ広がりました。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-08-10",
+  "sentences": [
+    {
+      "id": "sent-webtoon-vertical-scroll-1",
+      "english": "Webtoons are digital comics designed to be read by scrolling down on a phone.",
+      "japanese": "ウェブトゥーンは、スマートフォンで下にスクロールして読むように作られたデジタル漫画です。",
+      "additionalInfoEn": "The word combines \"web\" and \"cartoon,\" and the style grew up in South Korea.",
+      "additionalInfoJa": "この言葉は「ウェブ」と「カートゥーン」を組み合わせたもので、韓国で発展しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "digital",
+          "pos": "形容詞",
+          "meaningJa": "デジタルの"
+        },
+        {
+          "word": "designed",
+          "pos": "動詞",
+          "meaningJa": "設計された、作られた"
+        },
+        {
+          "word": "scrolling",
+          "pos": "動詞",
+          "meaningJa": "スクロールすること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "designed to be read",
+        "ja": "読まれるように作られた"
+      },
+      "explanationJa": "「designed to + 動詞」で「〜するように作られた」。目的をもって作られた物を説明します。"
+    },
+    {
+      "id": "sent-webtoon-vertical-scroll-2",
+      "english": "Unlike traditional manga, they are usually in full color and use one long vertical strip.",
+      "japanese": "伝統的な漫画とは違い、たいていフルカラーで、縦に長い1本の帯のような形をしています。",
+      "additionalInfoEn": "Instead of turning pages, readers move down the story with their thumb.",
+      "additionalInfoJa": "ページをめくる代わりに、読者は親指で物語を下へ進めていきます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "traditional",
+          "pos": "形容詞",
+          "meaningJa": "伝統的な、従来の"
+        },
+        {
+          "word": "vertical",
+          "pos": "形容詞",
+          "meaningJa": "縦の"
+        },
+        {
+          "word": "strip",
+          "pos": "名詞",
+          "meaningJa": "細長い帯"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in full color",
+        "ja": "フルカラーで"
+      },
+      "explanationJa": "「vertical」は「縦の」、反対は horizontal（横の）です。"
+    },
+    {
+      "id": "sent-webtoon-vertical-scroll-3",
+      "english": "Many webtoons are made by teams, a bit like animation studios.",
+      "japanese": "多くのウェブトゥーンは、アニメスタジオのようにチームで作られています。",
+      "additionalInfoEn": "One person may write the story while others handle drawing, coloring, and backgrounds.",
+      "additionalInfoJa": "一人が物語を書き、他のメンバーが線画や色塗り、背景を担当することもあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "teams",
+          "pos": "名詞",
+          "meaningJa": "チーム"
+        },
+        {
+          "word": "a bit",
+          "pos": "副詞句",
+          "meaningJa": "少し"
+        },
+        {
+          "word": "studios",
+          "pos": "名詞",
+          "meaningJa": "スタジオ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a bit like ~",
+        "ja": "ちょっと〜に似ている"
+      },
+      "explanationJa": "「a bit like ~」で「ちょっと〜のような」。比べるときに表現をやわらげます。"
+    },
+    {
+      "id": "sent-webtoon-vertical-scroll-4",
+      "english": "Several popular Korean TV dramas, such as Itaewon Class, started as webtoons.",
+      "japanese": "『梨泰院クラス』のような人気韓国ドラマのいくつかは、ウェブトゥーンから生まれました。",
+      "additionalInfoEn": "Because webtoons already have loyal fans, studios see them as safe stories to adapt.",
+      "additionalInfoJa": "ウェブトゥーンにはすでに熱心なファンがいるので、制作会社は映像化しやすい物語と見ています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Several",
+          "pos": "形容詞",
+          "meaningJa": "いくつかの"
+        },
+        {
+          "word": "dramas",
+          "pos": "名詞",
+          "meaningJa": "ドラマ"
+        },
+        {
+          "word": "such as",
+          "pos": "前置詞句",
+          "meaningJa": "〜のような"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "such as ~",
+        "ja": "たとえば〜のような"
+      },
+      "explanationJa": "「such as ~」は例を挙げるときの表現。後ろに具体例を続けます。"
+    },
+    {
+      "id": "sent-webtoon-vertical-scroll-5",
+      "english": "Today, Japanese publishers also create vertical-scroll manga for smartphone readers.",
+      "japanese": "今では、日本の出版社もスマホの読者向けに縦スクロールの漫画を作っています。",
+      "additionalInfoEn": "In Japan, this style is often called 「縦読み漫画」, or \"vertical-reading manga.\"",
+      "additionalInfoJa": "日本では、このスタイルはよく「縦読み漫画」と呼ばれます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "publishers",
+          "pos": "名詞",
+          "meaningJa": "出版社"
+        },
+        {
+          "word": "create",
+          "pos": "動詞",
+          "meaningJa": "作る、生み出す"
+        },
+        {
+          "word": "smartphone",
+          "pos": "名詞",
+          "meaningJa": "スマートフォン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for smartphone readers",
+        "ja": "スマホで読む人向けに"
+      },
+      "explanationJa": "「for + 人」で「〜向けに」。for beginners（初心者向けに）のように使えます。"
+    }
+  ]
+}

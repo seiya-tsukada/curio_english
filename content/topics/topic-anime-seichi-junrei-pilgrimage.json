@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-seichi-junrei-pilgrimage",
+  "categoryId": "anime",
+  "titleEn": "Anime Pilgrimage: Traveling to Real-Life Scenes",
+  "titleJa": "「聖地巡礼」アニメの舞台を旅する楽しみ",
+  "subtitleJa": "作品のワンシーンを求めて、ファンが日本中の町を訪れる。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-05",
+  "sentences": [
+    {
+      "id": "sent-anime-seichi-junrei-pilgrimage-1",
+      "english": "Many anime are set in real places that fans can actually visit.",
+      "japanese": "多くのアニメは、ファンが実際に訪れることのできる場所を舞台にしています。",
+      "additionalInfoEn": "Artists often take photos of real streets and buildings to draw the backgrounds.",
+      "additionalInfoJa": "アーティストはよく、実在の通りや建物を撮影して背景を描きます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "set",
+          "pos": "動詞",
+          "meaningJa": "舞台が設定された"
+        },
+        {
+          "word": "actually",
+          "pos": "副詞",
+          "meaningJa": "実際に"
+        },
+        {
+          "word": "visit",
+          "pos": "動詞",
+          "meaningJa": "訪れる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be set in ~",
+        "ja": "〜を舞台にしている"
+      },
+      "explanationJa": "「be set in + 場所」で「〜を舞台にしている」。映画や小説の紹介で役立ちます。"
+    },
+    {
+      "id": "sent-anime-seichi-junrei-pilgrimage-2",
+      "english": "Visiting these places is called \"seichi junrei,\" which means \"pilgrimage to sacred places.\"",
+      "japanese": "こうした場所を訪れることは「聖地巡礼」と呼ばれ、「聖なる場所への巡礼」という意味です。",
+      "additionalInfoEn": "Fans call the locations \"holy lands,\" just like important religious sites.",
+      "additionalInfoJa": "ファンは、大切な宗教上の場所のように、そうしたロケ地を「聖地」と呼んでいます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "〜と呼ばれる"
+        },
+        {
+          "word": "pilgrimage",
+          "pos": "名詞",
+          "meaningJa": "巡礼"
+        },
+        {
+          "word": "sacred",
+          "pos": "形容詞",
+          "meaningJa": "神聖な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "which means ~",
+        "ja": "それは〜という意味だ"
+      },
+      "explanationJa": "「動名詞（-ing）」は文の主語にもなります。「Visiting these places」で「これらの場所を訪れること」です。"
+    },
+    {
+      "id": "sent-anime-seichi-junrei-pilgrimage-3",
+      "english": "One early example was a shrine in Saitama that appeared in the 2007 anime Lucky Star.",
+      "japanese": "初期の例の一つが、2007年のアニメ「らき☆すた」に登場した埼玉県の神社です。",
+      "additionalInfoEn": "After the show aired, the number of New Year visitors to the shrine rose sharply.",
+      "additionalInfoJa": "放送後、その神社の初詣客の数が大きく増えました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "early",
+          "pos": "形容詞",
+          "meaningJa": "初期の"
+        },
+        {
+          "word": "example",
+          "pos": "名詞",
+          "meaningJa": "例"
+        },
+        {
+          "word": "appeared",
+          "pos": "動詞",
+          "meaningJa": "登場した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one early example",
+        "ja": "初期の例の一つ"
+      },
+      "explanationJa": "「appear in 〜」で「〜に登場する、出演する」。映画やアニメにも使えます。"
+    },
+    {
+      "id": "sent-anime-seichi-junrei-pilgrimage-4",
+      "english": "The seaside town of Oarai became popular after appearing in Girls und Panzer.",
+      "japanese": "海辺の町・大洗は、「ガールズ＆パンツァー」に登場してから人気になりました。",
+      "additionalInfoEn": "Local shops put up character posters, and visiting fans helped local businesses.",
+      "additionalInfoJa": "地元の店はキャラクターのポスターを飾り、訪れたファンが地域の商売を支えました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "seaside",
+          "pos": "形容詞",
+          "meaningJa": "海辺の"
+        },
+        {
+          "word": "popular",
+          "pos": "形容詞",
+          "meaningJa": "人気のある"
+        },
+        {
+          "word": "appearing",
+          "pos": "動詞",
+          "meaningJa": "登場すること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "after appearing in ~",
+        "ja": "〜に登場したあと"
+      },
+      "explanationJa": "前置詞 after の後ろに動詞を置くときは「-ing」の形にします。"
+    },
+    {
+      "id": "sent-anime-seichi-junrei-pilgrimage-5",
+      "english": "A tourism group even publishes a yearly list of 88 anime spots across Japan.",
+      "japanese": "ある観光団体は、日本全国の88のアニメ聖地を選んだリストを毎年発表しています。",
+      "additionalInfoEn": "The number 88 comes from the famous 88-temple pilgrimage on the island of Shikoku.",
+      "additionalInfoJa": "88という数は、四国の有名な八十八か所巡りに由来しています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "tourism",
+          "pos": "名詞",
+          "meaningJa": "観光"
+        },
+        {
+          "word": "publishes",
+          "pos": "動詞",
+          "meaningJa": "発表する、出版する"
+        },
+        {
+          "word": "yearly",
+          "pos": "形容詞",
+          "meaningJa": "毎年の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "across Japan",
+        "ja": "日本全国の"
+      },
+      "explanationJa": "「yearly」は「毎年の」。「daily（毎日の）」「weekly（毎週の）」「monthly（毎月の）」も同じ仲間です。"
+    }
+  ]
+}

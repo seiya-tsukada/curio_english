@@ -7,6 +7,10 @@ export const categoryIdSchema = z.enum([
   'world-culture',
   'business-economy',
   'human-psychology',
+  'sports',
+  'manga',
+  'anime',
+  'famous-quotes',
 ]);
 
 export const difficultySchema = z.enum(['beginner', 'elementary', 'intermediate']);

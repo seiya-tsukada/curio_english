@@ -1,0 +1,167 @@
+{
+  "id": "topic-coubertin-taking-part",
+  "categoryId": "famous-quotes",
+  "titleEn": "The Olympic Motto That Came from a Sermon",
+  "titleJa": "クーベルタン「参加することに意義がある」の本当の出どころ",
+  "subtitleJa": "オリンピックの名言は、ある主教の説教から広まった。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-07-10",
+  "sentences": [
+    {
+      "id": "sent-coubertin-taking-part-1",
+      "english": "Pierre de Coubertin is known as the founder of the modern Olympic Games.",
+      "japanese": "ピエール・ド・クーベルタンは、近代オリンピックの創始者として知られています。",
+      "additionalInfoEn": "He helped create the International Olympic Committee in 1894, and the first modern Games opened in Athens in 1896.",
+      "additionalInfoJa": "彼は1894年に国際オリンピック委員会の設立に尽力し、1896年にはアテネで最初の近代オリンピックが開かれました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "known",
+          "pos": "形容詞",
+          "meaningJa": "知られている"
+        },
+        {
+          "word": "founder",
+          "pos": "名詞",
+          "meaningJa": "創始者、創設者"
+        },
+        {
+          "word": "modern",
+          "pos": "形容詞",
+          "meaningJa": "近代の、現代の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is known as ~",
+        "ja": "〜として知られている"
+      },
+      "explanationJa": "「be known as 〜」は「〜として知られている」、「be known for 〜」は「〜で知られている」です。"
+    },
+    {
+      "id": "sent-coubertin-taking-part-2",
+      "english": "At the 1908 London Games, tensions between the British and American teams ran high.",
+      "japanese": "1908年のロンドン大会では、イギリスとアメリカのチームの間で緊張が高まっていました。",
+      "additionalInfoEn": "There were angry disputes over judging, especially in the 400-meter race.",
+      "additionalInfoJa": "とくに400メートル走をめぐっては、判定に関する激しい争いが起きました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "tensions",
+          "pos": "名詞",
+          "meaningJa": "緊張、対立（複数形）"
+        },
+        {
+          "word": "between",
+          "pos": "前置詞",
+          "meaningJa": "〜の間で"
+        },
+        {
+          "word": "ran",
+          "pos": "動詞",
+          "meaningJa": "（run highで）高まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "ran high",
+        "ja": "（感情が）高まった"
+      },
+      "explanationJa": "「feelings run high」「tensions run high」で「感情や緊張が高まる」という決まった言い方です。"
+    },
+    {
+      "id": "sent-coubertin-taking-part-3",
+      "english": "At a church service, an American bishop said taking part matters more than winning.",
+      "japanese": "ある礼拝で、アメリカ人の主教が、勝つことよりも参加することが大切だと説きました。",
+      "additionalInfoEn": "Bishop Ethelbert Talbot gave the sermon at St Paul's Cathedral for the athletes.",
+      "additionalInfoJa": "エセルバート・タルボット主教が、セント・ポール大聖堂で選手たちに向けて説教をしました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "service",
+          "pos": "名詞",
+          "meaningJa": "礼拝、式"
+        },
+        {
+          "word": "bishop",
+          "pos": "名詞",
+          "meaningJa": "主教、司教"
+        },
+        {
+          "word": "matters",
+          "pos": "動詞",
+          "meaningJa": "重要である"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "matters more than ~",
+        "ja": "〜よりも重要だ"
+      },
+      "explanationJa": "「matter」は名詞の「問題」のほか、動詞で「重要である」という意味もあります。"
+    },
+    {
+      "id": "sent-coubertin-taking-part-4",
+      "english": "Days later, Coubertin echoed the idea, saying what counts is \"not the triumph but the struggle.\"",
+      "japanese": "数日後、クーベルタンはその考えを受けて、大切なのは「勝利ではなく奮闘だ」と語りました。",
+      "additionalInfoEn": "He added that the essential thing is not to have conquered but to have fought well.",
+      "additionalInfoJa": "さらに、肝心なのは征服したことではなく、よく戦ったことだと付け加えました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "echoed",
+          "pos": "動詞",
+          "meaningJa": "（意見を）くり返した、共鳴した"
+        },
+        {
+          "word": "triumph",
+          "pos": "名詞",
+          "meaningJa": "勝利"
+        },
+        {
+          "word": "struggle",
+          "pos": "名詞",
+          "meaningJa": "奮闘、苦闘"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "not A but B",
+        "ja": "AではなくB"
+      },
+      "explanationJa": "「not A but B」で「AではなくB」。対比をはっきりさせて、Bを強調する表現です。"
+    },
+    {
+      "id": "sent-coubertin-taking-part-5",
+      "english": "Surprisingly, Coubertin himself won an Olympic gold medal, but for literature, not sports.",
+      "japanese": "意外なことに、クーベルタン自身もオリンピックで金メダルを獲得しています。ただしスポーツではなく文学部門です。",
+      "additionalInfoEn": "At the 1912 Stockholm Games, he entered his poem \"Ode to Sport\" under false names.",
+      "additionalInfoJa": "1912年のストックホルム大会で、彼は自作の詩「スポーツ賛歌」を偽名で応募しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "himself",
+          "pos": "代名詞",
+          "meaningJa": "彼自身"
+        },
+        {
+          "word": "medal",
+          "pos": "名詞",
+          "meaningJa": "メダル"
+        },
+        {
+          "word": "literature",
+          "pos": "名詞",
+          "meaningJa": "文学"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "but for ~",
+        "ja": "ただし〜で"
+      },
+      "explanationJa": "昔のオリンピックには、文学や絵画、音楽などの「芸術競技」があり、メダルが授与されていました。"
+    }
+  ]
+}

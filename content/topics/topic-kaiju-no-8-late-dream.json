@@ -1,0 +1,167 @@
+{
+  "id": "topic-kaiju-no-8-late-dream",
+  "categoryId": "manga",
+  "titleEn": "Kaiju No. 8: A Hero Who Starts Late",
+  "titleJa": "怪獣8号、32歳から追いかける夢",
+  "subtitleJa": "怪獣の死体を片づける男が、自分自身も怪獣になってしまう物語。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-21",
+  "sentences": [
+    {
+      "id": "sent-kaiju-no-8-late-dream-1",
+      "english": "Kaiju No. 8 is a manga about giant monsters attacking Japan.",
+      "japanese": "『怪獣8号』は、巨大な怪獣たちが日本を襲う漫画です。",
+      "additionalInfoEn": "Naoya Matsumoto started it on the Shonen Jump+ app in 2020.",
+      "additionalInfoJa": "松本直也さんが2020年に「少年ジャンプ+」で連載を始めました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "giant",
+          "pos": "形容詞",
+          "meaningJa": "巨大な"
+        },
+        {
+          "word": "monsters",
+          "pos": "名詞",
+          "meaningJa": "怪物、怪獣"
+        },
+        {
+          "word": "attacking",
+          "pos": "動詞",
+          "meaningJa": "襲っている"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a manga about ~",
+        "ja": "〜についての漫画"
+      },
+      "explanationJa": "「kaiju」は英語圏でもそのまま通じる日本語由来の言葉です。"
+    },
+    {
+      "id": "sent-kaiju-no-8-late-dream-2",
+      "english": "The hero, Kafka Hibino, is thirty-two years old.",
+      "japanese": "主人公の日比野カフカは32歳です。",
+      "additionalInfoEn": "Most shonen manga heroes are teenagers, so his age makes him unusual.",
+      "additionalInfoJa": "少年漫画の主人公はたいてい10代なので、彼の年齢は珍しいです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "hero",
+          "pos": "名詞",
+          "meaningJa": "主人公"
+        },
+        {
+          "word": "thirty-two",
+          "pos": "形容詞",
+          "meaningJa": "32の"
+        },
+        {
+          "word": "old",
+          "pos": "形容詞",
+          "meaningJa": "〜歳の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "~ years old",
+        "ja": "〜歳"
+      },
+      "explanationJa": "年齢は「数字 + years old」で表します。I'm twenty years old. のように使います。"
+    },
+    {
+      "id": "sent-kaiju-no-8-late-dream-3",
+      "english": "He cleans up the bodies of dead kaiju after the battles.",
+      "japanese": "彼は、戦いの後に倒された怪獣の死体を片づける仕事をしています。",
+      "additionalInfoEn": "As a child, he promised a friend that they would fight kaiju together someday.",
+      "additionalInfoJa": "子どもの頃、彼はいつか一緒に怪獣と戦おうと友だちと約束しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "cleans up",
+          "pos": "句動詞",
+          "meaningJa": "片づける、掃除する"
+        },
+        {
+          "word": "bodies",
+          "pos": "名詞",
+          "meaningJa": "死体、体"
+        },
+        {
+          "word": "battles",
+          "pos": "名詞",
+          "meaningJa": "戦い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "clean up",
+        "ja": "片づける"
+      },
+      "explanationJa": "「clean up」は「きれいに片づける」。clean だけよりも「すっかり」という感じが出ます。"
+    },
+    {
+      "id": "sent-kaiju-no-8-late-dream-4",
+      "english": "One day, a tiny kaiju gets inside him, and he can turn into a kaiju!",
+      "japanese": "ある日、小さな怪獣が体に入り込み、彼は怪獣に変身できるようになってしまいます！",
+      "additionalInfoEn": "He has to hide this secret while trying to join the Defense Force.",
+      "additionalInfoJa": "彼は防衛隊に入ろうとしながら、この秘密を隠さなければなりません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "tiny",
+          "pos": "形容詞",
+          "meaningJa": "とても小さな"
+        },
+        {
+          "word": "inside",
+          "pos": "前置詞",
+          "meaningJa": "〜の中に"
+        },
+        {
+          "word": "turn into",
+          "pos": "句動詞",
+          "meaningJa": "〜に変わる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "turn into ~",
+        "ja": "〜に変身する"
+      },
+      "explanationJa": "「turn into + 名詞」で「〜に変わる・変身する」。Water turns into ice.（水が氷になる）"
+    },
+    {
+      "id": "sent-kaiju-no-8-late-dream-5",
+      "english": "Many adult readers love Kafka because he never gives up on his dream.",
+      "japanese": "カフカが決して夢をあきらめないので、多くの大人の読者が彼を愛しています。",
+      "additionalInfoEn": "When the anime started in 2024, it was also streamed live around the world on X.",
+      "additionalInfoJa": "2024年にアニメが始まったとき、X（旧Twitter）で世界同時に生配信もされました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "adult",
+          "pos": "形容詞",
+          "meaningJa": "大人の"
+        },
+        {
+          "word": "readers",
+          "pos": "名詞",
+          "meaningJa": "読者"
+        },
+        {
+          "word": "gives up",
+          "pos": "句動詞",
+          "meaningJa": "あきらめる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "give up on ~",
+        "ja": "〜をあきらめる"
+      },
+      "explanationJa": "「give up on + 夢や人」で「〜に見切りをつける・あきらめる」という意味になります。"
+    }
+  ]
+}

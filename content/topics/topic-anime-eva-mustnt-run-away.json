@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-eva-mustnt-run-away",
+  "categoryId": "anime",
+  "titleEn": "\"I Mustn't Run Away\": Shinji in Evangelion",
+  "titleJa": "「逃げちゃダメだ」碇シンジとエヴァンゲリオン",
+  "subtitleJa": "14歳の少年が自分に言い聞かせた言葉は、なぜ多くの人の心に残ったのか。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-26",
+  "sentences": [
+    {
+      "id": "sent-anime-eva-mustnt-run-away-1",
+      "english": "Neon Genesis Evangelion is a robot anime that first aired in Japan in 1995.",
+      "japanese": "「新世紀エヴァンゲリオン」は、1995年に日本で初めて放送されたロボットアニメです。",
+      "additionalInfoEn": "It was directed by Hideaki Anno and made by the studio Gainax.",
+      "additionalInfoJa": "庵野秀明さんが監督を務め、ガイナックスが制作しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "robot",
+          "pos": "名詞",
+          "meaningJa": "ロボット"
+        },
+        {
+          "word": "first",
+          "pos": "副詞",
+          "meaningJa": "初めて"
+        },
+        {
+          "word": "aired",
+          "pos": "動詞",
+          "meaningJa": "放送された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "first aired in ~",
+        "ja": "〜に初めて放送された"
+      },
+      "explanationJa": "「first」は副詞として動詞の前に置くと「初めて〜した」という意味になります。"
+    },
+    {
+      "id": "sent-anime-eva-mustnt-run-away-2",
+      "english": "Its hero, Shinji Ikari, is a 14-year-old boy asked to pilot a giant machine.",
+      "japanese": "主人公の碇シンジは、巨大な兵器に乗るよう頼まれた14歳の少年です。",
+      "additionalInfoEn": "His father, who leads a secret organization, suddenly calls him to Tokyo-3.",
+      "additionalInfoJa": "秘密組織を率いる父親が、突然シンジを第3新東京市に呼び寄せます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "pilot",
+          "pos": "動詞",
+          "meaningJa": "操縦する"
+        },
+        {
+          "word": "giant",
+          "pos": "形容詞",
+          "meaningJa": "巨大な"
+        },
+        {
+          "word": "machine",
+          "pos": "名詞",
+          "meaningJa": "機械"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be asked to ~",
+        "ja": "〜するよう頼まれる"
+      },
+      "explanationJa": "「pilot」は名詞の「パイロット」のほか、動詞で「操縦する」という意味もあります。"
+    },
+    {
+      "id": "sent-anime-eva-mustnt-run-away-3",
+      "english": "Scared and unsure, Shinji keeps repeating to himself, \"I mustn't run away.\"",
+      "japanese": "おびえて迷いながら、シンジは「逃げちゃダメだ」と自分に何度も言い聞かせます。",
+      "additionalInfoEn": "The original line is \"Nigecha dame da,\" and he says it several times in a row.",
+      "additionalInfoJa": "元のセリフは「逃げちゃダメだ」で、彼はそれを何度も続けて口にします。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "unsure",
+          "pos": "形容詞",
+          "meaningJa": "自信がない、迷っている"
+        },
+        {
+          "word": "repeating",
+          "pos": "動詞",
+          "meaningJa": "繰り返している"
+        },
+        {
+          "word": "run away",
+          "pos": "句動詞",
+          "meaningJa": "逃げる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "repeat to oneself",
+        "ja": "自分に言い聞かせる"
+      },
+      "explanationJa": "「mustn't」は must not の短縮形で「〜してはいけない」という強い禁止を表します。"
+    },
+    {
+      "id": "sent-anime-eva-mustnt-run-away-4",
+      "english": "Many viewers saw their own worries in this shy, very human hero.",
+      "japanese": "多くの視聴者が、内気でとても人間らしいこの主人公に、自分自身の悩みを重ねました。",
+      "additionalInfoEn": "Unlike typical brave robot pilots, Shinji often doubts himself and wants to escape.",
+      "additionalInfoJa": "よくある勇敢なロボットパイロットと違い、シンジはよく自分を疑い、逃げ出したくなります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "viewers",
+          "pos": "名詞",
+          "meaningJa": "視聴者"
+        },
+        {
+          "word": "own",
+          "pos": "形容詞",
+          "meaningJa": "自分自身の"
+        },
+        {
+          "word": "worries",
+          "pos": "名詞",
+          "meaningJa": "悩み、心配"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "their own ~",
+        "ja": "自分自身の〜"
+      },
+      "explanationJa": "「one's own + 名詞」で「自分自身の〜」と強調できます。my own, their own などと使います。"
+    },
+    {
+      "id": "sent-anime-eva-mustnt-run-away-5",
+      "english": "The story was retold in four films, ending with a 2021 movie that earned over 10 billion yen.",
+      "japanese": "物語は4本の映画で新たに描き直され、最後の2021年の作品は興行収入100億円を超えました。",
+      "additionalInfoEn": "Anno also wrote and was chief director of the live-action film Shin Godzilla in 2016.",
+      "additionalInfoJa": "庵野さんは2016年の実写映画『シン・ゴジラ』でも脚本と総監督を務めました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "retold",
+          "pos": "動詞",
+          "meaningJa": "語り直された"
+        },
+        {
+          "word": "ending",
+          "pos": "動詞",
+          "meaningJa": "終わる"
+        },
+        {
+          "word": "earned",
+          "pos": "動詞",
+          "meaningJa": "稼いだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "ending with ~",
+        "ja": "最後は〜で締めくくられる"
+      },
+      "explanationJa": "「re- + 動詞」で「もう一度〜する」。retell は「語り直す」、過去分詞は retold です。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-socrates-examined-life",
+  "categoryId": "famous-quotes",
+  "titleEn": "Socrates and the Unexamined Life",
+  "titleJa": "ソクラテス「吟味されない生に、生きる価値はない」",
+  "subtitleJa": "一冊の本も書かなかった哲学者が、法廷で残した言葉。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-08-15",
+  "sentences": [
+    {
+      "id": "sent-socrates-examined-life-1",
+      "english": "Socrates was a philosopher in ancient Athens who spent his days questioning people.",
+      "japanese": "ソクラテスは古代アテネの哲学者で、人々に問いを投げかけて日々を過ごしていました。",
+      "additionalInfoEn": "He would ask politicians, poets, and craftsmen what they truly knew, often embarrassing them.",
+      "additionalInfoJa": "彼は政治家や詩人、職人たちに本当に何を知っているのかを問い、しばしば相手を困らせました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "philosopher",
+          "pos": "名詞",
+          "meaningJa": "哲学者"
+        },
+        {
+          "word": "ancient",
+          "pos": "形容詞",
+          "meaningJa": "古代の"
+        },
+        {
+          "word": "questioning",
+          "pos": "動詞",
+          "meaningJa": "問いただすこと"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "spent his days ~ing",
+        "ja": "〜して日々を過ごした"
+      },
+      "explanationJa": "「spend + 時間 + 動詞ing」で「〜して時間を過ごす」。人の暮らしぶりを説明するのに便利です。"
+    },
+    {
+      "id": "sent-socrates-examined-life-2",
+      "english": "Remarkably, he never wrote a book; we know him mainly through his student Plato.",
+      "japanese": "驚くべきことに、彼は一冊も本を書かず、私たちは主に弟子のプラトンを通して彼を知っています。",
+      "additionalInfoEn": "Plato wrote many dialogues in which Socrates is the main speaker.",
+      "additionalInfoJa": "プラトンは、ソクラテスが主な話し手として登場する対話篇を数多く書きました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Remarkably",
+          "pos": "副詞",
+          "meaningJa": "驚くべきことに"
+        },
+        {
+          "word": "mainly",
+          "pos": "副詞",
+          "meaningJa": "主に"
+        },
+        {
+          "word": "through",
+          "pos": "前置詞",
+          "meaningJa": "〜を通して"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "know A through B",
+        "ja": "Bを通してAを知る"
+      },
+      "explanationJa": "「through」は「〜を通り抜けて」のほか、「〜を通じて、〜によって」という手段の意味でも使います。"
+    },
+    {
+      "id": "sent-socrates-examined-life-3",
+      "english": "In 399 BC, he was put on trial for corrupting the young and disrespecting the gods.",
+      "japanese": "紀元前399年、彼は若者を堕落させ、神々を敬わないとして裁判にかけられました。",
+      "additionalInfoEn": "Many powerful citizens disliked how he made them look foolish in public.",
+      "additionalInfoJa": "多くの有力な市民は、人前で自分たちを愚かに見せる彼のやり方を嫌っていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "trial",
+          "pos": "名詞",
+          "meaningJa": "裁判"
+        },
+        {
+          "word": "corrupting",
+          "pos": "動詞",
+          "meaningJa": "堕落させること"
+        },
+        {
+          "word": "disrespecting",
+          "pos": "動詞",
+          "meaningJa": "軽んじること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was put on trial",
+        "ja": "裁判にかけられた"
+      },
+      "explanationJa": "「put ... on trial」で「〜を裁判にかける」。受け身の「be put on trial」でよく使われます。"
+    },
+    {
+      "id": "sent-socrates-examined-life-4",
+      "english": "At his trial, he declared, \"The unexamined life is not worth living.\"",
+      "japanese": "裁判で彼は「吟味されない人生は、生きるに値しない」と言い切りました。",
+      "additionalInfoEn": "The line is recorded in Plato's Apology, and he refused to stop philosophizing even to save himself.",
+      "additionalInfoJa": "この言葉はプラトンの『ソクラテスの弁明』に記されています。彼は自分の命を救うためでさえ、哲学をやめることを拒みました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "declared",
+          "pos": "動詞",
+          "meaningJa": "宣言した、言い切った"
+        },
+        {
+          "word": "unexamined",
+          "pos": "形容詞",
+          "meaningJa": "吟味されていない"
+        },
+        {
+          "word": "worth",
+          "pos": "形容詞",
+          "meaningJa": "〜の価値がある"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is not worth ~ing",
+        "ja": "〜する価値がない"
+      },
+      "explanationJa": "「be worth + 動詞ing」で「〜する価値がある」。「This book is worth reading.」のように使います。"
+    },
+    {
+      "id": "sent-socrates-examined-life-5",
+      "english": "He meant that we should keep questioning our beliefs and the way we live.",
+      "japanese": "彼が言いたかったのは、自分の信じていることや生き方を問い続けるべきだということでした。",
+      "additionalInfoEn": "His habit of asking question after question is still called the Socratic method.",
+      "additionalInfoJa": "次々と質問を重ねていく彼の習慣は、今も「ソクラテス式問答法」と呼ばれています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "meant",
+          "pos": "動詞",
+          "meaningJa": "意味した（meanの過去形）"
+        },
+        {
+          "word": "questioning",
+          "pos": "動詞",
+          "meaningJa": "問い直すこと"
+        },
+        {
+          "word": "beliefs",
+          "pos": "名詞",
+          "meaningJa": "信念、考え（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "keep ~ing",
+        "ja": "〜し続ける"
+      },
+      "explanationJa": "「keep + 動詞ing」で「〜し続ける」。「Keep going!（その調子で続けて！）」も同じ形です。"
+    }
+  ]
+}

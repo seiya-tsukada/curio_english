@@ -1,0 +1,167 @@
+{
+  "id": "topic-hakone-ekiden-relay",
+  "categoryId": "sports",
+  "titleEn": "The Hakone Ekiden New Year Race",
+  "titleJa": "お正月の風物詩・箱根駅伝",
+  "subtitleJa": "たすきをつなぐ大学生ランナーたちの2日間。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-20",
+  "sentences": [
+    {
+      "id": "sent-hakone-ekiden-relay-1",
+      "english": "Every January 2 and 3, millions of people in Japan watch the Hakone Ekiden.",
+      "japanese": "毎年1月2日と3日、日本では何百万人もの人が箱根駅伝を見ます。",
+      "additionalInfoEn": "Many families watch it on TV as part of their New Year holidays.",
+      "additionalInfoJa": "多くの家庭が、お正月休みの楽しみのひとつとしてテレビで観戦します。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "millions",
+          "pos": "名詞",
+          "meaningJa": "何百万"
+        },
+        {
+          "word": "people",
+          "pos": "名詞",
+          "meaningJa": "人々"
+        },
+        {
+          "word": "watch",
+          "pos": "動詞",
+          "meaningJa": "見る、観戦する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "millions of people",
+        "ja": "何百万人もの人々"
+      },
+      "explanationJa": "「millions of 〜」で「何百万もの〜」。「millions」と s がつくのがポイントです。"
+    },
+    {
+      "id": "sent-hakone-ekiden-relay-2",
+      "english": "It is a long-distance relay race for university teams in the Kanto region.",
+      "japanese": "これは、関東地方の大学チームによる長距離リレー競走です。",
+      "additionalInfoEn": "The word ekiden comes from old relay stations where messengers changed horses.",
+      "additionalInfoJa": "「駅伝」という言葉は、昔の使者が馬を乗り継いだ中継所（駅）に由来します。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "long-distance",
+          "pos": "形容詞",
+          "meaningJa": "長距離の"
+        },
+        {
+          "word": "relay",
+          "pos": "名詞",
+          "meaningJa": "リレー"
+        },
+        {
+          "word": "region",
+          "pos": "名詞",
+          "meaningJa": "地方、地域"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a long-distance relay race",
+        "ja": "長距離リレー競走"
+      },
+      "explanationJa": "「long-distance」のようにハイフンでつないだ語は、名詞の前で形容詞として働きます。"
+    },
+    {
+      "id": "sent-hakone-ekiden-relay-3",
+      "english": "Ten runners take turns covering about 217 kilometers between Tokyo and Hakone.",
+      "japanese": "10人のランナーが交代で、東京と箱根のあいだの約217キロを走ります。",
+      "additionalInfoEn": "On day one, teams run to Lake Ashi, and on day two they run back to Tokyo.",
+      "additionalInfoJa": "1日目は芦ノ湖まで走り、2日目は東京へ戻ってきます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "take turns",
+          "pos": "句動詞",
+          "meaningJa": "交代でする"
+        },
+        {
+          "word": "covering",
+          "pos": "動詞",
+          "meaningJa": "（距離を）進むこと"
+        },
+        {
+          "word": "between",
+          "pos": "前置詞",
+          "meaningJa": "〜のあいだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "take turns",
+        "ja": "交代でする"
+      },
+      "explanationJa": "「cover」は「覆う」だけでなく、「（距離を）進む・カバーする」という意味でも使います。"
+    },
+    {
+      "id": "sent-hakone-ekiden-relay-4",
+      "english": "Instead of a baton, runners pass on a cloth sash called a tasuki.",
+      "japanese": "バトンのかわりに、ランナーは「たすき」と呼ばれる布の帯を受け渡します。",
+      "additionalInfoEn": "If a runner arrives too late, the next runner must start with a substitute sash.",
+      "additionalInfoJa": "前のランナーの到着が遅すぎると、次のランナーは代わりのたすきでスタートしなければなりません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Instead of",
+          "pos": "前置詞句",
+          "meaningJa": "〜のかわりに"
+        },
+        {
+          "word": "cloth",
+          "pos": "名詞",
+          "meaningJa": "布"
+        },
+        {
+          "word": "sash",
+          "pos": "名詞",
+          "meaningJa": "たすき、肩帯"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Instead of",
+        "ja": "〜のかわりに"
+      },
+      "explanationJa": "「pass on」は「次に渡す・伝える」。たすきだけでなく情報や伝統にも使えます。"
+    },
+    {
+      "id": "sent-hakone-ekiden-relay-5",
+      "english": "The race began in 1920 and is now one of Japan's biggest sports events.",
+      "japanese": "この大会は1920年に始まり、今では日本最大級のスポーツイベントのひとつです。",
+      "additionalInfoEn": "The steep uphill fifth leg is famous for creating star runners.",
+      "additionalInfoJa": "急な上り坂が続く5区は、スター選手が生まれる区間として有名です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "biggest",
+          "pos": "形容詞",
+          "meaningJa": "最も大きい"
+        },
+        {
+          "word": "events",
+          "pos": "名詞",
+          "meaningJa": "イベント、行事"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one of Japan's biggest",
+        "ja": "日本最大級の〜のひとつ"
+      },
+      "explanationJa": "「one of the + 最上級 + 複数名詞」で「最も〜なもののひとつ」になります。"
+    }
+  ]
+}

@@ -19,6 +19,10 @@ on:
           - world-culture
           - business-economy
           - human-psychology
+          - sports
+          - manga
+          - anime
+          - famous-quotes
       provider:
         description: 'LLM provider (empty = repository variable LLM_PROVIDER, or claude)'
         required: false

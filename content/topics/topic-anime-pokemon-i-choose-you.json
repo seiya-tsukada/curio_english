@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-pokemon-i-choose-you",
+  "categoryId": "anime",
+  "titleEn": "\"I Choose You!\": Ash and Pikachu's Journey",
+  "titleJa": "「きみにきめた！」サトシとピカチュウの旅",
+  "subtitleJa": "25年以上続いた名コンビは、ちょっとぎこちない出会いから始まった。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-08",
+  "sentences": [
+    {
+      "id": "sent-anime-pokemon-i-choose-you-1",
+      "english": "The Pokémon anime started on Japanese TV in April 1997.",
+      "japanese": "アニメ「ポケットモンスター」は、1997年4月に日本のテレビで始まりました。",
+      "additionalInfoEn": "It follows a boy named Ash, called Satoshi in Japan, on his journey with Pokémon.",
+      "additionalInfoJa": "物語は、日本では「サトシ」と呼ばれる少年アッシュが、ポケモンと旅をする姿を描きます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "April",
+          "pos": "名詞",
+          "meaningJa": "4月"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "started on TV",
+        "ja": "テレビで始まった"
+      },
+      "explanationJa": "「on TV」で「テレビで」。「on the radio（ラジオで）」と同じく、媒体には on を使います。"
+    },
+    {
+      "id": "sent-anime-pokemon-i-choose-you-2",
+      "english": "When Ash sends out a Pokémon to battle, he often shouts, \"I choose you!\"",
+      "japanese": "サトシはポケモンをバトルに出すとき、よく「きみにきめた！」と叫びます。",
+      "additionalInfoEn": "In Japanese, the line is \"Kimi ni kimeta!\", which means \"I've decided on you!\"",
+      "additionalInfoJa": "日本語のセリフは「きみにきめた！」で、「きみに決めたよ！」という意味です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "sends out",
+          "pos": "句動詞",
+          "meaningJa": "送り出す"
+        },
+        {
+          "word": "battle",
+          "pos": "動詞",
+          "meaningJa": "戦う"
+        },
+        {
+          "word": "shouts",
+          "pos": "動詞",
+          "meaningJa": "叫ぶ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "I choose you!",
+        "ja": "きみにきめた！"
+      },
+      "explanationJa": "「choose」は「選ぶ」。たくさんの中から一つを決めるときに使い、過去形は chose です。"
+    },
+    {
+      "id": "sent-anime-pokemon-i-choose-you-3",
+      "english": "But at first, his partner Pikachu refuses to go inside its Poké Ball.",
+      "japanese": "でも最初、相棒のピカチュウはモンスターボールに入るのをいやがります。",
+      "additionalInfoEn": "Pikachu doesn't trust Ash at first, but the two slowly become best friends.",
+      "additionalInfoJa": "ピカチュウは最初サトシを信用していませんが、2人は少しずつ親友になっていきます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "partner",
+          "pos": "名詞",
+          "meaningJa": "相棒、パートナー"
+        },
+        {
+          "word": "refuses",
+          "pos": "動詞",
+          "meaningJa": "拒む、いやがる"
+        },
+        {
+          "word": "inside",
+          "pos": "前置詞",
+          "meaningJa": "〜の中に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at first",
+        "ja": "最初は"
+      },
+      "explanationJa": "「refuse to + 動詞」で「〜することを拒む」。はっきり断るニュアンスがあります。"
+    },
+    {
+      "id": "sent-anime-pokemon-i-choose-you-4",
+      "english": "In 2022, after 25 years of trying, Ash finally became the world champion.",
+      "japanese": "2022年、25年にわたる挑戦の末、サトシはついに世界チャンピオンになりました。",
+      "additionalInfoEn": "Many adult fans who had watched since childhood celebrated the news online.",
+      "additionalInfoJa": "子どもの頃から見ていた多くの大人のファンが、ネットでこのニュースを祝いました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "finally",
+          "pos": "副詞",
+          "meaningJa": "ついに"
+        },
+        {
+          "word": "became",
+          "pos": "動詞",
+          "meaningJa": "〜になった"
+        },
+        {
+          "word": "champion",
+          "pos": "名詞",
+          "meaningJa": "チャンピオン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "after 25 years of trying",
+        "ja": "25年挑戦し続けた末に"
+      },
+      "explanationJa": "「finally」は長い時間や苦労のあとに「ついに」というときにぴったりの副詞です。"
+    },
+    {
+      "id": "sent-anime-pokemon-i-choose-you-5",
+      "english": "In 2023, Ash's story ended, and new heroes named Liko and Roy took over.",
+      "japanese": "2023年にサトシの物語は終わり、リコとロイという新しい主人公が引き継ぎました。",
+      "additionalInfoEn": "The new series, Pokémon Horizons, began in April 2023, and Pikachu is still a star.",
+      "additionalInfoJa": "新シリーズ「ポケットモンスター（リコとロイの旅立ち）」は2023年4月に始まり、ピカチュウは今もスターです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "ended",
+          "pos": "動詞",
+          "meaningJa": "終わった"
+        },
+        {
+          "word": "heroes",
+          "pos": "名詞",
+          "meaningJa": "主人公たち"
+        },
+        {
+          "word": "took over",
+          "pos": "句動詞",
+          "meaningJa": "引き継いだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "took over",
+        "ja": "引き継いだ"
+      },
+      "explanationJa": "「take over」は「（仕事や役割を）引き継ぐ」。過去形は took over です。"
+    }
+  ]
+}

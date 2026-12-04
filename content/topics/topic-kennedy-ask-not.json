@@ -1,0 +1,167 @@
+{
+  "id": "topic-kennedy-ask-not",
+  "categoryId": "famous-quotes",
+  "titleEn": "JFK's \"Ask Not\" Speech",
+  "titleJa": "ケネディ大統領の「国があなたに何をしてくれるかではなく」",
+  "subtitleJa": "雪の残るワシントンで、若き大統領が国民に投げかけた問い。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-27",
+  "sentences": [
+    {
+      "id": "sent-kennedy-ask-not-1",
+      "english": "John F. Kennedy became president of the United States in January 1961.",
+      "japanese": "ジョン・F・ケネディは、1961年1月にアメリカ合衆国の大統領になりました。",
+      "additionalInfoEn": "At 43, he was the youngest person ever elected president.",
+      "additionalInfoJa": "43歳の彼は、選挙で選ばれた大統領として史上最年少でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "became",
+          "pos": "動詞",
+          "meaningJa": "〜になった"
+        },
+        {
+          "word": "president",
+          "pos": "名詞",
+          "meaningJa": "大統領"
+        },
+        {
+          "word": "January",
+          "pos": "名詞",
+          "meaningJa": "1月"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became president",
+        "ja": "大統領になった"
+      },
+      "explanationJa": "「president」のような唯一の役職名は、「become president」のように「a」や「the」をつけずに使うことがあります。"
+    },
+    {
+      "id": "sent-kennedy-ask-not-2",
+      "english": "In his first speech as president, he said, \"Ask not what your country can do for you.\"",
+      "japanese": "大統領としての最初の演説で、彼は「国があなたのために何をしてくれるかを問うのではなく」と言いました。",
+      "additionalInfoEn": "He went on to ask people what they could do for their country.",
+      "additionalInfoJa": "そして続けて、あなたが国のために何ができるかを問おう、と人々に呼びかけました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "speech",
+          "pos": "名詞",
+          "meaningJa": "演説、スピーチ"
+        },
+        {
+          "word": "country",
+          "pos": "名詞",
+          "meaningJa": "国"
+        },
+        {
+          "word": "Ask",
+          "pos": "動詞",
+          "meaningJa": "問う、尋ねる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as president",
+        "ja": "大統領として"
+      },
+      "explanationJa": "「Ask not 〜」は「Don't ask 〜」の古風で力強い言い方です。演説ならではの表現です。"
+    },
+    {
+      "id": "sent-kennedy-ask-not-3",
+      "english": "He wanted citizens to help their nation instead of only expecting help.",
+      "japanese": "彼は、国民が助けを期待するだけでなく、自分たちの国を助けることを望んでいました。",
+      "additionalInfoEn": "Soon after, he started the Peace Corps, which sends American volunteers abroad.",
+      "additionalInfoJa": "その直後、彼はアメリカ人ボランティアを海外へ送る「平和部隊」を立ち上げました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "citizens",
+          "pos": "名詞",
+          "meaningJa": "市民、国民（複数形）"
+        },
+        {
+          "word": "nation",
+          "pos": "名詞",
+          "meaningJa": "国家"
+        },
+        {
+          "word": "expecting",
+          "pos": "動詞",
+          "meaningJa": "期待すること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "instead of ~ing",
+        "ja": "〜する代わりに"
+      },
+      "explanationJa": "「instead of」の後ろに動詞を置くときは、「expecting」のようにing形にします。"
+    },
+    {
+      "id": "sent-kennedy-ask-not-4",
+      "english": "The day was freezing, and heavy snow had fallen the night before.",
+      "japanese": "その日は凍えるほど寒く、前の晩には大雪が降っていました。",
+      "additionalInfoEn": "Workers cleared snow from the streets, and the speech lasted only about 14 minutes.",
+      "additionalInfoJa": "作業員たちが道の雪を片づけ、演説はわずか14分ほどで終わりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "freezing",
+          "pos": "形容詞",
+          "meaningJa": "凍えるほど寒い"
+        },
+        {
+          "word": "heavy",
+          "pos": "形容詞",
+          "meaningJa": "激しい、大量の"
+        },
+        {
+          "word": "snow",
+          "pos": "名詞",
+          "meaningJa": "雪"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the night before",
+        "ja": "その前の晩に"
+      },
+      "explanationJa": "「had fallen」は過去完了形で、「その日より前にすでに降っていた」という時間のずれを表します。"
+    },
+    {
+      "id": "sent-kennedy-ask-not-5",
+      "english": "Kennedy also won a Pulitzer Prize for a book about brave politicians.",
+      "japanese": "ケネディは、勇気ある政治家たちについての本でピュリツァー賞も受賞しています。",
+      "additionalInfoEn": "The book, Profiles in Courage, won the prize in 1957, before he became president.",
+      "additionalInfoJa": "その本『勇気ある人々』は、彼が大統領になる前の1957年に受賞しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "won",
+          "pos": "動詞",
+          "meaningJa": "獲得した（winの過去形）"
+        },
+        {
+          "word": "brave",
+          "pos": "形容詞",
+          "meaningJa": "勇敢な"
+        },
+        {
+          "word": "politicians",
+          "pos": "名詞",
+          "meaningJa": "政治家（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "won a prize for ~",
+        "ja": "〜で賞を取った"
+      },
+      "explanationJa": "「win a prize for 〜」で「〜で賞を取る」。「for」の後ろに受賞の理由が来ます。"
+    }
+  ]
+}

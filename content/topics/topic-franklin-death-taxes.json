@@ -1,0 +1,167 @@
+{
+  "id": "topic-franklin-death-taxes",
+  "categoryId": "famous-quotes",
+  "titleEn": "Benjamin Franklin on Death and Taxes",
+  "titleJa": "フランクリン「確かなものは死と税金だけ」",
+  "subtitleJa": "建国の父が晩年の手紙にしたためた、ユーモアたっぷりの一言。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-16",
+  "sentences": [
+    {
+      "id": "sent-franklin-death-taxes-1",
+      "english": "Benjamin Franklin was a printer, scientist, inventor, and one of America's founders.",
+      "japanese": "ベンジャミン・フランクリンは、印刷業者であり、科学者、発明家、そしてアメリカ建国の父のひとりでした。",
+      "additionalInfoEn": "His face appears on the US 100-dollar bill.",
+      "additionalInfoJa": "彼の顔は、アメリカの100ドル札に描かれています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "printer",
+          "pos": "名詞",
+          "meaningJa": "印刷業者"
+        },
+        {
+          "word": "inventor",
+          "pos": "名詞",
+          "meaningJa": "発明家"
+        },
+        {
+          "word": "founders",
+          "pos": "名詞",
+          "meaningJa": "創設者（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one of America's founders",
+        "ja": "アメリカ建国の父のひとり"
+      },
+      "explanationJa": "職業をいくつも並べるときは「A, B, C, and D」のように、最後の前に「and」を置きます。"
+    },
+    {
+      "id": "sent-franklin-death-taxes-2",
+      "english": "In 1789, he wrote a letter to a French friend about the new US Constitution.",
+      "japanese": "1789年、彼はできたばかりのアメリカ合衆国憲法について、フランスの友人に手紙を書きました。",
+      "additionalInfoEn": "Franklin was 83 years old at the time and died the following year.",
+      "additionalInfoJa": "フランクリンは当時83歳で、その翌年に亡くなりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "letter",
+          "pos": "名詞",
+          "meaningJa": "手紙"
+        },
+        {
+          "word": "French",
+          "pos": "形容詞",
+          "meaningJa": "フランスの"
+        },
+        {
+          "word": "Constitution",
+          "pos": "名詞",
+          "meaningJa": "憲法"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wrote a letter to ~",
+        "ja": "〜に手紙を書いた"
+      },
+      "explanationJa": "「write a letter to + 人」で「〜に手紙を書く」。「about」の後ろに手紙の内容が来ます。"
+    },
+    {
+      "id": "sent-franklin-death-taxes-3",
+      "english": "He wrote that nothing in this world is certain \"except death and taxes.\"",
+      "japanese": "彼は、この世で確かなものは「死と税金を除いて」何もないと書きました。",
+      "additionalInfoEn": "The full line says nothing \"can be said to be certain, except death and taxes.\"",
+      "additionalInfoJa": "元の一文は「死と税金を除けば、確かだと言えるものは何もない」となっています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "certain",
+          "pos": "形容詞",
+          "meaningJa": "確かな"
+        },
+        {
+          "word": "except",
+          "pos": "前置詞",
+          "meaningJa": "〜を除いて"
+        },
+        {
+          "word": "taxes",
+          "pos": "名詞",
+          "meaningJa": "税金（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "nothing is certain except ~",
+        "ja": "〜以外に確かなものはない"
+      },
+      "explanationJa": "「except + 名詞」で「〜を除いて」。「nothing ... except 〜」で「〜しかない」という意味になります。"
+    },
+    {
+      "id": "sent-franklin-death-taxes-4",
+      "english": "He was joking, but he also hoped the new government would last.",
+      "japanese": "彼は冗談を言っていましたが、新しい政府が長く続くことも願っていました。",
+      "additionalInfoEn": "Just before the famous line, he wrote that the Constitution seemed likely to be permanent.",
+      "additionalInfoJa": "有名な一文の直前で、彼は憲法が長く続きそうだと書いていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "joking",
+          "pos": "動詞",
+          "meaningJa": "冗談を言っている"
+        },
+        {
+          "word": "government",
+          "pos": "名詞",
+          "meaningJa": "政府"
+        },
+        {
+          "word": "last",
+          "pos": "動詞",
+          "meaningJa": "続く、長持ちする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "would last",
+        "ja": "長く続くだろう"
+      },
+      "explanationJa": "「last」は「最後の」だけでなく、動詞で「続く、もつ」という意味もあります。"
+    },
+    {
+      "id": "sent-franklin-death-taxes-5",
+      "english": "Franklin also invented the lightning rod, which still protects buildings today.",
+      "japanese": "フランクリンは避雷針も発明しました。避雷針は今も建物を守っています。",
+      "additionalInfoEn": "He chose not to patent his inventions because he wanted everyone to benefit from them.",
+      "additionalInfoJa": "彼は、誰もが恩恵を受けられるよう、自分の発明で特許を取らないことを選びました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明した"
+        },
+        {
+          "word": "lightning",
+          "pos": "名詞",
+          "meaningJa": "雷、稲妻"
+        },
+        {
+          "word": "protects",
+          "pos": "動詞",
+          "meaningJa": "守る"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "lightning rod",
+        "ja": "避雷針"
+      },
+      "explanationJa": "「, which 〜」はコンマの後ろで前の名詞に説明を付け足す形です。"
+    }
+  ]
+}

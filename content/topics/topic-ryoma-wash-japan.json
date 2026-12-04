@@ -1,0 +1,167 @@
+{
+  "id": "topic-ryoma-wash-japan",
+  "categoryId": "famous-quotes",
+  "titleEn": "Sakamoto Ryōma Wanted to Wash Japan",
+  "titleJa": "坂本龍馬「日本を今一度せんたくいたし申候」",
+  "subtitleJa": "姉への手紙に書かれた、幕末の志士らしい大胆なたとえ。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-21",
+  "sentences": [
+    {
+      "id": "sent-ryoma-wash-japan-1",
+      "english": "Sakamoto Ryōma was a samurai who helped change Japan in the 1860s.",
+      "japanese": "坂本龍馬は、1860年代に日本を変える手助けをした武士です。",
+      "additionalInfoEn": "In 1866, he helped bring the rival Satsuma and Chōshū domains together.",
+      "additionalInfoJa": "1866年、彼は対立していた薩摩藩と長州藩を結びつける手助けをしました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "samurai",
+          "pos": "名詞",
+          "meaningJa": "侍、武士"
+        },
+        {
+          "word": "helped",
+          "pos": "動詞",
+          "meaningJa": "手助けした"
+        },
+        {
+          "word": "change",
+          "pos": "動詞",
+          "meaningJa": "変える"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "helped change ~",
+        "ja": "〜を変えるのを手伝った"
+      },
+      "explanationJa": "「help + 動詞の原形」で「〜するのを手伝う」。「help to change」と言うこともできます。"
+    },
+    {
+      "id": "sent-ryoma-wash-japan-2",
+      "english": "He wrote many letters, especially to his older sister Otome.",
+      "japanese": "彼は多くの手紙を書き、とくに姉の乙女によく手紙を送りました。",
+      "additionalInfoEn": "More than 100 of his letters still survive today.",
+      "additionalInfoJa": "彼の手紙は、今も100通以上が残っています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "letters",
+          "pos": "名詞",
+          "meaningJa": "手紙（複数形）"
+        },
+        {
+          "word": "especially",
+          "pos": "副詞",
+          "meaningJa": "とくに"
+        },
+        {
+          "word": "sister",
+          "pos": "名詞",
+          "meaningJa": "姉、妹"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "older sister",
+        "ja": "姉"
+      },
+      "explanationJa": "英語では「姉」は「older sister」、「妹」は「younger sister」と言います。"
+    },
+    {
+      "id": "sent-ryoma-wash-japan-3",
+      "english": "In one 1863 letter, he wrote that he would \"wash Japan clean once more.\"",
+      "japanese": "1863年のある手紙で、彼は「日本をもう一度洗濯する」と書きました。",
+      "additionalInfoEn": "The original is 「日本を今一度せんたくいたし申候」; the English is a translation of the meaning.",
+      "additionalInfoJa": "原文は「日本を今一度せんたくいたし申候」です。英語は意味を訳したものです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "wash",
+          "pos": "動詞",
+          "meaningJa": "洗う"
+        },
+        {
+          "word": "clean",
+          "pos": "形容詞",
+          "meaningJa": "きれいな"
+        },
+        {
+          "word": "once",
+          "pos": "副詞",
+          "meaningJa": "一度"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "once more",
+        "ja": "もう一度"
+      },
+      "explanationJa": "「once more」で「もう一度」。「one more time」と同じ意味で、少し改まった響きがあります。"
+    },
+    {
+      "id": "sent-ryoma-wash-japan-4",
+      "english": "He meant he wanted to sweep away the old system and start fresh.",
+      "japanese": "彼は、古い仕組みを一掃して、新しくやり直したいと言いたかったのです。",
+      "additionalInfoEn": "He was frustrated with the government officials of his time.",
+      "additionalInfoJa": "彼は当時の幕府の役人たちに強い不満を持っていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "sweep",
+          "pos": "動詞",
+          "meaningJa": "一掃する、掃く"
+        },
+        {
+          "word": "system",
+          "pos": "名詞",
+          "meaningJa": "仕組み、制度"
+        },
+        {
+          "word": "fresh",
+          "pos": "副詞",
+          "meaningJa": "新たに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "start fresh",
+        "ja": "新たにやり直す"
+      },
+      "explanationJa": "「start fresh」は「一からやり直す」。「start over」も似た意味でよく使われます。"
+    },
+    {
+      "id": "sent-ryoma-wash-japan-5",
+      "english": "Ryōma's trip to Kirishima with his wife Oryō is often called Japan's first honeymoon.",
+      "japanese": "龍馬が妻のお龍と霧島を旅したことは、日本初の新婚旅行とよく言われます。",
+      "additionalInfoEn": "In 1866, they visited hot springs in Kagoshima while he recovered from injuries.",
+      "additionalInfoJa": "1866年、二人は彼のけがの療養をかねて、鹿児島の温泉を訪れました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "trip",
+          "pos": "名詞",
+          "meaningJa": "旅行"
+        },
+        {
+          "word": "wife",
+          "pos": "名詞",
+          "meaningJa": "妻"
+        },
+        {
+          "word": "honeymoon",
+          "pos": "名詞",
+          "meaningJa": "新婚旅行"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is often called ~",
+        "ja": "よく〜と呼ばれる"
+      },
+      "explanationJa": "「be called + 名前」で「〜と呼ばれる」。「often」を入れると「よく〜と呼ばれる」になります。"
+    }
+  ]
+}
