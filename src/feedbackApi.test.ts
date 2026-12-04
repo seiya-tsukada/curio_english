@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { buildSlackPayload, parseFeedback, POST, resetRateLimit } from '../api/feedback.js';
+import { buildSlackPayload, GET, parseFeedback, POST, resetRateLimit } from '../api/feedback.js';
 
 const valid = {
   kind: 'content',
@@ -109,5 +109,19 @@ describe('POST /api/feedback', () => {
     fetchMock.mockResolvedValue(new Response('no', { status: 500 }));
     vi.spyOn(console, 'error').mockImplementation(() => {});
     expect((await POST(request(valid))).status).toBe(502);
+  });
+});
+
+describe('GET /api/feedback', () => {
+  afterEach(() => vi.unstubAllEnvs());
+
+  it('reports availability without exposing the webhook URL', async () => {
+    vi.stubEnv('SLACK_WEBHOOK_URL', 'https://hooks.slack.example/T/B/X');
+    const on = await GET().text();
+    expect(JSON.parse(on)).toEqual({ available: true });
+    expect(on).not.toContain('hooks.slack');
+
+    vi.stubEnv('SLACK_WEBHOOK_URL', '');
+    expect(await GET().json()).toEqual({ available: false });
   });
 });
