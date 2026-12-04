@@ -250,9 +250,12 @@ export function DiscoveryFeed({
             </div>
             <div className="flex flex-wrap gap-1.5">
               {followed.length === 0 ? (
-                <span className="rounded-full bg-[#EEF4FF] px-3 py-1 text-xs font-medium text-[#13284B]">
-                  すべてのトピック
-                </span>
+                <div className="space-y-1">
+                  <p className="text-sm font-medium text-[#13284B]">なし</p>
+                  <p className="text-xs text-slate-500">
+                    今はすべてのトピックの記事を表示しています。「変更」からフォローすると、そのトピックの記事だけが届きます。
+                  </p>
+                </div>
               ) : (
                 followed.map((cat) => (
                   <span
