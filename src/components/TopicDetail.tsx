@@ -14,6 +14,7 @@ import { getDifficultyLabel } from '../utils/storage';
 import { speakSentence, SpeechController } from '../utils/speech';
 import { CategoryImage } from './CategoryImage';
 import { InteractiveSentence } from './InteractiveSentence';
+import { ReportErrorLink } from './FeedbackDialog';
 
 interface TopicDetailProps {
   topic: Topic;
@@ -310,6 +311,17 @@ export function TopicDetail({
           </div>
         </div>
       </section>
+
+      <div className="flex justify-end -mt-2">
+        <ReportErrorLink
+          context={{
+            topicId: topic.id,
+            topicTitle: topic.titleJa,
+            sentenceOrder: currentIndex + 1,
+            sentenceText: currentSentence.english,
+          }}
+        />
+      </div>
 
       {/* Story Completion Message */}
       {completedStory && (

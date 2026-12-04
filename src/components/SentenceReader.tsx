@@ -16,6 +16,7 @@ import { speakSentence, SpeechController } from '../utils/speech';
 import { CategoryImage } from './CategoryImage';
 import { InteractiveSentence } from './InteractiveSentence';
 import { VocabularyCard } from './VocabularyCard';
+import { ReportErrorLink } from './FeedbackDialog';
 
 interface SentenceReaderProps {
   sentence: SentenceItem;
@@ -281,6 +282,19 @@ export function SentenceReader({
           </section>
         </div>
       </article>
+
+      {topic && (
+        <div className="flex justify-end mt-2">
+          <ReportErrorLink
+            context={{
+              topicId: topic.id,
+              topicTitle: topic.titleJa,
+              sentenceOrder: sentence.orderInTopic,
+              sentenceText: sentence.english,
+            }}
+          />
+        </div>
+      )}
 
       {/* Related Knowledge */}
       {related.length > 0 && (

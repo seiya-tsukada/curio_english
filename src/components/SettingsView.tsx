@@ -1,11 +1,12 @@
-import { useState } from 'react';
-import { Check, Plus, RotateCcw } from 'lucide-react';
+import { useCallback, useState } from 'react';
+import { Check, MessageSquare, Plus, RotateCcw } from 'lucide-react';
 import {
   CategoryId,
   DifficultyLevel,
   UserPreferences,
 } from '../types/curio';
 import { CATEGORIES } from '../data';
+import { FeedbackDialog } from './FeedbackDialog';
 
 interface SettingsViewProps {
   preferences: UserPreferences;
@@ -25,6 +26,7 @@ export function SettingsView({
   onResetAllData,
 }: SettingsViewProps) {
   const [confirmReset, setConfirmReset] = useState(false);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   const toggleCategory = (catId: CategoryId) => {
     const exists = preferences.interestedCategories.includes(catId);
@@ -33,6 +35,8 @@ export function SettingsView({
       : [...preferences.interestedCategories, catId];
     onUpdatePreferences({ ...preferences, interestedCategories: nextCats });
   };
+
+  const closeFeedback = useCallback(() => setFeedbackOpen(false), []);
 
   const setLevel = (level: DifficultyLevel) => {
     onUpdatePreferences({ ...preferences, level });
@@ -110,6 +114,27 @@ export function SettingsView({
           })}
         </div>
       </section>
+
+      {/* Feedback */}
+      <section className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 className="text-base font-bold text-[#13284B]">ご意見・誤りの報告</h2>
+            <p className="text-xs text-slate-500 mt-0.5">
+              記事の誤りや使いにくい点、読みたいトピックなどを教えてください。
+            </p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setFeedbackOpen(true)}
+            className="min-h-[40px] px-4 py-2 rounded-xl bg-[#13284B] text-white text-xs font-semibold hover:bg-[#1E3A6A] inline-flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer"
+          >
+            <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>ご意見を送る</span>
+          </button>
+        </div>
+      </section>
+      <FeedbackDialog open={feedbackOpen} onClose={closeFeedback} />
 
       {/* Reset */}
       <section className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs">
