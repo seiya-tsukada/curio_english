@@ -1,0 +1,167 @@
+{
+  "id": "topic-golf-ball-dimples",
+  "categoryId": "sports",
+  "titleEn": "Why Golf Balls Have Dimples",
+  "titleJa": "ゴルフボールのくぼみの秘密",
+  "subtitleJa": "表面の小さなへこみが、ボールを遠くまで飛ばす理由。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-29",
+  "sentences": [
+    {
+      "id": "sent-golf-ball-dimples-1",
+      "english": "Early golf balls were smooth, but old, scratched balls seemed to fly farther.",
+      "japanese": "初期のゴルフボールはつるつるでしたが、使い古して傷ついたボールのほうが遠くへ飛ぶようでした。",
+      "additionalInfoEn": "In the 1800s, many balls were made from gutta-percha, a hard rubber-like material from tree sap.",
+      "additionalInfoJa": "1800年代には、多くのボールが樹液からとれる硬いゴム状の素材「ガタパーチャ」で作られていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "smooth",
+          "pos": "形容詞",
+          "meaningJa": "なめらかな、つるつるの"
+        },
+        {
+          "word": "scratched",
+          "pos": "形容詞",
+          "meaningJa": "傷のついた"
+        },
+        {
+          "word": "farther",
+          "pos": "副詞",
+          "meaningJa": "より遠くへ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "seemed to fly farther",
+        "ja": "より遠くへ飛ぶようだった"
+      },
+      "explanationJa": "「seem to + 動詞」で「〜するようだ」と、見た感じの印象をやわらかく伝えられます。"
+    },
+    {
+      "id": "sent-golf-ball-dimples-2",
+      "english": "So players started adding bumps and marks to new balls on purpose.",
+      "japanese": "そこで選手たちは、新しいボールにわざと凹凸や傷をつけ始めました。",
+      "additionalInfoEn": "Later, ball makers began pressing patterns into the balls with metal molds.",
+      "additionalInfoJa": "その後、メーカーは金属の型を使ってボールに模様をつけるようになりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始めた"
+        },
+        {
+          "word": "bumps",
+          "pos": "名詞",
+          "meaningJa": "でこぼこ、隆起"
+        },
+        {
+          "word": "on purpose",
+          "pos": "副詞句",
+          "meaningJa": "わざと、故意に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "on purpose",
+        "ja": "わざと"
+      },
+      "explanationJa": "「on purpose」は「わざと」。反対の「うっかり」は「by accident」と言います。"
+    },
+    {
+      "id": "sent-golf-ball-dimples-3",
+      "english": "Today, most golf balls have about 300 to 500 small dimples.",
+      "japanese": "今では、ほとんどのゴルフボールに300〜500個ほどの小さなくぼみがあります。",
+      "additionalInfoEn": "The exact number and shape of the dimples depend on the brand and model.",
+      "additionalInfoJa": "くぼみの正確な数や形は、メーカーやモデルによって違います。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "most",
+          "pos": "形容詞",
+          "meaningJa": "ほとんどの"
+        },
+        {
+          "word": "small",
+          "pos": "形容詞",
+          "meaningJa": "小さな"
+        },
+        {
+          "word": "dimples",
+          "pos": "名詞",
+          "meaningJa": "くぼみ、えくぼ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "about 300 to 500",
+        "ja": "およそ300〜500"
+      },
+      "explanationJa": "「dimple」は笑ったときにできる「えくぼ」という意味でも使われます。"
+    },
+    {
+      "id": "sent-golf-ball-dimples-4",
+      "english": "The dimples make air hug the ball, which reduces the drag behind it.",
+      "japanese": "くぼみのおかげで空気がボールにまとわりつくように流れ、後ろにできる抵抗が減ります。",
+      "additionalInfoEn": "A smooth ball leaves a large wake of messy air behind it, and that wake slows it down.",
+      "additionalInfoJa": "つるつるのボールは後ろに大きな乱れた空気の渦を残し、それがボールを減速させます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "hug",
+          "pos": "動詞",
+          "meaningJa": "ぴったり沿う、抱きしめる"
+        },
+        {
+          "word": "reduces",
+          "pos": "動詞",
+          "meaningJa": "減らす"
+        },
+        {
+          "word": "drag",
+          "pos": "名詞",
+          "meaningJa": "空気抵抗"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "which reduces",
+        "ja": "そしてそれが〜を減らす"
+      },
+      "explanationJa": "コンマの後の「, which」は、前の内容全体を受けて「そしてそれが〜」と説明を足す使い方です。"
+    },
+    {
+      "id": "sent-golf-ball-dimples-5",
+      "english": "Thanks to these tiny dents, a dimpled ball can fly much farther.",
+      "japanese": "この小さなへこみのおかげで、くぼみのあるボールはずっと遠くまで飛べるのです。",
+      "additionalInfoEn": "Dimples also help create lift when the ball spins backward after a good shot.",
+      "additionalInfoJa": "くぼみは、良いショットでボールが逆回転するときに、揚力を生む手助けもします。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Thanks to",
+          "pos": "前置詞句",
+          "meaningJa": "〜のおかげで"
+        },
+        {
+          "word": "tiny",
+          "pos": "形容詞",
+          "meaningJa": "とても小さい"
+        },
+        {
+          "word": "dents",
+          "pos": "名詞",
+          "meaningJa": "へこみ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Thanks to",
+        "ja": "〜のおかげで"
+      },
+      "explanationJa": "「much + 比較級」で「ずっと〜」と比較を強調できます。「very farther」とは言いません。"
+    }
+  ]
+}

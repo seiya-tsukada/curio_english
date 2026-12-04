@@ -1,0 +1,167 @@
+{
+  "id": "topic-einstein-imagination",
+  "categoryId": "famous-quotes",
+  "titleEn": "Einstein: Imagination Beats Knowledge",
+  "titleJa": "アインシュタイン「想像力は知識より大切だ」",
+  "subtitleJa": "天才物理学者がインタビューで語った、発想の秘密。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-23",
+  "sentences": [
+    {
+      "id": "sent-einstein-imagination-1",
+      "english": "Albert Einstein is best known for his theory of relativity.",
+      "japanese": "アルベルト・アインシュタインは、相対性理論で最もよく知られています。",
+      "additionalInfoEn": "His famous equation, E=mc², shows that mass and energy are connected.",
+      "additionalInfoJa": "有名な式E=mc²は、質量とエネルギーが結びついていることを示しています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "known",
+          "pos": "形容詞",
+          "meaningJa": "知られている"
+        },
+        {
+          "word": "theory",
+          "pos": "名詞",
+          "meaningJa": "理論"
+        },
+        {
+          "word": "relativity",
+          "pos": "名詞",
+          "meaningJa": "相対性"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is best known for ~",
+        "ja": "〜で最もよく知られている"
+      },
+      "explanationJa": "「be known for 〜」で「〜で知られている」。「best」を入れると「最もよく」になります。"
+    },
+    {
+      "id": "sent-einstein-imagination-2",
+      "english": "In 1929, a magazine writer asked him about the way he thought.",
+      "japanese": "1929年、ある雑誌の記者が彼に考え方について質問しました。",
+      "additionalInfoEn": "The interview with writer George Sylvester Viereck appeared in The Saturday Evening Post.",
+      "additionalInfoJa": "記者ジョージ・シルベスター・ヴィエレックによるインタビューは『サタデー・イブニング・ポスト』に掲載されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "magazine",
+          "pos": "名詞",
+          "meaningJa": "雑誌"
+        },
+        {
+          "word": "writer",
+          "pos": "名詞",
+          "meaningJa": "記者、作家"
+        },
+        {
+          "word": "asked",
+          "pos": "動詞",
+          "meaningJa": "尋ねた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the way he thought",
+        "ja": "彼の考え方"
+      },
+      "explanationJa": "「the way + 主語 + 動詞」で「〜するやり方」。「the way I study（私の勉強法）」のように使えます。"
+    },
+    {
+      "id": "sent-einstein-imagination-3",
+      "english": "Einstein answered, \"Imagination is more important than knowledge.\"",
+      "japanese": "アインシュタインは「想像力は知識よりも大切だ」と答えました。",
+      "additionalInfoEn": "He added that knowledge is limited, while imagination can reach the whole world.",
+      "additionalInfoJa": "彼は、知識には限りがあるが、想像力は世界全体にまで及ぶと付け加えました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "answered",
+          "pos": "動詞",
+          "meaningJa": "答えた"
+        },
+        {
+          "word": "Imagination",
+          "pos": "名詞",
+          "meaningJa": "想像力"
+        },
+        {
+          "word": "knowledge",
+          "pos": "名詞",
+          "meaningJa": "知識"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "more important than ~",
+        "ja": "〜より大切だ"
+      },
+      "explanationJa": "「more + 形容詞 + than 〜」で「〜より…だ」。長い形容詞の比較級は「more」を使います。"
+    },
+    {
+      "id": "sent-einstein-imagination-4",
+      "english": "He often used thought experiments, picturing strange situations in his mind.",
+      "japanese": "彼はよく「思考実験」を使い、奇妙な状況を頭の中で思い描きました。",
+      "additionalInfoEn": "As a teenager, he imagined what it would be like to ride alongside a beam of light.",
+      "additionalInfoJa": "10代の頃、彼は光の速さで光と並んで走ったらどう見えるかを想像しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "experiments",
+          "pos": "名詞",
+          "meaningJa": "実験（複数形）"
+        },
+        {
+          "word": "picturing",
+          "pos": "動詞",
+          "meaningJa": "思い描くこと"
+        },
+        {
+          "word": "situations",
+          "pos": "名詞",
+          "meaningJa": "状況（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in his mind",
+        "ja": "頭の中で"
+      },
+      "explanationJa": "「picture」は名詞の「絵」だけでなく、動詞で「思い描く」という意味もあります。"
+    },
+    {
+      "id": "sent-einstein-imagination-5",
+      "english": "Surprisingly, in 1952 he was offered the job of president of Israel.",
+      "japanese": "意外なことに、1952年に彼はイスラエルの大統領職を打診されました。",
+      "additionalInfoEn": "He politely declined, saying he lacked the experience to deal with people properly.",
+      "additionalInfoJa": "彼は、人と適切に接する経験が足りないと言って丁寧に断りました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "意外なことに"
+        },
+        {
+          "word": "offered",
+          "pos": "動詞",
+          "meaningJa": "申し出られた"
+        },
+        {
+          "word": "president",
+          "pos": "名詞",
+          "meaningJa": "大統領"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was offered the job",
+        "ja": "その職を打診された"
+      },
+      "explanationJa": "「be offered + もの」で「〜を提供される、申し出られる」。仕事の話でよく使います。"
+    }
+  ]
+}

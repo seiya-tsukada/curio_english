@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-your-name-tokyo-wish",
+  "categoryId": "anime",
+  "titleEn": "Your Name and a Girl's Wish for Tokyo",
+  "titleJa": "「君の名は。」三葉の叫びと東京へのあこがれ",
+  "subtitleJa": "「来世は東京のイケメン男子に！」から始まる、入れ替わりの物語。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-02",
+  "sentences": [
+    {
+      "id": "sent-anime-your-name-tokyo-wish-1",
+      "english": "Your Name is a 2016 anime film by director Makoto Shinkai.",
+      "japanese": "「君の名は。」は、新海誠監督による2016年のアニメ映画です。",
+      "additionalInfoEn": "In Japanese, the title \"Kimi no Na wa.\" ends with a period, which is unusual for a title.",
+      "additionalInfoJa": "日本語のタイトル「君の名は。」は句点で終わっていて、タイトルとしてはめずらしい形です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "film",
+          "pos": "名詞",
+          "meaningJa": "映画"
+        },
+        {
+          "word": "director",
+          "pos": "名詞",
+          "meaningJa": "監督"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a film by ~",
+        "ja": "〜による（〜監督の）映画"
+      },
+      "explanationJa": "「a film by + 人」で「〜が作った映画」。本なら「a book by 〜」と言えます。"
+    },
+    {
+      "id": "sent-anime-your-name-tokyo-wish-2",
+      "english": "Mitsuha, a high school girl, lives in a small, quiet town in the mountains.",
+      "japanese": "女子高校生の三葉は、山あいの小さく静かな町に住んでいます。",
+      "additionalInfoEn": "Her town, Itomori, is fictional, but it was inspired by real places in Gifu.",
+      "additionalInfoJa": "糸守町は架空の町ですが、岐阜県の実在の場所がモデルになっています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "quiet",
+          "pos": "形容詞",
+          "meaningJa": "静かな"
+        },
+        {
+          "word": "town",
+          "pos": "名詞",
+          "meaningJa": "町"
+        },
+        {
+          "word": "mountains",
+          "pos": "名詞",
+          "meaningJa": "山々"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in the mountains",
+        "ja": "山あいに"
+      },
+      "explanationJa": "「in the mountains」と複数形にすると「山の中、山間部で」という意味になります。"
+    },
+    {
+      "id": "sent-anime-your-name-tokyo-wish-3",
+      "english": "Tired of country life, she shouts, \"Make me a handsome Tokyo boy in my next life!\"",
+      "japanese": "田舎の暮らしにうんざりした彼女は、「来世は東京のイケメン男子にしてくださーい！」と叫びます。",
+      "additionalInfoEn": "This is the meaning of her Japanese line, \"Raise wa Tokyo no ikemen danshi ni shite kudasaai!\"",
+      "additionalInfoJa": "これは日本語のセリフ「来世は東京のイケメン男子にしてくださーい！」の意味を英語にしたものです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "Tired",
+          "pos": "形容詞",
+          "meaningJa": "うんざりした、あきた"
+        },
+        {
+          "word": "shouts",
+          "pos": "動詞",
+          "meaningJa": "叫ぶ"
+        },
+        {
+          "word": "handsome",
+          "pos": "形容詞",
+          "meaningJa": "かっこいい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Tired of ~,",
+        "ja": "〜にうんざりして"
+      },
+      "explanationJa": "「be tired of 〜」は「〜にうんざりしている」。文頭で「Tired of 〜,」と使うと理由を表せます。"
+    },
+    {
+      "id": "sent-anime-your-name-tokyo-wish-4",
+      "english": "Soon, she starts waking up in the body of a Tokyo boy named Taki.",
+      "japanese": "やがて彼女は、瀧という東京の男子高校生の体で目覚めるようになります。",
+      "additionalInfoEn": "The two swap bodies again and again and leave notes for each other.",
+      "additionalInfoJa": "2人は何度も体が入れ替わり、お互いにメモを残し合います。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "waking up",
+          "pos": "句動詞",
+          "meaningJa": "目を覚ますこと"
+        },
+        {
+          "word": "body",
+          "pos": "名詞",
+          "meaningJa": "体"
+        },
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "〜という名前の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "start -ing",
+        "ja": "〜し始める"
+      },
+      "explanationJa": "「start + -ing」で「〜し始める」。「start to + 動詞」とほぼ同じ意味です。"
+    },
+    {
+      "id": "sent-anime-your-name-tokyo-wish-5",
+      "english": "The film became a huge hit, and fans still visit its real-life locations.",
+      "japanese": "この映画は大ヒットし、ファンは今でも実在のモデル地を訪れています。",
+      "additionalInfoEn": "It earned more than 25 billion yen in Japan and was shown in many countries.",
+      "additionalInfoJa": "日本で250億円以上の興行収入をあげ、多くの国で上映されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "huge",
+          "pos": "形容詞",
+          "meaningJa": "巨大な、ものすごい"
+        },
+        {
+          "word": "hit",
+          "pos": "名詞",
+          "meaningJa": "ヒット作"
+        },
+        {
+          "word": "locations",
+          "pos": "名詞",
+          "meaningJa": "場所、ロケ地"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a huge hit",
+        "ja": "大ヒット"
+      },
+      "explanationJa": "「huge」は「とても大きい」。「a huge hit」で「大ヒット」という定番の組み合わせです。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-curveball-magnus-effect",
+  "categoryId": "sports",
+  "titleEn": "The Science of the Curveball",
+  "titleJa": "カーブはなぜ曲がる？ 変化球の科学",
+  "subtitleJa": "回転と空気が生む力、そして目のトリック。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-08-09",
+  "sentences": [
+    {
+      "id": "sent-curveball-magnus-effect-1",
+      "english": "For decades, some people argued that a curveball's curve was only an optical illusion.",
+      "japanese": "何十年ものあいだ、カーブの曲がりは目の錯覚にすぎないと主張する人もいました。",
+      "additionalInfoEn": "Later, high-speed cameras and careful experiments showed that the ball truly moves sideways.",
+      "additionalInfoJa": "のちに、高速カメラや綿密な実験によって、ボールが本当に横へ動いていることが示されました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "decades",
+          "pos": "名詞",
+          "meaningJa": "数十年"
+        },
+        {
+          "word": "argued",
+          "pos": "動詞",
+          "meaningJa": "主張した"
+        },
+        {
+          "word": "illusion",
+          "pos": "名詞",
+          "meaningJa": "錯覚"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "For decades",
+        "ja": "何十年ものあいだ"
+      },
+      "explanationJa": "「decade」は「10年」。「for decades」で「何十年も」という長い期間を表します。"
+    },
+    {
+      "id": "sent-curveball-magnus-effect-2",
+      "english": "Physics shows the ball really does bend, thanks to something called the Magnus effect.",
+      "japanese": "物理学によると、ボールは本当に曲がっていて、それは「マグヌス効果」と呼ばれるもののおかげです。",
+      "additionalInfoEn": "The same effect makes spinning soccer balls and tennis balls curve through the air.",
+      "additionalInfoJa": "同じ効果で、回転するサッカーボールやテニスボールも空中でカーブします。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Physics",
+          "pos": "名詞",
+          "meaningJa": "物理学"
+        },
+        {
+          "word": "bend",
+          "pos": "動詞",
+          "meaningJa": "曲がる"
+        },
+        {
+          "word": "effect",
+          "pos": "名詞",
+          "meaningJa": "効果"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "really does bend",
+        "ja": "本当に曲がる"
+      },
+      "explanationJa": "「does + 動詞の原形」で「本当に〜する」と強調できます。疑いを打ち消すときに便利です。"
+    },
+    {
+      "id": "sent-curveball-magnus-effect-3",
+      "english": "When a ball spins, it pushes the air around it toward one side.",
+      "japanese": "ボールが回転すると、周りの空気を一方の側へ押しやります。",
+      "additionalInfoEn": "In return, the air pushes the ball the opposite way, so its path curves.",
+      "additionalInfoJa": "その反作用で空気がボールを反対方向へ押すので、ボールの軌道が曲がるのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "spins",
+          "pos": "動詞",
+          "meaningJa": "回転する"
+        },
+        {
+          "word": "pushes",
+          "pos": "動詞",
+          "meaningJa": "押す"
+        },
+        {
+          "word": "toward",
+          "pos": "前置詞",
+          "meaningJa": "〜の方へ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "toward one side",
+        "ja": "一方の側へ"
+      },
+      "explanationJa": "「In return」は「お返しに・その代わりに」。原因と反応の関係を説明するときにも使えます。"
+    },
+    {
+      "id": "sent-curveball-magnus-effect-4",
+      "english": "The raised seams on a baseball help the ball grab the air more effectively.",
+      "japanese": "野球ボールの盛り上がった縫い目は、ボールがより効果的に空気をとらえる助けになります。",
+      "additionalInfoEn": "A regulation baseball is held together by 108 double stitches.",
+      "additionalInfoJa": "公式の野球ボールは、108の縫い目で縫い合わされています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "raised",
+          "pos": "形容詞",
+          "meaningJa": "盛り上がった"
+        },
+        {
+          "word": "seams",
+          "pos": "名詞",
+          "meaningJa": "縫い目"
+        },
+        {
+          "word": "effectively",
+          "pos": "副詞",
+          "meaningJa": "効果的に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "help the ball grab",
+        "ja": "ボールがつかむのを助ける"
+      },
+      "explanationJa": "「raise」は「上げる」。過去分詞「raised」は「盛り上がった・浮き出た」という形容詞にもなります。"
+    },
+    {
+      "id": "sent-curveball-magnus-effect-5",
+      "english": "Interestingly, the sudden \"break\" that batters see may partly be a trick of the eyes.",
+      "japanese": "おもしろいことに、打者が感じる急激な「曲がり」は、一部は目のトリックかもしれません。",
+      "additionalInfoEn": "Researchers suggest that switching between central and side vision makes a smooth curve look sudden.",
+      "additionalInfoJa": "研究者によれば、視野の中心と端を切り替えることで、なめらかなカーブが急に曲がったように見えるそうです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "sudden",
+          "pos": "形容詞",
+          "meaningJa": "突然の、急な"
+        },
+        {
+          "word": "batters",
+          "pos": "名詞",
+          "meaningJa": "打者"
+        },
+        {
+          "word": "trick",
+          "pos": "名詞",
+          "meaningJa": "トリック、錯覚"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a trick of the eyes",
+        "ja": "目の錯覚"
+      },
+      "explanationJa": "「may partly be 〜」は「一部は〜かもしれない」。断定を避けて控えめに伝える言い方です。"
+    }
+  ]
+}

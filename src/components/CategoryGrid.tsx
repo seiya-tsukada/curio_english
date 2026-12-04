@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight, Search } from 'lucide-react';
 import { CategoryId } from '../types/curio';
-import { CATEGORIES, CATEGORY_MAP, getTopicsByCategory, TOPICS } from '../data';
+import { ALL_SENTENCES, CATEGORIES, CATEGORY_MAP, getTopicsByCategory, TOPICS } from '../data';
 import { getDifficultyLabel } from '../utils/storage';
 import { CategoryImage } from './CategoryImage';
 
@@ -152,7 +152,7 @@ export function CategoryGrid({ onOpenTopic }: CategoryGridProps) {
             Topics · カテゴリーから探す
           </h1>
           <p className="text-sm text-slate-600 mt-1">
-            6つのジャンル・30の知的好奇心ストーリー（全150文）を収録しています。
+            {CATEGORIES.length}のジャンル・{TOPICS.length}本の知的好奇心ストーリー（全{ALL_SENTENCES.length}文）を収録しています。
           </p>
         </div>
 

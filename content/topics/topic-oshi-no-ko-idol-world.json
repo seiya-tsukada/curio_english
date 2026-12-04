@@ -1,0 +1,167 @@
+{
+  "id": "topic-oshi-no-ko-idol-world",
+  "categoryId": "manga",
+  "titleEn": "Oshi no Ko: Behind the Shine of the Idol World",
+  "titleJa": "【推しの子】、芸能界のキラキラの裏側",
+  "subtitleJa": "「推し」という言葉をタイトルにした、アイドルと芸能界の物語。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-04",
+  "sentences": [
+    {
+      "id": "sent-oshi-no-ko-idol-world-1",
+      "english": "Oshi no Ko is a manga about the bright and dark sides of show business.",
+      "japanese": "【推しの子】は、芸能界の光と影を描いた漫画です。",
+      "additionalInfoEn": "It ran in Weekly Young Jump from 2020 to 2024.",
+      "additionalInfoJa": "2020年から2024年まで「週刊ヤングジャンプ」で連載されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "bright",
+          "pos": "形容詞",
+          "meaningJa": "明るい、輝かしい"
+        },
+        {
+          "word": "sides",
+          "pos": "名詞",
+          "meaningJa": "側面"
+        },
+        {
+          "word": "show business",
+          "pos": "名詞",
+          "meaningJa": "芸能界"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the bright and dark sides",
+        "ja": "光と影の両面"
+      },
+      "explanationJa": "「show business」は芸能界のこと。くだけて showbiz と言うこともあります。"
+    },
+    {
+      "id": "sent-oshi-no-ko-idol-world-2",
+      "english": "The story is by Aka Akasaka, and the art is by Mengo Yokoyari.",
+      "japanese": "原作は赤坂アカさん、作画は横槍メンゴさんです。",
+      "additionalInfoEn": "Akasaka is also famous for the romantic comedy Kaguya-sama: Love Is War.",
+      "additionalInfoJa": "赤坂さんはラブコメ『かぐや様は告らせたい』の作者としても有名です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "story",
+          "pos": "名詞",
+          "meaningJa": "物語、原作"
+        },
+        {
+          "word": "art",
+          "pos": "名詞",
+          "meaningJa": "絵、作画"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "The story is by ~",
+        "ja": "原作は〜による"
+      },
+      "explanationJa": "漫画の「原作」は story、「作画」は art と言うと、英語でもすっきり伝わります。"
+    },
+    {
+      "id": "sent-oshi-no-ko-idol-world-3",
+      "english": "In Japanese, \"oshi\" means the idol or star you support the most.",
+      "japanese": "日本語で「推し」とは、一番応援しているアイドルやスターのことです。",
+      "additionalInfoEn": "So the title means something like \"My Favorite Idol's Child.\"",
+      "additionalInfoJa": "つまり、タイトルは「私の推しの子ども」のような意味になります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "means",
+          "pos": "動詞",
+          "meaningJa": "意味する"
+        },
+        {
+          "word": "support",
+          "pos": "動詞",
+          "meaningJa": "応援する"
+        },
+        {
+          "word": "most",
+          "pos": "副詞",
+          "meaningJa": "最も"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the ~ you support the most",
+        "ja": "一番応援している〜"
+      },
+      "explanationJa": "「the + 名詞 + 主語 + 動詞」で「（主語が）〜する名詞」。関係代名詞が省略された形です。"
+    },
+    {
+      "id": "sent-oshi-no-ko-idol-world-4",
+      "english": "Early on, a doctor who adores a teen idol is reborn as her child.",
+      "japanese": "物語の序盤で、10代のアイドルを熱愛する医師が、彼女の子どもとして生まれ変わります。",
+      "additionalInfoEn": "This surprising setup leads into a story about fame, acting, and the internet.",
+      "additionalInfoJa": "この意外な設定から、名声や演技、ネット社会を描く物語へとつながっていきます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Early on",
+          "pos": "副詞句",
+          "meaningJa": "早い段階で"
+        },
+        {
+          "word": "adores",
+          "pos": "動詞",
+          "meaningJa": "熱愛する、大好きだ"
+        },
+        {
+          "word": "reborn",
+          "pos": "形容詞",
+          "meaningJa": "生まれ変わった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be reborn as ~",
+        "ja": "〜として生まれ変わる"
+      },
+      "explanationJa": "「adore」は like や love よりも強く、「心から大好き・崇拝する」という気持ちを表します。"
+    },
+    {
+      "id": "sent-oshi-no-ko-idol-world-5",
+      "english": "The anime's opening song, \"Idol\" by YOASOBI, became a worldwide hit in 2023.",
+      "japanese": "アニメのオープニング曲、YOASOBIの「アイドル」は、2023年に世界的なヒットになりました。",
+      "additionalInfoEn": "It became the first Japanese-language song to top Billboard's Global Excl. US chart.",
+      "additionalInfoJa": "日本語の曲として初めて、ビルボードの「Global Excl. US」チャートで1位になりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "opening",
+          "pos": "形容詞",
+          "meaningJa": "冒頭の、オープニングの"
+        },
+        {
+          "word": "song",
+          "pos": "名詞",
+          "meaningJa": "歌、曲"
+        },
+        {
+          "word": "worldwide",
+          "pos": "形容詞",
+          "meaningJa": "世界的な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a worldwide hit",
+        "ja": "世界的なヒット"
+      },
+      "explanationJa": "「worldwide」は「世界中の・世界的な」。world-famous（世界的に有名な）も一緒に覚えましょう。"
+    }
+  ]
+}

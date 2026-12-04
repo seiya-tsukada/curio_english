@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-solo-leveling-korea",
+  "categoryId": "anime",
+  "titleEn": "Solo Leveling: A Korean Story Turned Global Anime Hit",
+  "titleJa": "「俺だけレベルアップな件」韓国発の物語が日本のアニメで世界へ",
+  "subtitleJa": "ウェブトゥーンからアニメへ、国境を越えたヒットの仕組み。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-09-17",
+  "sentences": [
+    {
+      "id": "sent-anime-solo-leveling-korea-1",
+      "english": "Solo Leveling began as a South Korean web novel before becoming a hugely popular webtoon.",
+      "japanese": "「俺だけレベルアップな件」は韓国のウェブ小説として始まり、その後大人気のウェブトゥーンになりました。",
+      "additionalInfoEn": "Webtoons are digital comics designed to be read by scrolling down on a smartphone.",
+      "additionalInfoJa": "ウェブトゥーンとは、スマートフォンで下にスクロールしながら読むように作られたデジタルマンガです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "hugely",
+          "pos": "副詞",
+          "meaningJa": "非常に"
+        },
+        {
+          "word": "webtoon",
+          "pos": "名詞",
+          "meaningJa": "ウェブトゥーン（縦読みマンガ）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began as ~",
+        "ja": "〜として始まった"
+      },
+      "explanationJa": "「begin as 〜」で「〜として始まる」。物事の出発点を説明するときに便利です。"
+    },
+    {
+      "id": "sent-anime-solo-leveling-korea-2",
+      "english": "In January 2024, the Japanese studio A-1 Pictures turned it into an anime.",
+      "japanese": "2024年1月、日本のスタジオA-1 Picturesがこの作品をアニメ化しました。",
+      "additionalInfoEn": "The project brought together a Korean story, Japanese animators, and fans worldwide.",
+      "additionalInfoJa": "このプロジェクトは、韓国の物語、日本のアニメーター、そして世界中のファンを結びつけました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "studio",
+          "pos": "名詞",
+          "meaningJa": "スタジオ"
+        },
+        {
+          "word": "turned",
+          "pos": "動詞",
+          "meaningJa": "変えた"
+        },
+        {
+          "word": "Japanese",
+          "pos": "形容詞",
+          "meaningJa": "日本の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "turn A into B",
+        "ja": "AをBに変える"
+      },
+      "explanationJa": "「turn A into B」で「AをBに変える」。「アニメ化する」は turn it into an anime と言えます。"
+    },
+    {
+      "id": "sent-anime-solo-leveling-korea-3",
+      "english": "Its hero, Sung Jinwoo, starts as the weakest hunter but gains the power to level up.",
+      "japanese": "主人公のソン・ジヌは最弱のハンターとして始まりますが、レベルアップする力を手に入れます。",
+      "additionalInfoEn": "The idea comes from video games, where characters grow stronger by gaining experience.",
+      "additionalInfoJa": "このアイデアは、経験を積むことでキャラクターが強くなるビデオゲームから来ています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "weakest",
+          "pos": "形容詞",
+          "meaningJa": "最も弱い"
+        },
+        {
+          "word": "gains",
+          "pos": "動詞",
+          "meaningJa": "得る"
+        },
+        {
+          "word": "level up",
+          "pos": "句動詞",
+          "meaningJa": "レベルアップする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "gain the power to ~",
+        "ja": "〜する力を得る"
+      },
+      "explanationJa": "「gain」は「（努力や経験で）得る、増やす」。「gain weight（体重が増える）」もよく使います。"
+    },
+    {
+      "id": "sent-anime-solo-leveling-korea-4",
+      "english": "The intense soundtrack was composed by Hiroyuki Sawano, known for his powerful battle music.",
+      "japanese": "迫力のあるサウンドトラックは、力強いバトル音楽で知られる澤野弘之さんが作曲しました。",
+      "additionalInfoEn": "Sawano also scored Attack on Titan, so many fans quickly recognized his dramatic style.",
+      "additionalInfoJa": "澤野さんは「進撃の巨人」の音楽も手がけているので、多くのファンがすぐにそのドラマチックな作風に気づきました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "intense",
+          "pos": "形容詞",
+          "meaningJa": "激しい、強烈な"
+        },
+        {
+          "word": "soundtrack",
+          "pos": "名詞",
+          "meaningJa": "サウンドトラック"
+        },
+        {
+          "word": "composed",
+          "pos": "動詞",
+          "meaningJa": "作曲された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "known for ~",
+        "ja": "〜で知られる"
+      },
+      "explanationJa": "「intense」は「強烈な、激しい」。音楽、トレーニング、感情など幅広く使えます。"
+    },
+    {
+      "id": "sent-anime-solo-leveling-korea-5",
+      "english": "In 2025, it was named Anime of the Year at the Crunchyroll Anime Awards.",
+      "japanese": "2025年、この作品はクランチロール・アニメアワードで「アニメ・オブ・ザ・イヤー」に選ばれました。",
+      "additionalInfoEn": "Its second season, subtitled \"Arise from the Shadow,\" had aired earlier that year.",
+      "additionalInfoJa": "その年の初めには、「-Arise from the Shadow-」という副題がついた第2期が放送されていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "〜に選ばれた"
+        },
+        {
+          "word": "Year",
+          "pos": "名詞",
+          "meaningJa": "年"
+        },
+        {
+          "word": "Awards",
+          "pos": "名詞",
+          "meaningJa": "賞、アワード"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was named ~",
+        "ja": "〜に選ばれた"
+      },
+      "explanationJa": "「be named + 称号」で「〜に選ばれる」。name は「名付ける」のほか「指名する」の意味もあります。"
+    }
+  ]
+}

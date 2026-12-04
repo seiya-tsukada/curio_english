@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-laputa-balse-spell",
+  "categoryId": "anime",
+  "titleEn": "Castle in the Sky and the Magic Word \"Balse\"",
+  "titleJa": "「天空の城ラピュタ」と滅びの呪文「バルス」",
+  "subtitleJa": "たった3文字の呪文が、テレビ放送のたびに日本中をざわつかせる理由。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-29",
+  "sentences": [
+    {
+      "id": "sent-anime-laputa-balse-spell-1",
+      "english": "Castle in the Sky came out in 1986 as the first Studio Ghibli film.",
+      "japanese": "「天空の城ラピュタ」は1986年、スタジオジブリ最初の作品として公開されました。",
+      "additionalInfoEn": "Studio Ghibli was founded in 1985, and Hayao Miyazaki wrote and directed the film.",
+      "additionalInfoJa": "スタジオジブリは1985年に設立され、宮崎駿がこの映画の原作・脚本・監督を務めました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "came out",
+          "pos": "句動詞",
+          "meaningJa": "公開された、世に出た"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "film",
+          "pos": "名詞",
+          "meaningJa": "映画"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "came out in 1986",
+        "ja": "1986年に公開された"
+      },
+      "explanationJa": "「come out」は映画・本・商品などが「世に出る、公開される」という意味でよく使われます。"
+    },
+    {
+      "id": "sent-anime-laputa-balse-spell-2",
+      "english": "In the story, a girl named Sheeta and a boy named Pazu search for a floating castle.",
+      "japanese": "物語では、シータという少女とパズーという少年が、空に浮かぶ城を探します。",
+      "additionalInfoEn": "The name of the flying island, Laputa, comes from Jonathan Swift's book Gulliver's Travels.",
+      "additionalInfoJa": "空飛ぶ島「ラピュタ」という名前は、ジョナサン・スウィフトの『ガリヴァー旅行記』に由来します。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "〜という名前の"
+        },
+        {
+          "word": "search",
+          "pos": "動詞",
+          "meaningJa": "探す"
+        },
+        {
+          "word": "floating",
+          "pos": "形容詞",
+          "meaningJa": "浮かんでいる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a girl named Sheeta",
+        "ja": "シータという名前の少女"
+      },
+      "explanationJa": "「名詞 + named 〜」で「〜という名前の…」と、人や物の名前をかんたんに紹介できます。"
+    },
+    {
+      "id": "sent-anime-laputa-balse-spell-3",
+      "english": "Near the end, the two heroes say a short magic word together: \"Balse!\"",
+      "japanese": "物語の終盤、2人は短い呪文を一緒に唱えます。「バルス！」",
+      "additionalInfoEn": "In the film, this word is known as the spell of destruction.",
+      "additionalInfoJa": "作中で、この言葉は「滅びの呪文」として知られています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "heroes",
+          "pos": "名詞",
+          "meaningJa": "主人公たち（heroの複数形）"
+        },
+        {
+          "word": "magic",
+          "pos": "形容詞",
+          "meaningJa": "魔法の"
+        },
+        {
+          "word": "together",
+          "pos": "副詞",
+          "meaningJa": "一緒に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "say ~ together",
+        "ja": "一緒に〜と言う"
+      },
+      "explanationJa": "「together」は文の最後に置くだけで「みんなで一緒に」という意味を足せる便利な副詞です。"
+    },
+    {
+      "id": "sent-anime-laputa-balse-spell-4",
+      "english": "When the film airs on Japanese TV, fans post \"Balse\" online at that exact moment.",
+      "japanese": "この映画が日本のテレビで放送されると、ファンはまさにその瞬間に「バルス」とネットに投稿します。",
+      "additionalInfoEn": "In 2013, this created a Twitter record of 143,199 posts in a single second.",
+      "additionalInfoJa": "2013年には、1秒間に14万3199件の投稿という、当時のTwitterの記録を生みました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "airs",
+          "pos": "動詞",
+          "meaningJa": "放送される"
+        },
+        {
+          "word": "post",
+          "pos": "動詞",
+          "meaningJa": "投稿する"
+        },
+        {
+          "word": "exact",
+          "pos": "形容詞",
+          "meaningJa": "まさにその、正確な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at that exact moment",
+        "ja": "まさにその瞬間に"
+      },
+      "explanationJa": "「air」は名詞の「空気」のほか、動詞で「（番組が）放送される」という意味もあります。"
+    },
+    {
+      "id": "sent-anime-laputa-balse-spell-5",
+      "english": "Fans call this fun tradition the \"Balse festival,\" and it still happens today.",
+      "japanese": "ファンはこの楽しい恒例行事を「バルス祭り」と呼んでいて、今でも続いています。",
+      "additionalInfoEn": "Castle in the Sky is shown on TV again and again, so new fans keep joining in.",
+      "additionalInfoJa": "「天空の城ラピュタ」は何度もテレビで放送されるので、新しいファンも次々と参加しています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "call",
+          "pos": "動詞",
+          "meaningJa": "〜を…と呼ぶ"
+        },
+        {
+          "word": "tradition",
+          "pos": "名詞",
+          "meaningJa": "伝統、恒例行事"
+        },
+        {
+          "word": "still",
+          "pos": "副詞",
+          "meaningJa": "今でも"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "it still happens today",
+        "ja": "今でも起きている"
+      },
+      "explanationJa": "「call A B」で「AをBと呼ぶ」という意味になります。Aの後ろに呼び名を置くのがポイントです。"
+    }
+  ]
+}

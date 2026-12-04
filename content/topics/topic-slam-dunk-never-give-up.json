@@ -1,0 +1,167 @@
+{
+  "id": "topic-slam-dunk-never-give-up",
+  "categoryId": "manga",
+  "titleEn": "Slam Dunk: \"If You Give Up, the Game Is Over\"",
+  "titleJa": "スラムダンク「あきらめたらそこで試合終了だよ」",
+  "subtitleJa": "バスケ漫画の名作に残る、安西先生のやさしくて強い一言。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-15",
+  "sentences": [
+    {
+      "id": "sent-slam-dunk-never-give-up-1",
+      "english": "Slam Dunk is a basketball manga by Takehiko Inoue from the 1990s.",
+      "japanese": "『SLAM DUNK』は、1990年代に井上雄彦さんが描いたバスケットボール漫画です。",
+      "additionalInfoEn": "It ran in Weekly Shonen Jump from 1990 to 1996.",
+      "additionalInfoJa": "1990年から1996年まで「週刊少年ジャンプ」で連載されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "basketball",
+          "pos": "名詞",
+          "meaningJa": "バスケットボール"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "from",
+          "pos": "前置詞",
+          "meaningJa": "〜から、〜の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "from the 1990s",
+        "ja": "1990年代の"
+      },
+      "explanationJa": "「from the 1990s」は「1990年代の」という意味で、作品や物の時代を言うときに便利です。"
+    },
+    {
+      "id": "sent-slam-dunk-never-give-up-2",
+      "english": "Its most famous line comes from Coach Anzai, a calm and gentle old man.",
+      "japanese": "この作品で最も有名なセリフは、穏やかでやさしいおじいさん、安西先生の言葉です。",
+      "additionalInfoEn": "Players love him, and his soft \"ho ho ho\" laugh is well known among fans.",
+      "additionalInfoJa": "選手たちに慕われていて、「ほっほっほ」という柔らかい笑い方もファンにはおなじみです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "line",
+          "pos": "名詞",
+          "meaningJa": "（劇や漫画の）セリフ"
+        },
+        {
+          "word": "gentle",
+          "pos": "形容詞",
+          "meaningJa": "やさしい、穏やかな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from",
+        "ja": "〜から来ている、〜の言葉だ"
+      },
+      "explanationJa": "「line」は「線」だけでなく、映画や漫画の「セリフ」という意味でもよく使われます。"
+    },
+    {
+      "id": "sent-slam-dunk-never-give-up-3",
+      "english": "He tells a tired young player, \"If you give up, the game is over.\"",
+      "japanese": "彼は疲れ切った若い選手に「あきらめたらそこで試合終了だよ」と声をかけます。",
+      "additionalInfoEn": "In the original Japanese, the line is 「あきらめたらそこで試合終了だよ」.",
+      "additionalInfoJa": "原作の日本語では「あきらめたらそこで試合終了だよ」というセリフです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "tired",
+          "pos": "形容詞",
+          "meaningJa": "疲れた"
+        },
+        {
+          "word": "give up",
+          "pos": "句動詞",
+          "meaningJa": "あきらめる"
+        },
+        {
+          "word": "over",
+          "pos": "形容詞",
+          "meaningJa": "終わって"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "If you give up",
+        "ja": "もしあきらめたら"
+      },
+      "explanationJa": "「be over」は「終わっている」という意味。The game is over. で「試合終了」です。"
+    },
+    {
+      "id": "sent-slam-dunk-never-give-up-4",
+      "english": "The player is Mitsui, who is losing a junior high school game.",
+      "japanese": "その選手は、中学校の試合で負けそうになっている三井です。",
+      "additionalInfoEn": "Mitsui never forgets these words, and later he joins Anzai's high school team.",
+      "additionalInfoJa": "三井はこの言葉を忘れず、のちに安西先生が率いる高校のチームに入ります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "losing",
+          "pos": "動詞",
+          "meaningJa": "負けている"
+        },
+        {
+          "word": "junior high school",
+          "pos": "名詞",
+          "meaningJa": "中学校"
+        },
+        {
+          "word": "game",
+          "pos": "名詞",
+          "meaningJa": "試合"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "junior high school",
+        "ja": "中学校"
+      },
+      "explanationJa": "「is losing」は現在進行形で「今まさに負けかけている」という場面の緊張感を伝えます。"
+    },
+    {
+      "id": "sent-slam-dunk-never-give-up-5",
+      "english": "Today, people in Japan use this line at work, at school, and in sports.",
+      "japanese": "今では日本の人々が、仕事や学校、スポーツの場面でこのセリフを使っています。",
+      "additionalInfoEn": "Inoue also started a scholarship that sends young Japanese players to schools in the United States.",
+      "additionalInfoJa": "井上さんは、日本の若い選手をアメリカの学校に送り出す奨学金も立ち上げました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Today",
+          "pos": "副詞",
+          "meaningJa": "今日では、現在では"
+        },
+        {
+          "word": "use",
+          "pos": "動詞",
+          "meaningJa": "使う"
+        },
+        {
+          "word": "work",
+          "pos": "名詞",
+          "meaningJa": "仕事、職場"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at work",
+        "ja": "職場で、仕事で"
+      },
+      "explanationJa": "「at work / at school」は「職場で／学校で」。場所を表す at の便利な使い方です。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-olympic-gold-medals",
+  "categoryId": "sports",
+  "titleEn": "Olympic Gold Medals Are Mostly Silver",
+  "titleJa": "オリンピックの金メダルは、ほぼ銀？",
+  "subtitleJa": "メダルの中身と、東京2020の驚きのリサイクル。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-28",
+  "sentences": [
+    {
+      "id": "sent-olympic-gold-medals-1",
+      "english": "Surprisingly, Olympic gold medals are not made mostly of gold.",
+      "japanese": "意外なことに、オリンピックの金メダルは、ほとんどが金でできているわけではありません。",
+      "additionalInfoEn": "A solid gold medal of that size would be extremely expensive.",
+      "additionalInfoJa": "あの大きさで純金のメダルを作ったら、とてつもなく高価になってしまいます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "意外なことに"
+        },
+        {
+          "word": "medals",
+          "pos": "名詞",
+          "meaningJa": "メダル"
+        },
+        {
+          "word": "mostly",
+          "pos": "副詞",
+          "meaningJa": "大部分は"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made mostly of",
+        "ja": "大部分が〜でできている"
+      },
+      "explanationJa": "「not mostly」は「大部分が〜というわけではない」。部分的な否定になります。"
+    },
+    {
+      "id": "sent-olympic-gold-medals-2",
+      "english": "The rules say they must be silver, covered with at least six grams of gold.",
+      "japanese": "規則では、金メダルは銀製で、少なくとも6グラムの金でおおわれていなければなりません。",
+      "additionalInfoEn": "The silver itself must be at least 92.5 percent pure.",
+      "additionalInfoJa": "その銀自体も、純度が92.5パーセント以上である必要があります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "rules",
+          "pos": "名詞",
+          "meaningJa": "規則、ルール"
+        },
+        {
+          "word": "covered",
+          "pos": "動詞",
+          "meaningJa": "おおわれた"
+        },
+        {
+          "word": "at least",
+          "pos": "副詞句",
+          "meaningJa": "少なくとも"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at least",
+        "ja": "少なくとも"
+      },
+      "explanationJa": "「at least + 数量」で「少なくとも〜」。反対は「at most（多くても）」です。"
+    },
+    {
+      "id": "sent-olympic-gold-medals-3",
+      "english": "The last Olympic medals made of solid gold were given out in 1912.",
+      "japanese": "純金で作られた最後のオリンピックメダルは、1912年に授与されました。",
+      "additionalInfoEn": "That was at the Stockholm Games in Sweden.",
+      "additionalInfoJa": "それはスウェーデンのストックホルム大会でのことでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "last",
+          "pos": "形容詞",
+          "meaningJa": "最後の"
+        },
+        {
+          "word": "solid",
+          "pos": "形容詞",
+          "meaningJa": "純粋な、中まで同じ素材の"
+        },
+        {
+          "word": "given out",
+          "pos": "句動詞",
+          "meaningJa": "配られた、授与された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "given out",
+        "ja": "配られた"
+      },
+      "explanationJa": "「solid gold」は「中まで全部金」。「solid」は「固体の・しっかりした」という意味でも使います。"
+    },
+    {
+      "id": "sent-olympic-gold-medals-4",
+      "english": "For Tokyo 2020, all the medals were made from recycled phones and electronics.",
+      "japanese": "東京2020では、すべてのメダルがリサイクルされた携帯電話や電子機器から作られました。",
+      "additionalInfoEn": "People all over Japan donated their old devices to the project.",
+      "additionalInfoJa": "日本中の人々が、このプロジェクトのために古い機器を寄付しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "recycled",
+          "pos": "形容詞",
+          "meaningJa": "リサイクルされた"
+        },
+        {
+          "word": "phones",
+          "pos": "名詞",
+          "meaningJa": "電話（複数形）"
+        },
+        {
+          "word": "electronics",
+          "pos": "名詞",
+          "meaningJa": "電子機器"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made from",
+        "ja": "〜から作られた"
+      },
+      "explanationJa": "「made from 〜」は、元の材料の形が変わっているときに使うのが基本です。"
+    },
+    {
+      "id": "sent-olympic-gold-medals-5",
+      "english": "Athletes often bite their medals, mostly because photographers ask them to.",
+      "japanese": "選手がよくメダルをかむのは、主にカメラマンにそう頼まれるからです。",
+      "additionalInfoEn": "Long ago, people bit gold coins to test them, since real gold is soft.",
+      "additionalInfoJa": "昔の人は、本物の金はやわらかいので、金貨をかんで本物か確かめていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Athletes",
+          "pos": "名詞",
+          "meaningJa": "選手、アスリート"
+        },
+        {
+          "word": "bite",
+          "pos": "動詞",
+          "meaningJa": "かむ"
+        },
+        {
+          "word": "photographers",
+          "pos": "名詞",
+          "meaningJa": "カメラマン、写真家"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "ask them to",
+        "ja": "彼らにそうするよう頼む"
+      },
+      "explanationJa": "「ask them to.」の後ろには「bite their medals」が省略されています。繰り返しを避ける自然な言い方です。"
+    }
+  ]
+}

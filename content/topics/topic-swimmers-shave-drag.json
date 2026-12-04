@@ -1,0 +1,167 @@
+{
+  "id": "topic-swimmers-shave-drag",
+  "categoryId": "sports",
+  "titleEn": "Why Swimmers Shave Before Big Races",
+  "titleJa": "競泳選手が大会前に体毛をそる理由",
+  "subtitleJa": "わずか0.01秒を争う世界の、意外な準備。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-26",
+  "sentences": [
+    {
+      "id": "sent-swimmers-shave-drag-1",
+      "english": "Before big races, many top swimmers shave the hair on their bodies.",
+      "japanese": "大きな大会の前、多くのトップ選手は体の毛をそります。",
+      "additionalInfoEn": "Some swimmers let their hair grow for weeks so the final shave feels special.",
+      "additionalInfoJa": "最後のひとそりを特別なものにするため、何週間も毛を伸ばしておく選手もいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "races",
+          "pos": "名詞",
+          "meaningJa": "レース"
+        },
+        {
+          "word": "swimmers",
+          "pos": "名詞",
+          "meaningJa": "水泳選手"
+        },
+        {
+          "word": "shave",
+          "pos": "動詞",
+          "meaningJa": "そる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Before big races",
+        "ja": "大きなレースの前に"
+      },
+      "explanationJa": "「shave」は「そる」。ひげそりは「shave」、カミソリは「razor」と言います。"
+    },
+    {
+      "id": "sent-swimmers-shave-drag-2",
+      "english": "Less hair means less drag, so swimmers slide through the water more easily.",
+      "japanese": "毛が少ないほど水の抵抗が減り、選手は水の中をより楽に進めます。",
+      "additionalInfoEn": "This matters, because races are often won by just hundredths of a second.",
+      "additionalInfoJa": "レースはわずか100分の1秒差で決まることも多いので、これが大切なのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Less",
+          "pos": "形容詞",
+          "meaningJa": "より少ない"
+        },
+        {
+          "word": "drag",
+          "pos": "名詞",
+          "meaningJa": "抵抗"
+        },
+        {
+          "word": "slide",
+          "pos": "動詞",
+          "meaningJa": "滑る"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Less A means less B",
+        "ja": "Aが少ないほどBも少ない"
+      },
+      "explanationJa": "「less」は数えられない名詞に使います。「less hair」「less water」のように使いましょう。"
+    },
+    {
+      "id": "sent-swimmers-shave-drag-3",
+      "english": "Studies have found that shaving can lower the energy needed to swim.",
+      "japanese": "研究では、体毛をそると泳ぐのに必要なエネルギーが減ることがわかっています。",
+      "additionalInfoEn": "Researchers measured lower drag in swimmers after they shaved.",
+      "additionalInfoJa": "研究者たちは、そったあとの選手で抵抗が小さくなったことを測定しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Studies",
+          "pos": "名詞",
+          "meaningJa": "研究"
+        },
+        {
+          "word": "lower",
+          "pos": "動詞",
+          "meaningJa": "下げる"
+        },
+        {
+          "word": "energy",
+          "pos": "名詞",
+          "meaningJa": "エネルギー"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Studies have found that",
+        "ja": "研究で〜とわかっている"
+      },
+      "explanationJa": "「lower」は形容詞「より低い」のほか、動詞で「下げる」という意味もあります。"
+    },
+    {
+      "id": "sent-swimmers-shave-drag-4",
+      "english": "Many swimmers also say the water simply feels different on smooth skin.",
+      "japanese": "多くの選手は、なめらかな肌だと水の感じ方がまるで違うとも言います。",
+      "additionalInfoEn": "That fresh feeling can give them a helpful mental boost.",
+      "additionalInfoJa": "その新鮮な感覚が、心の面でも良い後押しになるのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "simply",
+          "pos": "副詞",
+          "meaningJa": "とにかく、まさに"
+        },
+        {
+          "word": "feels",
+          "pos": "動詞",
+          "meaningJa": "感じられる"
+        },
+        {
+          "word": "smooth",
+          "pos": "形容詞",
+          "meaningJa": "なめらかな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "feels different",
+        "ja": "違って感じられる"
+      },
+      "explanationJa": "「feel + 形容詞」で「〜に感じる」。主語が「水」のように物でも使えます。"
+    },
+    {
+      "id": "sent-swimmers-shave-drag-5",
+      "english": "Caps and tight swimsuits help in the same way by making bodies smoother.",
+      "japanese": "キャップやぴったりした水着も、体をなめらかにすることで同じように役立ちます。",
+      "additionalInfoEn": "Some high-tech full-body suits were banned in 2010 for helping too much.",
+      "additionalInfoJa": "ハイテクな全身水着の一部は、効果がありすぎるとして2010年に禁止されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "tight",
+          "pos": "形容詞",
+          "meaningJa": "ぴったりした"
+        },
+        {
+          "word": "swimsuits",
+          "pos": "名詞",
+          "meaningJa": "水着"
+        },
+        {
+          "word": "smoother",
+          "pos": "形容詞",
+          "meaningJa": "よりなめらかな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in the same way",
+        "ja": "同じように"
+      },
+      "explanationJa": "「by + 〜ing」で「〜することによって」と手段を表せます。"
+    }
+  ]
+}

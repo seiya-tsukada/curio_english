@@ -1,0 +1,167 @@
+{
+  "id": "topic-soccer-ball-pentagons",
+  "categoryId": "sports",
+  "titleEn": "The Classic Soccer Ball Pattern",
+  "titleJa": "サッカーボールの白黒模様の理由",
+  "subtitleJa": "おなじみの五角形と六角形には、テレビとの深い関係がありました。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-04",
+  "sentences": [
+    {
+      "id": "sent-soccer-ball-pentagons-1",
+      "english": "The classic soccer ball has 12 black pentagons and 20 white hexagons.",
+      "japanese": "昔ながらのサッカーボールには、12枚の黒い五角形と20枚の白い六角形があります。",
+      "additionalInfoEn": "Together, these 32 panels make a shape very close to a perfect sphere.",
+      "additionalInfoJa": "この32枚のパネルを合わせると、完全な球にとても近い形になります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "classic",
+          "pos": "形容詞",
+          "meaningJa": "定番の、伝統的な"
+        },
+        {
+          "word": "pentagons",
+          "pos": "名詞",
+          "meaningJa": "五角形"
+        },
+        {
+          "word": "hexagons",
+          "pos": "名詞",
+          "meaningJa": "六角形"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "12 black pentagons",
+        "ja": "12枚の黒い五角形"
+      },
+      "explanationJa": "「penta-」は5、「hexa-」は6を表します。数を表す接頭辞を知ると単語が覚えやすくなります。"
+    },
+    {
+      "id": "sent-soccer-ball-pentagons-2",
+      "english": "This design became famous worldwide at the 1970 World Cup in Mexico.",
+      "japanese": "このデザインは、1970年のメキシコ・ワールドカップで世界的に有名になりました。",
+      "additionalInfoEn": "The official ball was called the Telstar, and it was made by Adidas.",
+      "additionalInfoJa": "その公式球は「テルスター」と呼ばれ、アディダスが作りました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "design",
+          "pos": "名詞",
+          "meaningJa": "デザイン"
+        },
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "worldwide",
+          "pos": "副詞",
+          "meaningJa": "世界中で"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became famous worldwide",
+        "ja": "世界中で有名になった"
+      },
+      "explanationJa": "「worldwide」は副詞「世界中で」としても、形容詞「世界的な」としても使えます。"
+    },
+    {
+      "id": "sent-soccer-ball-pentagons-3",
+      "english": "Black and white panels were easier to see on black-and-white TVs.",
+      "japanese": "白と黒のパネルは、白黒テレビでも見やすかったのです。",
+      "additionalInfoEn": "Back then, many families still watched matches on TVs without color.",
+      "additionalInfoJa": "当時、多くの家庭ではまだカラーではないテレビで試合を見ていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "panels",
+          "pos": "名詞",
+          "meaningJa": "パネル、面"
+        },
+        {
+          "word": "easier",
+          "pos": "形容詞",
+          "meaningJa": "より簡単な"
+        },
+        {
+          "word": "see",
+          "pos": "動詞",
+          "meaningJa": "見る"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "easier to see",
+        "ja": "より見やすい"
+      },
+      "explanationJa": "「easy to see（見やすい）」の比較級が「easier to see」。y を i に変えて -er をつけます。"
+    },
+    {
+      "id": "sent-soccer-ball-pentagons-4",
+      "english": "Modern balls use fewer panels, and many are glued instead of stitched.",
+      "japanese": "現代のボールはパネルの数が少なく、多くは縫うかわりに接着して作られています。",
+      "additionalInfoEn": "The Brazuca ball used at the 2014 World Cup had only six panels.",
+      "additionalInfoJa": "2014年ワールドカップで使われた「ブラズーカ」は、パネルがたった6枚でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "fewer",
+          "pos": "形容詞",
+          "meaningJa": "より少ない"
+        },
+        {
+          "word": "glued",
+          "pos": "動詞",
+          "meaningJa": "接着された"
+        },
+        {
+          "word": "stitched",
+          "pos": "動詞",
+          "meaningJa": "縫われた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "instead of",
+        "ja": "〜のかわりに"
+      },
+      "explanationJa": "「fewer」は数えられる名詞に、「less」は数えられない名詞に使うのが基本です。"
+    },
+    {
+      "id": "sent-soccer-ball-pentagons-5",
+      "english": "Still, the soccer ball emoji keeps the old black-and-white pattern.",
+      "japanese": "それでも、サッカーボールの絵文字は昔ながらの白黒模様のままです。",
+      "additionalInfoEn": "For many people, this pattern is simply what a soccer ball looks like.",
+      "additionalInfoJa": "多くの人にとって、この模様こそが「サッカーボールらしい見た目」なのです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Still",
+          "pos": "副詞",
+          "meaningJa": "それでも"
+        },
+        {
+          "word": "keeps",
+          "pos": "動詞",
+          "meaningJa": "保つ"
+        },
+        {
+          "word": "pattern",
+          "pos": "名詞",
+          "meaningJa": "模様、柄"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Still,",
+        "ja": "それでも、"
+      },
+      "explanationJa": "文頭の「Still,」は「それでもなお」と、前の内容と反対のことを言うときに使えます。"
+    }
+  ]
+}

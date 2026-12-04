@@ -1,0 +1,167 @@
+{
+  "id": "topic-chihayafuru-karuta-poem",
+  "categoryId": "manga",
+  "titleEn": "Chihayafuru: A Manga Named After an Old Poem",
+  "titleJa": "ちはやふる、千年前の和歌から生まれたタイトル",
+  "subtitleJa": "百人一首の一首から名づけられた、競技かるたの青春漫画。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-07",
+  "sentences": [
+    {
+      "id": "sent-chihayafuru-karuta-poem-1",
+      "english": "Chihayafuru is a manga about competitive karuta, a fast Japanese card game.",
+      "japanese": "『ちはやふる』は、スピード感あふれる日本のカードゲーム、競技かるたの漫画です。",
+      "additionalInfoEn": "It was drawn by Yuki Suetsugu and ran from 2007 to 2022.",
+      "additionalInfoJa": "末次由紀さんが描き、2007年から2022年まで連載されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "competitive",
+          "pos": "形容詞",
+          "meaningJa": "競技の"
+        },
+        {
+          "word": "card",
+          "pos": "名詞",
+          "meaningJa": "カード、札"
+        },
+        {
+          "word": "fast",
+          "pos": "形容詞",
+          "meaningJa": "速い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a card game",
+        "ja": "カードゲーム"
+      },
+      "explanationJa": "「competitive」は「競争の・競技としての」。competitive sports（競技スポーツ）のようにも使います。"
+    },
+    {
+      "id": "sent-chihayafuru-karuta-poem-2",
+      "english": "Players listen to a reader and race to touch the right card first.",
+      "japanese": "選手は読み手の声を聞き、正しい札に誰よりも早く触れようと競います。",
+      "additionalInfoEn": "Top players often move before the first sound of the poem is even finished.",
+      "additionalInfoJa": "トップ選手は、歌の最初の一音が読み終わる前に動き出すこともよくあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "listen",
+          "pos": "動詞",
+          "meaningJa": "聞く"
+        },
+        {
+          "word": "race",
+          "pos": "動詞",
+          "meaningJa": "競う"
+        },
+        {
+          "word": "touch",
+          "pos": "動詞",
+          "meaningJa": "触れる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "race to ~",
+        "ja": "〜しようと競う"
+      },
+      "explanationJa": "「race」は名詞の「レース」のほか、動詞で「競って〜する」という意味もあります。"
+    },
+    {
+      "id": "sent-chihayafuru-karuta-poem-3",
+      "english": "The cards use one hundred classic poems known as Hyakunin Isshu.",
+      "japanese": "札には、百人一首と呼ばれる100首の古典和歌が使われています。",
+      "additionalInfoEn": "The poems were collected about eight hundred years ago.",
+      "additionalInfoJa": "これらの和歌は、約800年前にまとめられました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "hundred",
+          "pos": "名詞",
+          "meaningJa": "百"
+        },
+        {
+          "word": "classic",
+          "pos": "形容詞",
+          "meaningJa": "古典の、名作の"
+        },
+        {
+          "word": "poems",
+          "pos": "名詞",
+          "meaningJa": "詩、和歌"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "known as ~",
+        "ja": "〜として知られる"
+      },
+      "explanationJa": "「known as ~」は「〜という名前で知られる」。別名や呼び名を紹介するのに便利です。"
+    },
+    {
+      "id": "sent-chihayafuru-karuta-poem-4",
+      "english": "The title comes from one poem that begins with the word 「ちはやぶる」.",
+      "japanese": "タイトルは、「ちはやぶる」という言葉で始まる一首から来ています。",
+      "additionalInfoEn": "Written by the poet Ariwara no Narihira, it describes red autumn leaves on a river.",
+      "additionalInfoJa": "歌人・在原業平が詠んだ歌で、川を染める赤い紅葉を描いています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "title",
+          "pos": "名詞",
+          "meaningJa": "題名、タイトル"
+        },
+        {
+          "word": "poem",
+          "pos": "名詞",
+          "meaningJa": "詩、和歌"
+        },
+        {
+          "word": "begins",
+          "pos": "動詞",
+          "meaningJa": "始まる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "begins with ~",
+        "ja": "〜で始まる"
+      },
+      "explanationJa": "「begin with ~」で「〜で始まる」。The word begins with A.（その単語はAで始まる）のように使います。"
+    },
+    {
+      "id": "sent-chihayafuru-karuta-poem-5",
+      "english": "The heroine, Chihaya, is named after this poem and treasures its card.",
+      "japanese": "ヒロインの千早はこの歌にちなんで名づけられ、その札を大切にしています。",
+      "additionalInfoEn": "After the manga and its movies became popular, more young people started playing karuta.",
+      "additionalInfoJa": "漫画や映画が人気になると、かるたを始める若者が増えました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "heroine",
+          "pos": "名詞",
+          "meaningJa": "ヒロイン、女性の主人公"
+        },
+        {
+          "word": "named after",
+          "pos": "句動詞",
+          "meaningJa": "〜にちなんで名づけられた"
+        },
+        {
+          "word": "treasures",
+          "pos": "動詞",
+          "meaningJa": "大切にする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is named after ~",
+        "ja": "〜にちなんで名づけられている"
+      },
+      "explanationJa": "「treasure」は名詞の「宝物」のほか、動詞で「大切にする」という意味もあります。"
+    }
+  ]
+}

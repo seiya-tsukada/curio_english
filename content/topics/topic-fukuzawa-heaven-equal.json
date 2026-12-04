@@ -1,0 +1,167 @@
+{
+  "id": "topic-fukuzawa-heaven-equal",
+  "categoryId": "famous-quotes",
+  "titleEn": "Fukuzawa Yukichi's Famous First Line",
+  "titleJa": "福沢諭吉「天は人の上に人を造らず」",
+  "subtitleJa": "誰もが知る一文の最後に隠された、意外な言葉。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-07",
+  "sentences": [
+    {
+      "id": "sent-fukuzawa-heaven-equal-1",
+      "english": "Fukuzawa Yukichi was a Japanese thinker who introduced Western ideas to Japan.",
+      "japanese": "福沢諭吉は、西洋の考え方を日本に紹介した日本の思想家です。",
+      "additionalInfoEn": "He traveled to the United States and Europe in the 1860s and later founded Keio.",
+      "additionalInfoJa": "彼は1860年代にアメリカやヨーロッパを訪れ、のちに慶應義塾を開きました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "thinker",
+          "pos": "名詞",
+          "meaningJa": "思想家"
+        },
+        {
+          "word": "introduced",
+          "pos": "動詞",
+          "meaningJa": "紹介した、伝えた"
+        },
+        {
+          "word": "Western",
+          "pos": "形容詞",
+          "meaningJa": "西洋の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "introduced A to B",
+        "ja": "AをBに紹介した"
+      },
+      "explanationJa": "「introduce A to B」で「AをBに紹介する、伝える」。人にも物事にも使えます。"
+    },
+    {
+      "id": "sent-fukuzawa-heaven-equal-2",
+      "english": "His 1872 book begins, \"Heaven does not create one person above another.\"",
+      "japanese": "彼の1872年の本は「天は人の上に人を造らず」という言葉で始まります。",
+      "additionalInfoEn": "The book is Gakumon no Susume, and the original line is 「天は人の上に人を造らず人の下に人を造らず」.",
+      "additionalInfoJa": "その本は『学問のすゝめ』で、原文は「天は人の上に人を造らず人の下に人を造らず」です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "begins",
+          "pos": "動詞",
+          "meaningJa": "始まる"
+        },
+        {
+          "word": "create",
+          "pos": "動詞",
+          "meaningJa": "造る、生み出す"
+        },
+        {
+          "word": "above",
+          "pos": "前置詞",
+          "meaningJa": "〜の上に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one person above another",
+        "ja": "ある人を別の人の上に"
+      },
+      "explanationJa": "「above」は位置だけでなく、身分や地位が「〜より上に」という意味でも使えます。"
+    },
+    {
+      "id": "sent-fukuzawa-heaven-equal-3",
+      "english": "But the full sentence ends with words meaning \"it is said.\"",
+      "japanese": "でも、この一文は「〜と言われている」という意味の言葉で終わっています。",
+      "additionalInfoEn": "The original ends with 「と云へり」, so he was quoting an idea, possibly inspired by the US Declaration of Independence.",
+      "additionalInfoJa": "原文は「と云へり」で終わっており、彼はある考えを引用していたのです。アメリカ独立宣言から着想を得たとも言われます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "full",
+          "pos": "形容詞",
+          "meaningJa": "全体の、完全な"
+        },
+        {
+          "word": "sentence",
+          "pos": "名詞",
+          "meaningJa": "文"
+        },
+        {
+          "word": "ends",
+          "pos": "動詞",
+          "meaningJa": "終わる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "it is said",
+        "ja": "〜と言われている"
+      },
+      "explanationJa": "「It is said that 〜」は「〜と言われている」。うわさや言い伝えを紹介するときの定番表現です。"
+    },
+    {
+      "id": "sent-fukuzawa-heaven-equal-4",
+      "english": "His real message was that learning makes the difference between people.",
+      "japanese": "彼の本当のメッセージは、人と人の違いを生むのは学びだということでした。",
+      "additionalInfoEn": "He argued that people are born equal, but study and effort change their lives.",
+      "additionalInfoJa": "人は生まれながらに平等だが、学問と努力が人生を変えるのだと彼は説きました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "real",
+          "pos": "形容詞",
+          "meaningJa": "本当の"
+        },
+        {
+          "word": "message",
+          "pos": "名詞",
+          "meaningJa": "メッセージ"
+        },
+        {
+          "word": "learning",
+          "pos": "名詞",
+          "meaningJa": "学ぶこと、学問"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "makes the difference",
+        "ja": "違いを生む"
+      },
+      "explanationJa": "「make the difference」で「違いを生む、大きな差をつける」という意味になります。"
+    },
+    {
+      "id": "sent-fukuzawa-heaven-equal-5",
+      "english": "For forty years, his face appeared on Japan's 10,000-yen note.",
+      "japanese": "40年もの間、彼の顔は日本の一万円札に描かれていました。",
+      "additionalInfoEn": "In 2024, a new note featuring Shibusawa Eiichi took its place.",
+      "additionalInfoJa": "2024年には、渋沢栄一が描かれた新しいお札がその座を引き継ぎました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "forty",
+          "pos": "名詞",
+          "meaningJa": "40"
+        },
+        {
+          "word": "face",
+          "pos": "名詞",
+          "meaningJa": "顔"
+        },
+        {
+          "word": "note",
+          "pos": "名詞",
+          "meaningJa": "紙幣、お札"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "For forty years",
+        "ja": "40年間"
+      },
+      "explanationJa": "お札はアメリカ英語で「bill」、イギリス英語で「note」と言うことが多いです。"
+    }
+  ]
+}

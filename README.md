@@ -2,7 +2,7 @@
 
 **Read a little. Learn a lot.**
 
-英語に慣れるための読み物アプリです。宇宙・テクノロジー・歴史などの雑学が、1文ずつの短い英語でフィードに届きます。
+英語に慣れるための読み物アプリです。宇宙・テクノロジー・歴史・スポーツ・漫画・アニメ・偉人の名言などの雑学が、1文ずつの短い英語でフィードに届きます。
 
 ## 機能
 
@@ -40,7 +40,7 @@ npm run dev
 // content/topics/topic-<slug>.json（ファイル名は id と一致させる）
 {
   "id": "topic-<slug>",
-  "categoryId": "space-science",   // space-science | technology | history | world-culture | business-economy | human-psychology
+  "categoryId": "space-science",   // space-science | technology | history | world-culture | business-economy | human-psychology | sports | manga | anime | famous-quotes
   "titleEn": "...",
   "titleJa": "...",
   "subtitleJa": "...",

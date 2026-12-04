@@ -1,0 +1,167 @@
+{
+  "id": "topic-tour-de-france-yellow",
+  "categoryId": "sports",
+  "titleEn": "Why the Tour de France Leader Wears Yellow",
+  "titleJa": "ツール・ド・フランスの首位はなぜ黄色？",
+  "subtitleJa": "世界最高峰の自転車レースは、新聞の宣伝から始まりました。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-11-29",
+  "sentences": [
+    {
+      "id": "sent-tour-de-france-yellow-1",
+      "english": "The Tour de France began in 1903 as a way to sell more newspapers.",
+      "japanese": "ツール・ド・フランスは1903年、新聞をもっと売るための手段として始まりました。",
+      "additionalInfoEn": "It was organized by a French sports newspaper called L'Auto.",
+      "additionalInfoJa": "主催したのは「ロト（L'Auto）」というフランスのスポーツ新聞でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "way",
+          "pos": "名詞",
+          "meaningJa": "方法、手段"
+        },
+        {
+          "word": "newspapers",
+          "pos": "名詞",
+          "meaningJa": "新聞"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as a way to",
+        "ja": "〜するための手段として"
+      },
+      "explanationJa": "「a way to + 動詞」で「〜する方法」。「a good way to learn（学ぶ良い方法）」のように使えます。"
+    },
+    {
+      "id": "sent-tour-de-france-yellow-2",
+      "english": "The race was a huge success and now covers more than 3,000 kilometers in three weeks.",
+      "japanese": "レースは大成功をおさめ、今では3週間で3000キロ以上を走ります。",
+      "additionalInfoEn": "A modern Tour is usually divided into 21 daily stages.",
+      "additionalInfoJa": "現代のツールは、ふつう1日ごとの21のステージに分かれています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "huge",
+          "pos": "形容詞",
+          "meaningJa": "巨大な、大きな"
+        },
+        {
+          "word": "success",
+          "pos": "名詞",
+          "meaningJa": "成功"
+        },
+        {
+          "word": "covers",
+          "pos": "動詞",
+          "meaningJa": "（距離を）走る、進む"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a huge success",
+        "ja": "大成功"
+      },
+      "explanationJa": "「success」は数えられる名詞としても使え、「a huge success（大成功したもの）」のように言えます。"
+    },
+    {
+      "id": "sent-tour-de-france-yellow-3",
+      "english": "The overall leader wears a yellow jersey, a tradition that started in 1919.",
+      "japanese": "総合首位の選手は黄色いジャージを着ます。これは1919年に始まった伝統です。",
+      "additionalInfoEn": "The bright color helps fans spot the leader in the crowded pack of riders.",
+      "additionalInfoJa": "その明るい色のおかげで、ファンは密集した選手の集団の中でも首位の選手を見つけられます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "overall",
+          "pos": "形容詞",
+          "meaningJa": "総合の、全体の"
+        },
+        {
+          "word": "leader",
+          "pos": "名詞",
+          "meaningJa": "首位の人、リーダー"
+        },
+        {
+          "word": "jersey",
+          "pos": "名詞",
+          "meaningJa": "ジャージ、競技用シャツ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a tradition that started in",
+        "ja": "〜に始まった伝統"
+      },
+      "explanationJa": "コンマの後に「a tradition that 〜」を続けて、前の内容全体を名詞で言いかえています。"
+    },
+    {
+      "id": "sent-tour-de-france-yellow-4",
+      "english": "Yellow was chosen because the pages of L'Auto were printed on yellow paper.",
+      "japanese": "黄色が選ばれたのは、ロト紙が黄色い紙に印刷されていたからです。",
+      "additionalInfoEn": "In French, the famous shirt is called the maillot jaune.",
+      "additionalInfoJa": "フランス語で、この有名なジャージは「マイヨ・ジョーヌ」と呼ばれます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "chosen",
+          "pos": "動詞",
+          "meaningJa": "選ばれた（chooseの過去分詞）"
+        },
+        {
+          "word": "pages",
+          "pos": "名詞",
+          "meaningJa": "ページ、紙面"
+        },
+        {
+          "word": "printed",
+          "pos": "動詞",
+          "meaningJa": "印刷された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was chosen because",
+        "ja": "〜だから選ばれた"
+      },
+      "explanationJa": "「choose - chose - chosen」は不規則変化。受け身では過去分詞「chosen」を使います。"
+    },
+    {
+      "id": "sent-tour-de-france-yellow-5",
+      "english": "Other jerseys have meanings too, like polka dots for the best climber.",
+      "japanese": "ほかのジャージにも意味があり、たとえば水玉模様は最も優れた山岳ライダーのものです。",
+      "additionalInfoEn": "The green jersey goes to the rider who collects the most sprint points.",
+      "additionalInfoJa": "緑のジャージは、スプリントポイントを最も多く集めた選手に贈られます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "meanings",
+          "pos": "名詞",
+          "meaningJa": "意味（複数形）"
+        },
+        {
+          "word": "polka dots",
+          "pos": "名詞",
+          "meaningJa": "水玉模様"
+        },
+        {
+          "word": "climber",
+          "pos": "名詞",
+          "meaningJa": "登る人、山岳に強い選手"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "have meanings too",
+        "ja": "〜にも意味がある"
+      },
+      "explanationJa": "「go to + 人」は「（賞などが）〜に贈られる」。表彰の話でよく使う言い方です。"
+    }
+  ]
+}

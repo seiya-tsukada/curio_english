@@ -47,6 +47,10 @@ CategoryId = Literal[
     "world-culture",
     "business-economy",
     "human-psychology",
+    "sports",
+    "manga",
+    "anime",
+    "famous-quotes",
 ]
 Difficulty = Literal["beginner", "elementary", "intermediate"]
 
@@ -57,6 +61,10 @@ CATEGORY_LABELS: dict[str, str] = {
     "world-culture": "World & Culture (customs and daily life around the world)",
     "business-economy": "Business & Economy (how shops, money and trade work)",
     "human-psychology": "Human & Psychology (memory, sleep, emotions, habits)",
+    "sports": "Sports (rules, records, origins and famous moments in sports)",
+    "manga": "Manga (a famous line from one scene of a manga, or a manga popular right now; quote at most one short line)",
+    "anime": "Anime (a famous line from one scene of an anime, or an anime popular right now; quote at most one short line)",
+    "famous-quotes": "Famous Quotes (a famous saying by a historical figure, its real background and meaning)",
 }
 
 

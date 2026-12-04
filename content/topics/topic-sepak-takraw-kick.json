@@ -1,0 +1,167 @@
+{
+  "id": "topic-sepak-takraw-kick",
+  "categoryId": "sports",
+  "titleEn": "Sepak Takraw: Volleyball with Your Feet",
+  "titleJa": "足でするバレーボール「セパタクロー」",
+  "subtitleJa": "手を使わずにアクロバット。東南アジア生まれの球技。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-29",
+  "sentences": [
+    {
+      "id": "sent-sepak-takraw-kick-1",
+      "english": "Sepak takraw looks like volleyball, but players cannot use their hands.",
+      "japanese": "セパタクローはバレーボールに似ていますが、選手は手を使えません。",
+      "additionalInfoEn": "Instead, they use their feet, knees, chest, and head to hit the ball.",
+      "additionalInfoJa": "そのかわり、足やひざ、胸、頭を使ってボールを打ちます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "looks like",
+          "pos": "句動詞",
+          "meaningJa": "〜のように見える"
+        },
+        {
+          "word": "players",
+          "pos": "名詞",
+          "meaningJa": "選手"
+        },
+        {
+          "word": "hands",
+          "pos": "名詞",
+          "meaningJa": "手"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "looks like",
+        "ja": "〜に似ている"
+      },
+      "explanationJa": "「look like + 名詞」で「〜のように見える・〜に似ている」。後ろが形容詞なら「look」だけを使います。"
+    },
+    {
+      "id": "sent-sepak-takraw-kick-2",
+      "english": "The name mixes a word from Malay and a word from Thai.",
+      "japanese": "その名前は、マレー語の単語とタイ語の単語を組み合わせたものです。",
+      "additionalInfoEn": "\"Sepak\" means \"kick\" in Malay, and \"takraw\" means a woven ball in Thai.",
+      "additionalInfoJa": "「セパ」はマレー語で「蹴る」、「タクロー」はタイ語で「編んだボール」という意味です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "name",
+          "pos": "名詞",
+          "meaningJa": "名前"
+        },
+        {
+          "word": "mixes",
+          "pos": "動詞",
+          "meaningJa": "混ぜる、組み合わせる"
+        },
+        {
+          "word": "word",
+          "pos": "名詞",
+          "meaningJa": "単語"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a word from Malay",
+        "ja": "マレー語の単語"
+      },
+      "explanationJa": "「mix」は「混ぜる」。料理だけでなく言葉やアイデアの組み合わせにも使えます。"
+    },
+    {
+      "id": "sent-sepak-takraw-kick-3",
+      "english": "Traditional balls were woven from rattan, a strong and light plant.",
+      "japanese": "伝統的なボールは、丈夫で軽い植物である籐（とう）で編まれていました。",
+      "additionalInfoEn": "Modern balls are usually made of tough plastic but keep the woven look.",
+      "additionalInfoJa": "現代のボールはたいてい丈夫なプラスチック製ですが、編み目の見た目は残っています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Traditional",
+          "pos": "形容詞",
+          "meaningJa": "伝統的な"
+        },
+        {
+          "word": "woven",
+          "pos": "動詞",
+          "meaningJa": "編まれた（weaveの過去分詞）"
+        },
+        {
+          "word": "light",
+          "pos": "形容詞",
+          "meaningJa": "軽い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "woven from",
+        "ja": "〜で編まれた"
+      },
+      "explanationJa": "「light」は「光」のほか、形容詞で「軽い」という意味もあります。反対は「heavy」です。"
+    },
+    {
+      "id": "sent-sepak-takraw-kick-4",
+      "english": "Players often flip in the air to kick the ball over the net.",
+      "japanese": "選手はよく空中で回転して、ボールをネットの向こうへ蹴り込みます。",
+      "additionalInfoEn": "Some attackers kick above their heads, almost upside down.",
+      "additionalInfoJa": "アタッカーの中には、ほとんど逆さまになって頭より高い位置で蹴る人もいます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "flip",
+          "pos": "動詞",
+          "meaningJa": "宙返りする"
+        },
+        {
+          "word": "air",
+          "pos": "名詞",
+          "meaningJa": "空中"
+        },
+        {
+          "word": "net",
+          "pos": "名詞",
+          "meaningJa": "ネット"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in the air",
+        "ja": "空中で"
+      },
+      "explanationJa": "「over the net」の「over」は「〜を越えて」。動きの方向を表す前置詞です。"
+    },
+    {
+      "id": "sent-sepak-takraw-kick-5",
+      "english": "The sport is very popular in Southeast Asian countries like Thailand and Malaysia.",
+      "japanese": "このスポーツは、タイやマレーシアなどの東南アジアの国々でとても人気があります。",
+      "additionalInfoEn": "Sepak takraw has been part of the Asian Games since 1990.",
+      "additionalInfoJa": "セパタクローは1990年からアジア競技大会の種目になっています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "popular",
+          "pos": "形容詞",
+          "meaningJa": "人気のある"
+        },
+        {
+          "word": "Southeast",
+          "pos": "形容詞",
+          "meaningJa": "南東の"
+        },
+        {
+          "word": "countries",
+          "pos": "名詞",
+          "meaningJa": "国々"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "countries like ~",
+        "ja": "〜のような国々"
+      },
+      "explanationJa": "「like + 名詞」で「〜のような」と例を挙げられます。会話でとてもよく使う形です。"
+    }
+  ]
+}

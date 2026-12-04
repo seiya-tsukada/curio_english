@@ -1,0 +1,167 @@
+{
+  "id": "topic-lincoln-gettysburg-address",
+  "categoryId": "famous-quotes",
+  "titleEn": "Lincoln's Two-Minute Gettysburg Address",
+  "titleJa": "リンカーンの「人民の、人民による、人民のための政治」",
+  "subtitleJa": "わずか2分の演説が、2時間の名演説より記憶に残った理由。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-10",
+  "sentences": [
+    {
+      "id": "sent-lincoln-gettysburg-address-1",
+      "english": "In November 1863, during the Civil War, Abraham Lincoln traveled to Gettysburg.",
+      "japanese": "南北戦争さなかの1863年11月、エイブラハム・リンカーンはゲティスバーグを訪れました。",
+      "additionalInfoEn": "Months earlier, a huge battle there had left thousands of soldiers dead.",
+      "additionalInfoJa": "その数か月前、この地では大きな戦いがあり、何千人もの兵士が命を落としていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "during",
+          "pos": "前置詞",
+          "meaningJa": "〜の間に"
+        },
+        {
+          "word": "Civil",
+          "pos": "形容詞",
+          "meaningJa": "市民の、内戦の（Civil Warで南北戦争）"
+        },
+        {
+          "word": "traveled",
+          "pos": "動詞",
+          "meaningJa": "旅した、出向いた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "during the war",
+        "ja": "戦争中に"
+      },
+      "explanationJa": "「during + 名詞」で「〜の間に」。後ろには期間を表す名詞が来ます。"
+    },
+    {
+      "id": "sent-lincoln-gettysburg-address-2",
+      "english": "He was invited to speak at the opening of a cemetery for fallen soldiers.",
+      "japanese": "彼は、戦死した兵士たちのための墓地の開設式で話すよう招かれていました。",
+      "additionalInfoEn": "He was not the main speaker; he was asked to give only a few short remarks.",
+      "additionalInfoJa": "彼はメインの演説者ではなく、短いあいさつを頼まれていただけでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "invited",
+          "pos": "動詞",
+          "meaningJa": "招かれた"
+        },
+        {
+          "word": "cemetery",
+          "pos": "名詞",
+          "meaningJa": "墓地"
+        },
+        {
+          "word": "fallen",
+          "pos": "形容詞",
+          "meaningJa": "戦死した、倒れた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was invited to ~",
+        "ja": "〜するよう招かれた"
+      },
+      "explanationJa": "「be invited to + 動詞」で「〜するよう招かれる、依頼される」という意味です。"
+    },
+    {
+      "id": "sent-lincoln-gettysburg-address-3",
+      "english": "The main speaker talked for two hours, but Lincoln spoke for about two minutes.",
+      "japanese": "メインの演説者は2時間話しましたが、リンカーンが話したのはわずか2分ほどでした。",
+      "additionalInfoEn": "Lincoln's whole speech was only about 270 words long.",
+      "additionalInfoJa": "リンカーンの演説全体は、たった270語ほどの長さでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "main",
+          "pos": "形容詞",
+          "meaningJa": "主な、メインの"
+        },
+        {
+          "word": "talked",
+          "pos": "動詞",
+          "meaningJa": "話した"
+        },
+        {
+          "word": "spoke",
+          "pos": "動詞",
+          "meaningJa": "話した（speakの過去形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for about two minutes",
+        "ja": "約2分間"
+      },
+      "explanationJa": "「for + 時間」で「〜の間」。「about」を入れると「およそ」というニュアンスになります。"
+    },
+    {
+      "id": "sent-lincoln-gettysburg-address-4",
+      "english": "He hoped for \"government of the people, by the people, for the people.\"",
+      "japanese": "彼は「人民の、人民による、人民のための政治」が続くことを願いました。",
+      "additionalInfoEn": "He said such a government \"shall not perish from the earth.\"",
+      "additionalInfoJa": "彼は、そうした政治が「地上から消え去ることはない」と語りました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "hoped",
+          "pos": "動詞",
+          "meaningJa": "願った、望んだ"
+        },
+        {
+          "word": "government",
+          "pos": "名詞",
+          "meaningJa": "政治、政府"
+        },
+        {
+          "word": "people",
+          "pos": "名詞",
+          "meaningJa": "人民、人々"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "hoped for ~",
+        "ja": "〜を願った"
+      },
+      "explanationJa": "「of・by・for」と前置詞だけを変えてくり返すことで、リズムよく強い印象を残しています。"
+    },
+    {
+      "id": "sent-lincoln-gettysburg-address-5",
+      "english": "The main speaker later admitted Lincoln did better in two minutes than he did in two hours.",
+      "japanese": "メインの演説者はのちに、自分が2時間かけた以上のことをリンカーンは2分でやってのけたと認めました。",
+      "additionalInfoEn": "Today, the speech is carved in stone inside the Lincoln Memorial in Washington, D.C.",
+      "additionalInfoJa": "今では、この演説はワシントンD.C.のリンカーン記念堂の中に石に刻まれています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "later",
+          "pos": "副詞",
+          "meaningJa": "のちに"
+        },
+        {
+          "word": "admitted",
+          "pos": "動詞",
+          "meaningJa": "認めた"
+        },
+        {
+          "word": "better",
+          "pos": "副詞",
+          "meaningJa": "よりうまく"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "did better than ~",
+        "ja": "〜よりうまくやった"
+      },
+      "explanationJa": "「better ... than 〜」で「〜よりうまく」。後ろの「did」は前に出た動詞のくり返しを避けるために使われています。"
+    }
+  ]
+}

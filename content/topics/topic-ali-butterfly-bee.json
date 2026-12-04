@@ -1,0 +1,167 @@
+{
+  "id": "topic-ali-butterfly-bee",
+  "categoryId": "famous-quotes",
+  "titleEn": "Muhammad Ali: Float Like a Butterfly",
+  "titleJa": "モハメド・アリ「蝶のように舞い、蜂のように刺す」",
+  "subtitleJa": "伝説のボクサーが試合前に叫んだ、リズムのいい決めゼリフ。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-01",
+  "sentences": [
+    {
+      "id": "sent-ali-butterfly-bee-1",
+      "english": "Muhammad Ali is often called one of the greatest boxers of all time.",
+      "japanese": "モハメド・アリは、史上最も偉大なボクサーのひとりとよく呼ばれます。",
+      "additionalInfoEn": "He was born Cassius Clay in 1942 and changed his name in 1964.",
+      "additionalInfoJa": "彼は1942年にカシアス・クレイとして生まれ、1964年に名前を変えました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "greatest",
+          "pos": "形容詞",
+          "meaningJa": "最も偉大な"
+        },
+        {
+          "word": "boxers",
+          "pos": "名詞",
+          "meaningJa": "ボクサー（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "of all time",
+        "ja": "史上、これまでで"
+      },
+      "explanationJa": "「one of the + 最上級 + 複数名詞」で「最も〜なもののひとつ」。名詞は複数形になる点に注意しましょう。"
+    },
+    {
+      "id": "sent-ali-butterfly-bee-2",
+      "english": "Before a big fight in 1964, he shouted, \"Float like a butterfly, sting like a bee!\"",
+      "japanese": "1964年の大一番の前、彼は「蝶のように舞い、蜂のように刺す！」と叫びました。",
+      "additionalInfoEn": "He then beat champion Sonny Liston and became world heavyweight champion at just 22.",
+      "additionalInfoJa": "そして王者ソニー・リストンを破り、わずか22歳で世界ヘビー級チャンピオンになりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "fight",
+          "pos": "名詞",
+          "meaningJa": "試合、戦い"
+        },
+        {
+          "word": "butterfly",
+          "pos": "名詞",
+          "meaningJa": "蝶"
+        },
+        {
+          "word": "sting",
+          "pos": "動詞",
+          "meaningJa": "刺す"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "like a ~",
+        "ja": "〜のように"
+      },
+      "explanationJa": "ここでの「like」は前置詞で「〜のように」という意味です。動詞の「好き」とは別の使い方です。"
+    },
+    {
+      "id": "sent-ali-butterfly-bee-3",
+      "english": "The rhyme described his style: quick, light feet and sharp, sudden punches.",
+      "japanese": "この韻を踏んだ言葉は、軽やかで素早い足さばきと、鋭く突然のパンチという彼のスタイルを表していました。",
+      "additionalInfoEn": "His assistant, Drew \"Bundini\" Brown, is credited with helping create the line.",
+      "additionalInfoJa": "このセリフづくりには、彼のアシスタントのドルー・“バンディーニ”・ブラウンが関わったとされています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "rhyme",
+          "pos": "名詞",
+          "meaningJa": "韻を踏んだ言葉"
+        },
+        {
+          "word": "described",
+          "pos": "動詞",
+          "meaningJa": "表した、描写した"
+        },
+        {
+          "word": "sudden",
+          "pos": "形容詞",
+          "meaningJa": "突然の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "described his style",
+        "ja": "彼のスタイルを表した"
+      },
+      "explanationJa": "コロン（:）の後ろには、前の内容の具体的な説明が続きます。英文でよく見かける記号です。"
+    },
+    {
+      "id": "sent-ali-butterfly-bee-4",
+      "english": "Ali loved making up short poems to tease opponents and excite fans.",
+      "japanese": "アリは短い詩を作って、対戦相手をからかったりファンを盛り上げたりするのが大好きでした。",
+      "additionalInfoEn": "Some people even call him an early influence on rap music.",
+      "additionalInfoJa": "彼をラップ音楽の先駆け的な存在と呼ぶ人さえいます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "poems",
+          "pos": "名詞",
+          "meaningJa": "詩（複数形）"
+        },
+        {
+          "word": "tease",
+          "pos": "動詞",
+          "meaningJa": "からかう"
+        },
+        {
+          "word": "opponents",
+          "pos": "名詞",
+          "meaningJa": "対戦相手（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "making up",
+        "ja": "（話や詩を）作ること"
+      },
+      "explanationJa": "「make up」は「（話や言葉を）作り上げる」という句動詞です。「仲直りする」という意味もあります。"
+    },
+    {
+      "id": "sent-ali-butterfly-bee-5",
+      "english": "Surprisingly, he started boxing at age 12 because someone stole his bicycle.",
+      "japanese": "意外なことに、彼が12歳でボクシングを始めたのは、自転車を盗まれたのがきっかけでした。",
+      "additionalInfoEn": "He told a police officer he wanted to beat up the thief, and the officer suggested learning to box first.",
+      "additionalInfoJa": "泥棒を殴ってやりたいと警察官に話すと、その警察官はまずボクシングを習うよう勧めました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始めた"
+        },
+        {
+          "word": "stole",
+          "pos": "動詞",
+          "meaningJa": "盗んだ（stealの過去形）"
+        },
+        {
+          "word": "bicycle",
+          "pos": "名詞",
+          "meaningJa": "自転車"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at age 12",
+        "ja": "12歳で"
+      },
+      "explanationJa": "「at age + 数字」で「〜歳のときに」。「at the age of 12」と言っても同じ意味です。"
+    }
+  ]
+}

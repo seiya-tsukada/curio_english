@@ -1,0 +1,167 @@
+{
+  "id": "topic-judo-blue-uniform",
+  "categoryId": "sports",
+  "titleEn": "Why Judo Uses Blue Uniforms",
+  "titleJa": "柔道に青い柔道着が登場したわけ",
+  "subtitleJa": "日本で生まれた柔道が、世界のスポーツになるまで。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-10",
+  "sentences": [
+    {
+      "id": "sent-judo-blue-uniform-1",
+      "english": "Judo was created in 1882 by a Japanese educator named Kano Jigoro.",
+      "japanese": "柔道は1882年、嘉納治五郎という日本の教育者によって作られました。",
+      "additionalInfoEn": "He opened his school, the Kodokan, in Tokyo.",
+      "additionalInfoJa": "彼は東京に、自分の道場「講道館」を開きました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "created",
+          "pos": "動詞",
+          "meaningJa": "作られた"
+        },
+        {
+          "word": "Japanese",
+          "pos": "形容詞",
+          "meaningJa": "日本の"
+        },
+        {
+          "word": "educator",
+          "pos": "名詞",
+          "meaningJa": "教育者"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was created by",
+        "ja": "〜によって作られた"
+      },
+      "explanationJa": "受け身「was + 過去分詞 + by 人」で「人によって〜された」。歴史の説明でよく使います。"
+    },
+    {
+      "id": "sent-judo-blue-uniform-2",
+      "english": "The name means \"the gentle way,\" using balance more than pure strength.",
+      "japanese": "その名前は「柔らかい道」という意味で、力そのものよりバランスを生かします。",
+      "additionalInfoEn": "Judo teaches you to use your opponent's force against them.",
+      "additionalInfoJa": "柔道では、相手の力を逆に利用することを学びます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "gentle",
+          "pos": "形容詞",
+          "meaningJa": "穏やかな、柔らかい"
+        },
+        {
+          "word": "balance",
+          "pos": "名詞",
+          "meaningJa": "バランス"
+        },
+        {
+          "word": "strength",
+          "pos": "名詞",
+          "meaningJa": "力、強さ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "more than",
+        "ja": "〜よりも"
+      },
+      "explanationJa": "「gentle」は人の性格にも使え、「a gentle person（穏やかな人）」のように言います。"
+    },
+    {
+      "id": "sent-judo-blue-uniform-3",
+      "english": "Judo first appeared at the Olympics at the 1964 Tokyo Games.",
+      "japanese": "柔道は1964年の東京大会で、初めてオリンピックに登場しました。",
+      "additionalInfoEn": "Dutch athlete Anton Geesink won the open category, which surprised many fans in Japan.",
+      "additionalInfoJa": "オランダのアントン・ヘーシンクが無差別級で優勝し、日本の多くのファンを驚かせました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "first",
+          "pos": "副詞",
+          "meaningJa": "初めて"
+        },
+        {
+          "word": "appeared",
+          "pos": "動詞",
+          "meaningJa": "登場した"
+        },
+        {
+          "word": "Games",
+          "pos": "名詞",
+          "meaningJa": "（オリンピックの）大会"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "first appeared",
+        "ja": "初めて登場した"
+      },
+      "explanationJa": "「the Games」と大文字で書くと、オリンピックなどの大きな大会を指します。"
+    },
+    {
+      "id": "sent-judo-blue-uniform-4",
+      "english": "For a long time, both fighters wore white, which could be confusing.",
+      "japanese": "長いあいだ、両方の選手が白い柔道着を着ていたので、見分けにくいことがありました。",
+      "additionalInfoEn": "Referees and fans sometimes found it hard to tell who did what.",
+      "additionalInfoJa": "審判やファンにとって、どちらが何をしたのか見分けにくいことがありました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "both",
+          "pos": "形容詞",
+          "meaningJa": "両方の"
+        },
+        {
+          "word": "wore",
+          "pos": "動詞",
+          "meaningJa": "着ていた（wearの過去形）"
+        },
+        {
+          "word": "confusing",
+          "pos": "形容詞",
+          "meaningJa": "まぎらわしい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "For a long time",
+        "ja": "長いあいだ"
+      },
+      "explanationJa": "「confusing」は「（物事が）まぎらわしい」、「confused」は「（人が）混乱した」と使い分けます。"
+    },
+    {
+      "id": "sent-judo-blue-uniform-5",
+      "english": "Now, international events use blue and white uniforms so everyone can follow.",
+      "japanese": "今では国際大会で青と白の柔道着を使い、誰でも試合を追えるようになりました。",
+      "additionalInfoEn": "Blue uniforms were introduced in the late 1990s, after some debate in Japan.",
+      "additionalInfoJa": "青い柔道着は、日本での議論を経て、1990年代後半に導入されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "international",
+          "pos": "形容詞",
+          "meaningJa": "国際的な"
+        },
+        {
+          "word": "uniforms",
+          "pos": "名詞",
+          "meaningJa": "ユニフォーム、制服"
+        },
+        {
+          "word": "follow",
+          "pos": "動詞",
+          "meaningJa": "（内容を）追う、理解する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "so everyone can follow",
+        "ja": "誰もが追えるように"
+      },
+      "explanationJa": "「so (that) + 主語 + can 〜」で「〜できるように」と目的を表せます。"
+    }
+  ]
+}

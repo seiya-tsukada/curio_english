@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-gundam-father-slap",
+  "categoryId": "anime",
+  "titleEn": "\"Not Even My Father Hit Me!\": Amuro and Gundam",
+  "titleJa": "「親父にもぶたれたことないのに！」アムロとガンダム",
+  "subtitleJa": "打ち切りから始まった伝説のロボットアニメが、プラモデルで大逆転した話。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-07-16",
+  "sentences": [
+    {
+      "id": "sent-anime-gundam-father-slap-1",
+      "english": "Mobile Suit Gundam, which first aired in 1979, changed how robots were portrayed in anime.",
+      "japanese": "1979年に放送が始まった「機動戦士ガンダム」は、アニメでのロボットの描き方を変えました。",
+      "additionalInfoEn": "Instead of superhero robots, it showed machines used as weapons in a realistic war.",
+      "additionalInfoJa": "スーパーヒーローのようなロボットではなく、リアルな戦争で兵器として使われる機械を描いたのです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "aired",
+          "pos": "動詞",
+          "meaningJa": "放送された"
+        },
+        {
+          "word": "changed",
+          "pos": "動詞",
+          "meaningJa": "変えた"
+        },
+        {
+          "word": "portrayed",
+          "pos": "動詞",
+          "meaningJa": "描かれた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "changed how ~",
+        "ja": "〜のあり方を変えた"
+      },
+      "explanationJa": "「how + 主語 + 動詞」は「〜のやり方・あり方」という名詞のかたまりになります。"
+    },
+    {
+      "id": "sent-anime-gundam-father-slap-2",
+      "english": "Its hero, Amuro Ray, is a teenage boy who reluctantly becomes the pilot of the Gundam.",
+      "japanese": "主人公のアムロ・レイは、しぶしぶガンダムのパイロットになる10代の少年です。",
+      "additionalInfoEn": "He is only 15 years old and often struggles with fear and stress.",
+      "additionalInfoJa": "彼はまだ15歳で、しばしば恐怖やストレスに苦しみます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "teenage",
+          "pos": "形容詞",
+          "meaningJa": "10代の"
+        },
+        {
+          "word": "reluctantly",
+          "pos": "副詞",
+          "meaningJa": "しぶしぶ、いやいや"
+        },
+        {
+          "word": "pilot",
+          "pos": "名詞",
+          "meaningJa": "パイロット"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "becomes the pilot of ~",
+        "ja": "〜のパイロットになる"
+      },
+      "explanationJa": "「reluctantly」は「気が進まないまま、しぶしぶ」。本当はやりたくない気持ちを表します。"
+    },
+    {
+      "id": "sent-anime-gundam-father-slap-3",
+      "english": "After his commander slaps him, Amuro protests, \"Not even my father ever hit me!\"",
+      "japanese": "上官に頬を打たれたあと、アムロは「親父にもぶたれたことないのに！」と言い返します。",
+      "additionalInfoEn": "The original Japanese line is \"Oyaji ni mo butareta koto nai no ni!\"",
+      "additionalInfoJa": "日本語の元のセリフは「親父にもぶたれたことないのに！」です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "commander",
+          "pos": "名詞",
+          "meaningJa": "指揮官、上官"
+        },
+        {
+          "word": "slaps",
+          "pos": "動詞",
+          "meaningJa": "平手で打つ"
+        },
+        {
+          "word": "protests",
+          "pos": "動詞",
+          "meaningJa": "抗議する、言い返す"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Not even ~",
+        "ja": "〜でさえ…ない"
+      },
+      "explanationJa": "「Not even + 人」で「〜でさえ…しなかった」と、強い驚きや不満を表せます。"
+    },
+    {
+      "id": "sent-anime-gundam-father-slap-4",
+      "english": "Surprisingly, the series had low ratings and was cut short after 43 episodes.",
+      "japanese": "意外なことに、このシリーズは視聴率が低く、43話で打ち切られました。",
+      "additionalInfoEn": "It had originally been planned to run for 52 episodes.",
+      "additionalInfoJa": "もともとは全52話の予定でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "series",
+          "pos": "名詞",
+          "meaningJa": "シリーズ"
+        },
+        {
+          "word": "ratings",
+          "pos": "名詞",
+          "meaningJa": "視聴率"
+        },
+        {
+          "word": "cut short",
+          "pos": "句動詞",
+          "meaningJa": "途中で打ち切られた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was cut short",
+        "ja": "途中で打ち切られた"
+      },
+      "explanationJa": "「cut short」は「予定より早く終わらせる」。旅行や会議が途中で終わるときにも使えます。"
+    },
+    {
+      "id": "sent-anime-gundam-father-slap-5",
+      "english": "Its popularity exploded later, thanks to reruns, movies, and plastic models known as Gunpla.",
+      "japanese": "その後、再放送や映画、そして「ガンプラ」と呼ばれるプラモデルのおかげで、人気が爆発しました。",
+      "additionalInfoEn": "Today, Gunpla kits are sold around the world, and life-size Gundam statues have drawn huge crowds in Japan.",
+      "additionalInfoJa": "今ではガンプラは世界中で売られ、日本では実物大のガンダム像が多くの人を集めてきました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "popularity",
+          "pos": "名詞",
+          "meaningJa": "人気"
+        },
+        {
+          "word": "exploded",
+          "pos": "動詞",
+          "meaningJa": "爆発的に増えた"
+        },
+        {
+          "word": "reruns",
+          "pos": "名詞",
+          "meaningJa": "再放送"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "thanks to ~",
+        "ja": "〜のおかげで"
+      },
+      "explanationJa": "「thanks to + 名詞」は「〜のおかげで」。良い結果の理由を説明するときに使います。"
+    }
+  ]
+}

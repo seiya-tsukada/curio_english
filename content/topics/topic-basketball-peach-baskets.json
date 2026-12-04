@@ -1,0 +1,167 @@
+{
+  "id": "topic-basketball-peach-baskets",
+  "categoryId": "sports",
+  "titleEn": "Basketball Began with Peach Baskets",
+  "titleJa": "バスケットボールは桃のかごから始まった",
+  "subtitleJa": "名前の由来は、本物の「かご」でした。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-18",
+  "sentences": [
+    {
+      "id": "sent-basketball-peach-baskets-1",
+      "english": "In 1891, a teacher named James Naismith invented basketball in Massachusetts.",
+      "japanese": "1891年、ジェームズ・ネイスミスという先生が、アメリカのマサチューセッツ州でバスケットボールを考案しました。",
+      "additionalInfoEn": "He needed an indoor game to keep students active during the cold winter.",
+      "additionalInfoJa": "彼は寒い冬のあいだも学生たちが体を動かせる、屋内のゲームを必要としていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "teacher",
+          "pos": "名詞",
+          "meaningJa": "先生"
+        },
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "〜という名前の"
+        },
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明した、考案した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a teacher named ~",
+        "ja": "〜という名前の先生"
+      },
+      "explanationJa": "「名詞 + named + 名前」で「〜という名前の…」と人や物を紹介できます。"
+    },
+    {
+      "id": "sent-basketball-peach-baskets-2",
+      "english": "He nailed two peach baskets to the railing of a gym balcony.",
+      "japanese": "彼は2つの桃のかごを、体育館の上の階にある手すりに釘で打ちつけました。",
+      "additionalInfoEn": "The railing was about 10 feet high, which is still the height of the hoop today.",
+      "additionalInfoJa": "その手すりは約10フィート（約3.05メートル）の高さで、今もゴールの高さは同じです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "nailed",
+          "pos": "動詞",
+          "meaningJa": "釘で打ちつけた"
+        },
+        {
+          "word": "baskets",
+          "pos": "名詞",
+          "meaningJa": "かご"
+        },
+        {
+          "word": "railing",
+          "pos": "名詞",
+          "meaningJa": "手すり"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "nailed ~ to ...",
+        "ja": "〜を…に釘で打ちつけた"
+      },
+      "explanationJa": "「nail」は名詞で「釘・爪」、動詞で「釘で留める」。1語で2つの意味を覚えましょう。"
+    },
+    {
+      "id": "sent-basketball-peach-baskets-3",
+      "english": "The baskets still had bottoms, so the ball stayed inside after every score.",
+      "japanese": "かごには底がついたままだったので、点が入るたびにボールが中に残りました。",
+      "additionalInfoEn": "Someone had to use a ladder or a stick to get the ball back.",
+      "additionalInfoJa": "ボールを取り出すには、誰かがはしごや棒を使わなければなりませんでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "bottoms",
+          "pos": "名詞",
+          "meaningJa": "底"
+        },
+        {
+          "word": "stayed",
+          "pos": "動詞",
+          "meaningJa": "とどまった"
+        },
+        {
+          "word": "score",
+          "pos": "名詞",
+          "meaningJa": "得点"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "after every score",
+        "ja": "得点のたびに"
+      },
+      "explanationJa": "「after every + 名詞」で「〜のたびに」。「every」の後ろは単数形になります。"
+    },
+    {
+      "id": "sent-basketball-peach-baskets-4",
+      "english": "Later, metal hoops with open nets let the ball drop straight through.",
+      "japanese": "のちに、底の開いたネットつきの金属リングが使われ、ボールがそのまま下に落ちるようになりました。",
+      "additionalInfoEn": "This simple change made the game much faster and more exciting.",
+      "additionalInfoJa": "この簡単な変更で、試合はずっとスピーディーで面白くなりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "hoops",
+          "pos": "名詞",
+          "meaningJa": "輪、リング"
+        },
+        {
+          "word": "drop",
+          "pos": "動詞",
+          "meaningJa": "落ちる"
+        },
+        {
+          "word": "straight",
+          "pos": "副詞",
+          "meaningJa": "まっすぐに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "let the ball drop",
+        "ja": "ボールを落ちるようにした"
+      },
+      "explanationJa": "「let + 物 + 動詞の原形」で「〜が…するのを許す・できるようにする」という意味になります。"
+    },
+    {
+      "id": "sent-basketball-peach-baskets-5",
+      "english": "Backboards were added too, partly to stop fans from blocking shots.",
+      "japanese": "バックボードも加えられましたが、それは観客がシュートを邪魔するのを防ぐためでもありました。",
+      "additionalInfoEn": "Spectators in the balcony sometimes reached out and touched the ball near the basket.",
+      "additionalInfoJa": "上の階の観客が、ゴール近くのボールに手を伸ばして触ってしまうことがあったのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "added",
+          "pos": "動詞",
+          "meaningJa": "加えられた"
+        },
+        {
+          "word": "partly",
+          "pos": "副詞",
+          "meaningJa": "一部には、ひとつには"
+        },
+        {
+          "word": "blocking",
+          "pos": "動詞",
+          "meaningJa": "邪魔すること、ブロックすること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stop ~ from ...ing",
+        "ja": "〜が…するのを防ぐ"
+      },
+      "explanationJa": "「stop + 人 + from 〜ing」で「人が〜するのを止める・防ぐ」という便利な形です。"
+    }
+  ]
+}

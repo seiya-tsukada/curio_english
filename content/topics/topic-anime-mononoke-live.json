@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-mononoke-live",
+  "categoryId": "anime",
+  "titleEn": "\"Live\": The One-Word Message of Princess Mononoke",
+  "titleJa": "「生きろ。」もののけ姫に込められたメッセージ",
+  "subtitleJa": "たった一言のキャッチコピーと、人間と森の争いを描いた大作の裏話。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-11-01",
+  "sentences": [
+    {
+      "id": "sent-anime-mononoke-live-1",
+      "english": "Princess Mononoke, released in 1997, explores the conflict between humans and the gods of the forest.",
+      "japanese": "1997年に公開された「もののけ姫」は、人間と森の神々との争いを描いています。",
+      "additionalInfoEn": "Set in a fantasy version of old Japan, it shows both sides as complex rather than simply good or evil.",
+      "additionalInfoJa": "昔の日本をもとにした架空の世界を舞台に、どちらの側も単純な善悪ではない複雑な存在として描かれます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "released",
+          "pos": "動詞",
+          "meaningJa": "公開された"
+        },
+        {
+          "word": "explores",
+          "pos": "動詞",
+          "meaningJa": "掘り下げる、描く"
+        },
+        {
+          "word": "conflict",
+          "pos": "名詞",
+          "meaningJa": "争い、対立"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the conflict between A and B",
+        "ja": "AとBの対立"
+      },
+      "explanationJa": "「explore」は「探検する」のほか、「（テーマを）深く掘り下げる」という意味でもよく使われます。"
+    },
+    {
+      "id": "sent-anime-mononoke-live-2",
+      "english": "Its Japanese poster carried a single, powerful word: \"Ikiro,\" meaning \"Live.\"",
+      "japanese": "日本のポスターには「生きろ。」という、たった一言の力強い言葉が書かれていました。",
+      "additionalInfoEn": "The phrase was written by the copywriter Shigesato Itoi, who created several famous Ghibli taglines.",
+      "additionalInfoJa": "このコピーは、ジブリの有名なキャッチコピーをいくつも手がけたコピーライターの糸井重里さんによるものです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "carried",
+          "pos": "動詞",
+          "meaningJa": "載せていた"
+        },
+        {
+          "word": "single",
+          "pos": "形容詞",
+          "meaningJa": "たった一つの"
+        },
+        {
+          "word": "powerful",
+          "pos": "形容詞",
+          "meaningJa": "力強い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a single word",
+        "ja": "たった一つの言葉"
+      },
+      "explanationJa": "「carry」は「運ぶ」のほか、新聞やポスターが言葉や記事を「載せる」という意味にもなります。"
+    },
+    {
+      "id": "sent-anime-mononoke-live-3",
+      "english": "In one scene, the young prince Ashitaka says this word to San, a girl raised by wolves.",
+      "japanese": "ある場面で、若き王子アシタカは、山犬に育てられた少女サンにこの言葉をかけます。",
+      "additionalInfoEn": "His full line is \"Ikiro. Sonata wa utsukushii,\" meaning \"Live. You are beautiful.\"",
+      "additionalInfoJa": "セリフ全体は「生きろ。そなたは美しい」で、「生きろ。君は美しい」という意味です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "prince",
+          "pos": "名詞",
+          "meaningJa": "王子"
+        },
+        {
+          "word": "raised",
+          "pos": "動詞",
+          "meaningJa": "育てられた"
+        },
+        {
+          "word": "wolves",
+          "pos": "名詞",
+          "meaningJa": "オオカミ（wolfの複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "raised by ~",
+        "ja": "〜に育てられた"
+      },
+      "explanationJa": "「名詞 + raised by 〜」で「〜に育てられた…」。過去分詞が後ろから名詞を説明しています。"
+    },
+    {
+      "id": "sent-anime-mononoke-live-4",
+      "english": "The film briefly became the highest-grossing movie in Japan, until Titanic overtook it.",
+      "japanese": "この映画は一時、日本の歴代興行収入1位になりましたが、その後「タイタニック」に抜かれました。",
+      "additionalInfoEn": "Its record lasted only a few months, but it proved that anime could compete with Hollywood hits.",
+      "additionalInfoJa": "記録は数か月しか続きませんでしたが、アニメがハリウッドのヒット作と競えることを証明しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "briefly",
+          "pos": "副詞",
+          "meaningJa": "一時的に、短い間"
+        },
+        {
+          "word": "highest-grossing",
+          "pos": "形容詞",
+          "meaningJa": "興行収入が最も高い"
+        },
+        {
+          "word": "overtook",
+          "pos": "動詞",
+          "meaningJa": "追い抜いた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "until ~ overtook it",
+        "ja": "〜に抜かれるまで"
+      },
+      "explanationJa": "「overtake」は「追い抜く」。過去形は overtook で、記録や車を抜くときに使います。"
+    },
+    {
+      "id": "sent-anime-mononoke-live-5",
+      "english": "For the English version, the British fantasy writer Neil Gaiman adapted the script.",
+      "japanese": "英語版では、イギリスのファンタジー作家ニール・ゲイマンさんが脚本を英語に仕上げました。",
+      "additionalInfoEn": "He worked to keep the film's spirit while making the dialogue sound natural in English.",
+      "additionalInfoJa": "彼は作品の精神を守りながら、セリフが英語として自然に聞こえるよう工夫しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "version",
+          "pos": "名詞",
+          "meaningJa": "版、バージョン"
+        },
+        {
+          "word": "adapted",
+          "pos": "動詞",
+          "meaningJa": "脚色した、作り変えた"
+        },
+        {
+          "word": "script",
+          "pos": "名詞",
+          "meaningJa": "脚本"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for the English version",
+        "ja": "英語版のために"
+      },
+      "explanationJa": "「adapt」は「（作品を）別の形に合わせて作り変える」。小説の映画化も adapt で表します。"
+    }
+  ]
+}

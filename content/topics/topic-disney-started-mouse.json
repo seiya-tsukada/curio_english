@@ -1,0 +1,167 @@
+{
+  "id": "topic-disney-started-mouse",
+  "categoryId": "famous-quotes",
+  "titleEn": "\"It Was All Started by a Mouse\"",
+  "titleJa": "ウォルト・ディズニー「すべては一匹のネズミから」",
+  "subtitleJa": "巨大なエンターテインメント帝国の原点を忘れなかった言葉。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-04",
+  "sentences": [
+    {
+      "id": "sent-disney-started-mouse-1",
+      "english": "Walt Disney built a huge entertainment company that began with cartoons.",
+      "japanese": "ウォルト・ディズニーは、アニメから始まった巨大なエンターテインメント企業を築きました。",
+      "additionalInfoEn": "He and his brother Roy started a small studio in Los Angeles in 1923.",
+      "additionalInfoJa": "彼と兄のロイは、1923年にロサンゼルスで小さなスタジオを始めました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "built",
+          "pos": "動詞",
+          "meaningJa": "築いた"
+        },
+        {
+          "word": "company",
+          "pos": "名詞",
+          "meaningJa": "会社"
+        },
+        {
+          "word": "cartoons",
+          "pos": "名詞",
+          "meaningJa": "アニメ、漫画映画（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began with ~",
+        "ja": "〜から始まった"
+      },
+      "explanationJa": "「begin with 〜」で「〜から始まる」。物事の出発点を説明するときに便利です。"
+    },
+    {
+      "id": "sent-disney-started-mouse-2",
+      "english": "In 1928, a cheerful character called Mickey Mouse became a big hit.",
+      "japanese": "1928年、ミッキーマウスという陽気なキャラクターが大ヒットしました。",
+      "additionalInfoEn": "Mickey starred in Steamboat Willie, one of the first cartoons with synchronized sound.",
+      "additionalInfoJa": "ミッキーは、映像と音がぴったり合った最初期のアニメのひとつ『蒸気船ウィリー』に主演しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "cheerful",
+          "pos": "形容詞",
+          "meaningJa": "陽気な、明るい"
+        },
+        {
+          "word": "character",
+          "pos": "名詞",
+          "meaningJa": "キャラクター、登場人物"
+        },
+        {
+          "word": "hit",
+          "pos": "名詞",
+          "meaningJa": "ヒット作、大当たり"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became a big hit",
+        "ja": "大ヒットした"
+      },
+      "explanationJa": "「a big hit」は「大ヒット」。映画や歌、商品などが大成功したときに使います。"
+    },
+    {
+      "id": "sent-disney-started-mouse-3",
+      "english": "Years later, Walt said on TV, \"It was all started by a mouse.\"",
+      "japanese": "何年も後、ウォルトはテレビで「すべては一匹のネズミから始まった」と語りました。",
+      "additionalInfoEn": "He said it on his TV show in 1954 while introducing his plans for Disneyland.",
+      "additionalInfoJa": "彼は1954年、自身のテレビ番組でディズニーランドの計画を紹介する中でこう話しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Years",
+          "pos": "名詞",
+          "meaningJa": "年（複数形）"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始められた"
+        },
+        {
+          "word": "mouse",
+          "pos": "名詞",
+          "meaningJa": "ネズミ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Years later",
+        "ja": "何年も後に"
+      },
+      "explanationJa": "「was started by 〜」は受け身で「〜によって始められた」という意味です。"
+    },
+    {
+      "id": "sent-disney-started-mouse-4",
+      "english": "He wanted people to remember the simple idea behind all his success.",
+      "japanese": "彼は、自分のすべての成功の裏にあるシンプルな原点を、人々に覚えていてほしかったのです。",
+      "additionalInfoEn": "Disneyland opened in California the following year, in 1955.",
+      "additionalInfoJa": "ディズニーランドはその翌年の1955年、カリフォルニアで開園しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "remember",
+          "pos": "動詞",
+          "meaningJa": "覚えている、思い出す"
+        },
+        {
+          "word": "simple",
+          "pos": "形容詞",
+          "meaningJa": "シンプルな、単純な"
+        },
+        {
+          "word": "success",
+          "pos": "名詞",
+          "meaningJa": "成功"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wanted people to ~",
+        "ja": "人々に〜してほしかった"
+      },
+      "explanationJa": "「want + 人 + to + 動詞」で「人に〜してほしい」という意味になります。"
+    },
+    {
+      "id": "sent-disney-started-mouse-5",
+      "english": "Surprisingly, Walt himself was the original voice of Mickey Mouse.",
+      "japanese": "意外なことに、ミッキーマウスの最初の声はウォルト本人でした。",
+      "additionalInfoEn": "He voiced Mickey for nearly 20 years, until 1947.",
+      "additionalInfoJa": "彼は1947年までのおよそ20年間、ミッキーの声を担当しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "himself",
+          "pos": "代名詞",
+          "meaningJa": "彼自身"
+        },
+        {
+          "word": "original",
+          "pos": "形容詞",
+          "meaningJa": "最初の、元の"
+        },
+        {
+          "word": "voice",
+          "pos": "名詞",
+          "meaningJa": "声"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the original voice",
+        "ja": "初代の声"
+      },
+      "explanationJa": "「himself」を名前の後ろに置くと「本人が、自ら」と強調する意味になります。"
+    }
+  ]
+}

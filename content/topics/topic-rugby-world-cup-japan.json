@@ -1,0 +1,167 @@
+{
+  "id": "topic-rugby-world-cup-japan",
+  "categoryId": "sports",
+  "titleEn": "Japan's Rugby World Cup in 2019",
+  "titleJa": "2019年、日本中が沸いたラグビーW杯",
+  "subtitleJa": "アジア初の大会で、日本代表が歴史を作りました。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-21",
+  "sentences": [
+    {
+      "id": "sent-rugby-world-cup-japan-1",
+      "english": "In 2019, Japan hosted the Rugby World Cup, the first one held in Asia.",
+      "japanese": "2019年、日本はラグビーワールドカップを開催しました。アジアで初めての大会です。",
+      "additionalInfoEn": "Matches were played in 12 cities across Japan, from Hokkaido to Kyushu.",
+      "additionalInfoJa": "試合は北海道から九州まで、日本全国の12都市で行われました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "hosted",
+          "pos": "動詞",
+          "meaningJa": "開催した、主催した"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "held",
+          "pos": "動詞",
+          "meaningJa": "開催された（holdの過去分詞）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the first one held in Asia",
+        "ja": "アジアで開かれた最初の大会"
+      },
+      "explanationJa": "「held in 〜」は過去分詞で後ろから名詞を説明し、「〜で開かれた」という意味になります。"
+    },
+    {
+      "id": "sent-rugby-world-cup-japan-2",
+      "english": "Japan's team, nicknamed the Brave Blossoms, shocked Ireland with a 19-12 win.",
+      "japanese": "「ブレイブ・ブロッサムズ」の愛称を持つ日本代表は、アイルランドに19対12で勝ち、世界を驚かせました。",
+      "additionalInfoEn": "Ireland was ranked among the best teams in the world before the tournament.",
+      "additionalInfoJa": "アイルランドは大会前、世界トップクラスのチームと評価されていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "nicknamed",
+          "pos": "動詞",
+          "meaningJa": "〜という愛称の"
+        },
+        {
+          "word": "shocked",
+          "pos": "動詞",
+          "meaningJa": "驚かせた"
+        },
+        {
+          "word": "win",
+          "pos": "名詞",
+          "meaningJa": "勝利"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "with a 19-12 win",
+        "ja": "19対12の勝利で"
+      },
+      "explanationJa": "「win」は動詞「勝つ」のほか、名詞で「勝利」としても使えます。"
+    },
+    {
+      "id": "sent-rugby-world-cup-japan-3",
+      "english": "They also beat Scotland and reached the quarterfinals for the first time.",
+      "japanese": "さらにスコットランドにも勝ち、初めて準々決勝に進出しました。",
+      "additionalInfoEn": "Japan won all four of its group matches.",
+      "additionalInfoJa": "日本はグループリーグの4試合すべてに勝ちました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "beat",
+          "pos": "動詞",
+          "meaningJa": "打ち負かした"
+        },
+        {
+          "word": "reached",
+          "pos": "動詞",
+          "meaningJa": "到達した"
+        },
+        {
+          "word": "quarterfinals",
+          "pos": "名詞",
+          "meaningJa": "準々決勝"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for the first time",
+        "ja": "初めて"
+      },
+      "explanationJa": "「quarter」は「4分の1」。ベスト8の試合が「quarterfinal」、準決勝は「semifinal」です。"
+    },
+    {
+      "id": "sent-rugby-world-cup-japan-4",
+      "english": "The team's slogan, \"One Team,\" became a popular phrase across Japan.",
+      "japanese": "チームのスローガン「ONE TEAM」は、日本中で人気の言葉になりました。",
+      "additionalInfoEn": "It even won Japan's buzzword of the year award in 2019.",
+      "additionalInfoJa": "2019年の新語・流行語大賞の年間大賞にも選ばれました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "slogan",
+          "pos": "名詞",
+          "meaningJa": "スローガン、標語"
+        },
+        {
+          "word": "popular",
+          "pos": "形容詞",
+          "meaningJa": "人気のある"
+        },
+        {
+          "word": "phrase",
+          "pos": "名詞",
+          "meaningJa": "言葉、フレーズ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "across Japan",
+        "ja": "日本中で"
+      },
+      "explanationJa": "「across + 場所」で「〜の至るところで」。「across the country（全国で）」もよく使います。"
+    },
+    {
+      "id": "sent-rugby-world-cup-japan-5",
+      "english": "Their journey ended against South Africa, who went on to win the trophy.",
+      "japanese": "彼らの快進撃は南アフリカ戦で終わりましたが、その南アフリカが優勝を果たしました。",
+      "additionalInfoEn": "Japan had famously beaten South Africa at the 2015 World Cup in England.",
+      "additionalInfoJa": "日本は2015年のイングランド大会で、南アフリカに勝ったことで知られています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "journey",
+          "pos": "名詞",
+          "meaningJa": "旅、道のり"
+        },
+        {
+          "word": "ended",
+          "pos": "動詞",
+          "meaningJa": "終わった"
+        },
+        {
+          "word": "went on to",
+          "pos": "句動詞",
+          "meaningJa": "その後〜した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "went on to win",
+        "ja": "その後優勝した"
+      },
+      "explanationJa": "「go on to + 動詞」で「（続けて）その後〜する」。物語の展開を伝えるのに便利です。"
+    }
+  ]
+}

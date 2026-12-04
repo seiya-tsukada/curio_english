@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-crunchyroll-streaming",
+  "categoryId": "anime",
+  "titleEn": "Crunchyroll: From Small Website to Anime Giant",
+  "titleJa": "クランチロール：小さなサイトから巨大アニメ配信へ",
+  "subtitleJa": "世界中の人が日本とほぼ同時にアニメを見られるようになった裏側。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-30",
+  "sentences": [
+    {
+      "id": "sent-anime-crunchyroll-streaming-1",
+      "english": "Today, many anime fans around the world watch new episodes online every week.",
+      "japanese": "今では、世界中の多くのアニメファンが、毎週ネットで新しいエピソードを見ています。",
+      "additionalInfoEn": "Some shows are streamed overseas within an hour of airing in Japan.",
+      "additionalInfoJa": "日本での放送から1時間以内に海外で配信される作品もあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "episodes",
+          "pos": "名詞",
+          "meaningJa": "（番組の）回"
+        },
+        {
+          "word": "online",
+          "pos": "副詞",
+          "meaningJa": "ネットで"
+        },
+        {
+          "word": "every",
+          "pos": "形容詞",
+          "meaningJa": "毎〜"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "around the world",
+        "ja": "世界中の"
+      },
+      "explanationJa": "「every week」で「毎週」。every の後ろの名詞は単数形にします。"
+    },
+    {
+      "id": "sent-anime-crunchyroll-streaming-2",
+      "english": "One of the biggest anime streaming services is called Crunchyroll.",
+      "japanese": "最大級のアニメ配信サービスの一つが、クランチロールです。",
+      "additionalInfoEn": "It started in California in 2006 and began offering officially licensed anime in 2009.",
+      "additionalInfoJa": "2006年にカリフォルニアで始まり、2009年から正式にライセンスを得たアニメの配信を始めました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "biggest",
+          "pos": "形容詞",
+          "meaningJa": "最大の"
+        },
+        {
+          "word": "streaming",
+          "pos": "名詞",
+          "meaningJa": "配信"
+        },
+        {
+          "word": "services",
+          "pos": "名詞",
+          "meaningJa": "サービス"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one of the biggest ~",
+        "ja": "最大級の〜の一つ"
+      },
+      "explanationJa": "「one of the + 最上級 + 複数名詞」で「最も〜なものの一つ」。よく使う形です。"
+    },
+    {
+      "id": "sent-anime-crunchyroll-streaming-3",
+      "english": "In 2021, the Japanese company Sony bought Crunchyroll for about 1.2 billion dollars.",
+      "japanese": "2021年、日本の企業ソニーがクランチロールを約12億ドルで買収しました。",
+      "additionalInfoEn": "Sony then combined it with Funimation, another anime service it owned.",
+      "additionalInfoJa": "ソニーはその後、自社が持っていた別のアニメ配信サービス「ファニメーション」と統合しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "company",
+          "pos": "名詞",
+          "meaningJa": "会社"
+        },
+        {
+          "word": "bought",
+          "pos": "動詞",
+          "meaningJa": "買った（buyの過去形）"
+        },
+        {
+          "word": "dollars",
+          "pos": "名詞",
+          "meaningJa": "ドル"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for about ~",
+        "ja": "約〜で"
+      },
+      "explanationJa": "「buy A for + 金額」で「Aを〜の金額で買う」。値段は for の後ろに置きます。"
+    },
+    {
+      "id": "sent-anime-crunchyroll-streaming-4",
+      "english": "Crunchyroll now has more than 15 million paying subscribers.",
+      "japanese": "クランチロールの有料会員は、今では1500万人を超えています。",
+      "additionalInfoEn": "Members can watch anime in many languages through subtitles and dubbing.",
+      "additionalInfoJa": "会員は字幕や吹き替えで、さまざまな言語でアニメを見ることができます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "now",
+          "pos": "副詞",
+          "meaningJa": "今では"
+        },
+        {
+          "word": "paying",
+          "pos": "形容詞",
+          "meaningJa": "お金を払っている"
+        },
+        {
+          "word": "subscribers",
+          "pos": "名詞",
+          "meaningJa": "会員、加入者"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "more than ~",
+        "ja": "〜より多い"
+      },
+      "explanationJa": "「subscriber」は定額サービスの「加入者」。YouTubeの「チャンネル登録者」もこの単語です。"
+    },
+    {
+      "id": "sent-anime-crunchyroll-streaming-5",
+      "english": "It even holds its own awards show, the Crunchyroll Anime Awards, every year.",
+      "japanese": "毎年「クランチロール・アニメアワード」という独自の授賞式まで開いています。",
+      "additionalInfoEn": "Since 2024, the awards ceremony has been held in Tokyo.",
+      "additionalInfoJa": "2024年からは、授賞式が東京で開かれています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "holds",
+          "pos": "動詞",
+          "meaningJa": "開催する"
+        },
+        {
+          "word": "own",
+          "pos": "形容詞",
+          "meaningJa": "独自の"
+        },
+        {
+          "word": "awards",
+          "pos": "名詞",
+          "meaningJa": "賞"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "its own ~",
+        "ja": "独自の〜"
+      },
+      "explanationJa": "「hold」は「持つ」のほか、「（イベントや会議を）開く」という意味でよく使われます。"
+    }
+  ]
+}

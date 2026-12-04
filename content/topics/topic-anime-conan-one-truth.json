@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-conan-one-truth",
+  "categoryId": "anime",
+  "titleEn": "\"One Truth Prevails!\": Detective Conan",
+  "titleJa": "「真実はいつもひとつ！」名探偵コナン",
+  "subtitleJa": "小さな体の名探偵と、毎年春の映画が記録を塗り替える理由。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-07",
+  "sentences": [
+    {
+      "id": "sent-anime-conan-one-truth-1",
+      "english": "Detective Conan is a mystery anime that has been on TV since 1996.",
+      "japanese": "「名探偵コナン」は、1996年からテレビで放送されているミステリーアニメです。",
+      "additionalInfoEn": "It has aired more than 1,000 episodes, and in the US it is also known as Case Closed.",
+      "additionalInfoJa": "これまでに1000話以上が放送され、アメリカでは『Case Closed』という名前でも知られています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "mystery",
+          "pos": "名詞",
+          "meaningJa": "ミステリー、謎"
+        },
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "since",
+          "pos": "前置詞",
+          "meaningJa": "〜以来"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "has been on TV since 1996",
+        "ja": "1996年からテレビで放送されている"
+      },
+      "explanationJa": "「have been + since 〜」で「〜からずっと…である」と、今も続いていることを表せます。"
+    },
+    {
+      "id": "sent-anime-conan-one-truth-2",
+      "english": "The hero, high school detective Shinichi Kudo, is suddenly turned into a small child.",
+      "japanese": "主人公の高校生探偵・工藤新一は、突然小さな子どもの姿にされてしまいます。",
+      "additionalInfoEn": "He hides his true identity and calls himself Conan Edogawa.",
+      "additionalInfoJa": "彼は正体を隠し、「江戸川コナン」と名乗ります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "suddenly",
+          "pos": "副詞",
+          "meaningJa": "突然"
+        },
+        {
+          "word": "turned into",
+          "pos": "句動詞",
+          "meaningJa": "〜に変えられた"
+        },
+        {
+          "word": "child",
+          "pos": "名詞",
+          "meaningJa": "子ども"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be turned into ~",
+        "ja": "〜に変えられる"
+      },
+      "explanationJa": "「turn into 〜」は「〜に変わる」。受け身の「be turned into」で「〜に変えられる」になります。"
+    },
+    {
+      "id": "sent-anime-conan-one-truth-3",
+      "english": "His name comes from two writers: Arthur Conan Doyle and Edogawa Ranpo.",
+      "japanese": "その名前は、アーサー・コナン・ドイルと江戸川乱歩という2人の作家に由来します。",
+      "additionalInfoEn": "Doyle created Sherlock Holmes, and Ranpo was a famous Japanese mystery writer.",
+      "additionalInfoJa": "ドイルはシャーロック・ホームズの生みの親で、乱歩は日本の有名な推理作家です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "comes from",
+          "pos": "句動詞",
+          "meaningJa": "〜に由来する"
+        },
+        {
+          "word": "writers",
+          "pos": "名詞",
+          "meaningJa": "作家たち"
+        },
+        {
+          "word": "name",
+          "pos": "名詞",
+          "meaningJa": "名前"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from ~",
+        "ja": "〜に由来する"
+      },
+      "explanationJa": "「come from 〜」は出身だけでなく、名前や言葉の「由来」を説明するときにも使えます。"
+    },
+    {
+      "id": "sent-anime-conan-one-truth-4",
+      "english": "When he solves a case, Conan says his famous line, \"There is only one truth!\"",
+      "japanese": "事件を解決するとき、コナンはおなじみのセリフ「真実はいつもひとつ！」を言います。",
+      "additionalInfoEn": "In Japanese, it is \"Shinjitsu wa itsumo hitotsu!\", and English versions often say \"One truth prevails!\"",
+      "additionalInfoJa": "日本語では「真実はいつもひとつ！」で、英語版では「One truth prevails!」と訳されることが多いです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "solves",
+          "pos": "動詞",
+          "meaningJa": "解決する"
+        },
+        {
+          "word": "case",
+          "pos": "名詞",
+          "meaningJa": "事件"
+        },
+        {
+          "word": "truth",
+          "pos": "名詞",
+          "meaningJa": "真実"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "solve a case",
+        "ja": "事件を解決する"
+      },
+      "explanationJa": "「case」は「箱、ケース」のほかに「事件、事例」という意味もあり、ミステリーでよく出てきます。"
+    },
+    {
+      "id": "sent-anime-conan-one-truth-5",
+      "english": "A new Conan movie comes out every April, and recent ones have broken box office records.",
+      "japanese": "コナンの新作映画は毎年4月に公開され、最近の作品は興行収入の記録を塗り替えています。",
+      "additionalInfoEn": "Several recent Conan movies have each earned more than 10 billion yen in Japan.",
+      "additionalInfoJa": "最近のコナン映画のうち何本もが、日本で興行収入100億円を超えています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "recent",
+          "pos": "形容詞",
+          "meaningJa": "最近の"
+        },
+        {
+          "word": "broken",
+          "pos": "動詞",
+          "meaningJa": "破った（breakの過去分詞）"
+        },
+        {
+          "word": "records",
+          "pos": "名詞",
+          "meaningJa": "記録"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "break a record",
+        "ja": "記録を破る"
+      },
+      "explanationJa": "「break a record」で「記録を破る」。現在完了の「have broken」で「（これまでに）破ってきた」となります。"
+    }
+  ]
+}

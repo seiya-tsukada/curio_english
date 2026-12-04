@@ -1,0 +1,167 @@
+{
+  "id": "topic-chainsaw-man-devil-hunter",
+  "categoryId": "manga",
+  "titleEn": "Chainsaw Man: A Hero With Very Small Dreams",
+  "titleJa": "チェンソーマン、ささやかな夢をもつ悪魔ハンター",
+  "subtitleJa": "借金まみれの少年と、チェンソーの悪魔の犬・ポチタの物語。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-09",
+  "sentences": [
+    {
+      "id": "sent-chainsaw-man-devil-hunter-1",
+      "english": "Chainsaw Man is a manga by Tatsuki Fujimoto that began in 2018.",
+      "japanese": "『チェンソーマン』は、2018年に始まった藤本タツキさんの漫画です。",
+      "additionalInfoEn": "Part 1 ran in Weekly Shonen Jump, and Part 2 moved to the Shonen Jump+ app in 2022.",
+      "additionalInfoJa": "第1部は「週刊少年ジャンプ」で連載され、第2部は2022年に「少年ジャンプ+」へ移りました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "began in 2018",
+        "ja": "2018年に始まった"
+      },
+      "explanationJa": "人の名前は英語では「名 + 姓」の順にすることが多いです（Tatsuki Fujimoto）。"
+    },
+    {
+      "id": "sent-chainsaw-man-devil-hunter-2",
+      "english": "The hero, Denji, is a poor teenager stuck with his late father's debt.",
+      "japanese": "主人公のデンジは、亡くなった父親の借金を背負わされた貧しい10代の少年です。",
+      "additionalInfoEn": "To pay it back, he hunts devils with his pet devil dog, Pochita.",
+      "additionalInfoJa": "それを返すため、彼はペットの悪魔の犬ポチタと一緒に悪魔を狩っています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "poor",
+          "pos": "形容詞",
+          "meaningJa": "貧しい"
+        },
+        {
+          "word": "stuck",
+          "pos": "形容詞",
+          "meaningJa": "（嫌なものを）抱えて抜け出せない"
+        },
+        {
+          "word": "debt",
+          "pos": "名詞",
+          "meaningJa": "借金"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stuck with ~",
+        "ja": "〜を押しつけられて"
+      },
+      "explanationJa": "「late」は人の前に置くと「亡くなった・故〜」という意味になります（his late father）。"
+    },
+    {
+      "id": "sent-chainsaw-man-devil-hunter-3",
+      "english": "Pochita has a chainsaw on its head and loves Denji very much.",
+      "japanese": "ポチタは頭にチェンソーがついていて、デンジのことが大好きです。",
+      "additionalInfoEn": "After a terrible attack, Pochita becomes part of Denji and gives him chainsaw powers.",
+      "additionalInfoJa": "ひどい襲撃の後、ポチタはデンジと一体になり、彼にチェンソーの力を与えます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "chainsaw",
+          "pos": "名詞",
+          "meaningJa": "チェーンソー"
+        },
+        {
+          "word": "head",
+          "pos": "名詞",
+          "meaningJa": "頭"
+        },
+        {
+          "word": "loves",
+          "pos": "動詞",
+          "meaningJa": "大好きだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "on its head",
+        "ja": "頭に"
+      },
+      "explanationJa": "動物や物を指すときは it / its を使います。ペットでも its が使われることがあります。"
+    },
+    {
+      "id": "sent-chainsaw-man-devil-hunter-4",
+      "english": "Unlike most heroes, Denji just dreams of eating bread with jam.",
+      "japanese": "多くのヒーローと違って、デンジの夢はジャムを塗ったパンを食べることです。",
+      "additionalInfoEn": "Readers love how honest and simple his wishes are in such a dark world.",
+      "additionalInfoJa": "読者は、こんなに暗い世界で彼の願いが正直でシンプルなところを愛しています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Unlike",
+          "pos": "前置詞",
+          "meaningJa": "〜と違って"
+        },
+        {
+          "word": "dreams",
+          "pos": "動詞",
+          "meaningJa": "夢見る"
+        },
+        {
+          "word": "bread",
+          "pos": "名詞",
+          "meaningJa": "パン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "dream of ~ing",
+        "ja": "〜することを夢見る"
+      },
+      "explanationJa": "「unlike + 名詞」で「〜と違って」。対比をするときに便利な前置詞です。"
+    },
+    {
+      "id": "sent-chainsaw-man-devil-hunter-5",
+      "english": "Fujimoto loves films, and many of his pages feel like movie scenes.",
+      "japanese": "藤本さんは映画が大好きで、彼の多くのページは映画の場面のように感じられます。",
+      "additionalInfoEn": "Fittingly, a Chainsaw Man movie about the Reze story came out in 2025.",
+      "additionalInfoJa": "まさにぴったりなことに、2025年には「レゼ篇」を描いたチェンソーマンの映画が公開されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "films",
+          "pos": "名詞",
+          "meaningJa": "映画"
+        },
+        {
+          "word": "pages",
+          "pos": "名詞",
+          "meaningJa": "ページ"
+        },
+        {
+          "word": "scenes",
+          "pos": "名詞",
+          "meaningJa": "場面"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "feel like ~",
+        "ja": "〜のように感じられる"
+      },
+      "explanationJa": "「feel like + 名詞」で「〜のように感じる」。It feels like summer.（夏みたいだ）"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-cowboy-bebop-see-you",
+  "categoryId": "anime",
+  "titleEn": "\"See You Space Cowboy\": Cowboy Bebop's Cool Goodbye",
+  "titleJa": "「SEE YOU SPACE COWBOY...」カウボーイビバップの別れのあいさつ",
+  "subtitleJa": "ジャズが鳴り響く宇宙の賞金稼ぎたちが、アメリカで愛された理由。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-01",
+  "sentences": [
+    {
+      "id": "sent-anime-cowboy-bebop-see-you-1",
+      "english": "Cowboy Bebop is a 1998 anime about bounty hunters traveling through space.",
+      "japanese": "「カウボーイビバップ」は、宇宙を旅する賞金稼ぎたちを描いた1998年のアニメです。",
+      "additionalInfoEn": "The story is set in the year 2071, when people live across the solar system.",
+      "additionalInfoJa": "物語の舞台は2071年で、人々は太陽系のあちこちで暮らしています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "bounty hunters",
+          "pos": "名詞",
+          "meaningJa": "賞金稼ぎ"
+        },
+        {
+          "word": "traveling",
+          "pos": "動詞",
+          "meaningJa": "旅している"
+        },
+        {
+          "word": "space",
+          "pos": "名詞",
+          "meaningJa": "宇宙"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "travel through space",
+        "ja": "宇宙を旅する"
+      },
+      "explanationJa": "「through」は「〜を通り抜けて」。「travel through 〜」で「〜を旅して回る」となります。"
+    },
+    {
+      "id": "sent-anime-cowboy-bebop-see-you-2",
+      "english": "Its jazzy music was composed by Yoko Kanno and her band, the Seatbelts.",
+      "japanese": "ジャズ調の音楽は、菅野よう子さんと彼女のバンド「シートベルツ」が作りました。",
+      "additionalInfoEn": "The fast opening theme, \"Tank!\", is still loved by jazz and anime fans.",
+      "additionalInfoJa": "スピード感あふれるオープニング曲「Tank!」は、今もジャズファンやアニメファンに愛されています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "jazzy",
+          "pos": "形容詞",
+          "meaningJa": "ジャズ風の"
+        },
+        {
+          "word": "composed",
+          "pos": "動詞",
+          "meaningJa": "作曲された"
+        },
+        {
+          "word": "band",
+          "pos": "名詞",
+          "meaningJa": "バンド"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was composed by ~",
+        "ja": "〜によって作曲された"
+      },
+      "explanationJa": "「compose」は「作曲する」。「composer」で「作曲家」になります。"
+    },
+    {
+      "id": "sent-anime-cowboy-bebop-see-you-3",
+      "english": "At the end of most episodes, the words \"See you space cowboy\" appear on screen.",
+      "japanese": "ほとんどの回の最後に、「SEE YOU SPACE COWBOY...」という言葉が画面に現れます。",
+      "additionalInfoEn": "The message works like a cool goodbye from the show to its viewers.",
+      "additionalInfoJa": "このメッセージは、作品から視聴者へのかっこいい別れのあいさつのような役割をしています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "episodes",
+          "pos": "名詞",
+          "meaningJa": "（番組の）回、話"
+        },
+        {
+          "word": "appear",
+          "pos": "動詞",
+          "meaningJa": "現れる"
+        },
+        {
+          "word": "screen",
+          "pos": "名詞",
+          "meaningJa": "画面"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at the end of ~",
+        "ja": "〜の最後に"
+      },
+      "explanationJa": "「at the end of 〜」は「〜の終わりに」。時間にも場所にも使える便利な表現です。"
+    },
+    {
+      "id": "sent-anime-cowboy-bebop-see-you-4",
+      "english": "The show calls its episodes \"sessions,\" like songs played by a jazz band.",
+      "japanese": "この作品では各話を「セッション」と呼びます。ジャズバンドが演奏する曲のようにです。",
+      "additionalInfoEn": "Many episode titles are nods to music, like \"Honky Tonk Women\" and \"Jupiter Jazz.\"",
+      "additionalInfoJa": "「ホンキー・トンク・ウィメン」や「ジュピター・ジャズ」など、多くのタイトルが音楽にちなんでいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "calls",
+          "pos": "動詞",
+          "meaningJa": "〜と呼ぶ"
+        },
+        {
+          "word": "sessions",
+          "pos": "名詞",
+          "meaningJa": "セッション、演奏の場"
+        },
+        {
+          "word": "played",
+          "pos": "動詞",
+          "meaningJa": "演奏された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "calls A B",
+        "ja": "AをBと呼ぶ"
+      },
+      "explanationJa": "「call A B」で「AをBと呼ぶ」。ここでは「各話をセッションと呼ぶ」という意味です。"
+    },
+    {
+      "id": "sent-anime-cowboy-bebop-see-you-5",
+      "english": "In 2001, it became one of the first anime shown on Adult Swim in the US.",
+      "japanese": "2001年、アメリカの「アダルトスイム」で最初に放送されたアニメの一つになりました。",
+      "additionalInfoEn": "Its success helped many Americans discover anime made for grown-ups.",
+      "additionalInfoJa": "その成功は、多くのアメリカ人が大人向けのアニメに出会うきっかけになりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "became",
+          "pos": "動詞",
+          "meaningJa": "〜になった"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "shown",
+          "pos": "動詞",
+          "meaningJa": "放送された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one of the first ~",
+        "ja": "最初の〜の一つ"
+      },
+      "explanationJa": "「one of the + 複数名詞」で「〜のうちの一つ」。名詞は必ず複数形にします。"
+    }
+  ]
+}

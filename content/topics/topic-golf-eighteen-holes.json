@@ -1,0 +1,167 @@
+{
+  "id": "topic-golf-eighteen-holes",
+  "categoryId": "sports",
+  "titleEn": "Why Golf Has 18 Holes",
+  "titleJa": "ゴルフが18ホールになったわけ",
+  "subtitleJa": "数字の由来は、スコットランドの古いコースにありました。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-27",
+  "sentences": [
+    {
+      "id": "sent-golf-eighteen-holes-1",
+      "english": "Have you ever wondered why a round of golf has 18 holes?",
+      "japanese": "ゴルフの1ラウンドがなぜ18ホールなのか、不思議に思ったことはありますか？",
+      "additionalInfoEn": "A round of golf can easily take four hours or more.",
+      "additionalInfoJa": "ゴルフの1ラウンドは、4時間以上かかることも珍しくありません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "wondered",
+          "pos": "動詞",
+          "meaningJa": "不思議に思った"
+        },
+        {
+          "word": "round",
+          "pos": "名詞",
+          "meaningJa": "（ゴルフの）1ラウンド"
+        },
+        {
+          "word": "holes",
+          "pos": "名詞",
+          "meaningJa": "ホール、穴"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Have you ever wondered",
+        "ja": "〜と思ったことはありますか"
+      },
+      "explanationJa": "「Have you ever + 過去分詞?」で「〜したことはありますか？」と経験を聞けます。"
+    },
+    {
+      "id": "sent-golf-eighteen-holes-2",
+      "english": "The answer comes from the Old Course at St Andrews in Scotland.",
+      "japanese": "答えは、スコットランドのセント・アンドリュースにある「オールドコース」にあります。",
+      "additionalInfoEn": "St Andrews is often called \"the home of golf.\"",
+      "additionalInfoJa": "セント・アンドリュースは「ゴルフの聖地（故郷）」とよく呼ばれます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "answer",
+          "pos": "名詞",
+          "meaningJa": "答え"
+        },
+        {
+          "word": "comes from",
+          "pos": "句動詞",
+          "meaningJa": "〜から来る"
+        },
+        {
+          "word": "Scotland",
+          "pos": "名詞",
+          "meaningJa": "スコットランド"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "The answer comes from",
+        "ja": "答えは〜にある"
+      },
+      "explanationJa": "「come from」は出身だけでなく、物事の「由来・原因」を言うときにも使えます。"
+    },
+    {
+      "id": "sent-golf-eighteen-holes-3",
+      "english": "In the 1700s, golfers there played 22 holes in a full round.",
+      "japanese": "1700年代、そこでのゴルファーは1ラウンドで22ホールをプレーしていました。",
+      "additionalInfoEn": "They played 11 holes out and then the same 11 holes back.",
+      "additionalInfoJa": "11ホールを行き、同じ11ホールを戻ってくる形でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "golfers",
+          "pos": "名詞",
+          "meaningJa": "ゴルファー"
+        },
+        {
+          "word": "played",
+          "pos": "動詞",
+          "meaningJa": "プレーした"
+        },
+        {
+          "word": "full",
+          "pos": "形容詞",
+          "meaningJa": "まるごとの、完全な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "In the 1700s",
+        "ja": "1700年代に"
+      },
+      "explanationJa": "「the 1700s」は「1700年代」。年代は「the + 数字 + s」で表します。"
+    },
+    {
+      "id": "sent-golf-eighteen-holes-4",
+      "english": "In 1764, some short holes were combined, leaving 18 holes in total.",
+      "japanese": "1764年、短いホールがいくつかまとめられ、合計18ホールになりました。",
+      "additionalInfoEn": "Other clubs slowly followed St Andrews, and 18 holes became the standard.",
+      "additionalInfoJa": "ほかのクラブも少しずつセント・アンドリュースにならい、18ホールが標準になりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "short",
+          "pos": "形容詞",
+          "meaningJa": "短い"
+        },
+        {
+          "word": "combined",
+          "pos": "動詞",
+          "meaningJa": "まとめられた、合わせられた"
+        },
+        {
+          "word": "total",
+          "pos": "名詞",
+          "meaningJa": "合計"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in total",
+        "ja": "合計で"
+      },
+      "explanationJa": "「, leaving 〜」は「その結果〜を残した」。結果を後ろに付け足す分詞の使い方です。"
+    },
+    {
+      "id": "sent-golf-eighteen-holes-5",
+      "english": "A popular story links 18 holes to a bottle of whisky, but it's a myth.",
+      "japanese": "18ホールをウイスキー1本と結びつける有名な話がありますが、それは作り話です。",
+      "additionalInfoEn": "The story says a bottle held 18 shots, one for each hole.",
+      "additionalInfoJa": "その話では、1本のボトルに18杯分入っていて、1ホールごとに1杯飲んだとされています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "popular",
+          "pos": "形容詞",
+          "meaningJa": "よく知られた、人気の"
+        },
+        {
+          "word": "links",
+          "pos": "動詞",
+          "meaningJa": "結びつける"
+        },
+        {
+          "word": "myth",
+          "pos": "名詞",
+          "meaningJa": "作り話、俗説"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "links A to B",
+        "ja": "AをBと結びつける"
+      },
+      "explanationJa": "「myth」は「神話」のほか、「広く信じられているが事実ではない話」という意味でよく使います。"
+    }
+  ]
+}

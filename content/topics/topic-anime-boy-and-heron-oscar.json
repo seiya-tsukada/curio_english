@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-boy-and-heron-oscar",
+  "categoryId": "anime",
+  "titleEn": "The Boy and the Heron: Ghibli's Second Oscar",
+  "titleJa": "「君たちはどう生きるか」ジブリ2度目のアカデミー賞",
+  "subtitleJa": "ほとんど宣伝しなかった宮崎駿の作品が、世界の頂点に立つまで。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-11-04",
+  "sentences": [
+    {
+      "id": "sent-anime-boy-and-heron-oscar-1",
+      "english": "The Boy and the Heron is a 2023 film written and directed by Hayao Miyazaki.",
+      "japanese": "「君たちはどう生きるか」（英題：The Boy and the Heron）は、宮崎駿さんが原作・脚本・監督を務めた2023年の映画です。",
+      "additionalInfoEn": "Miyazaki had announced his retirement in 2013, but he returned to make this film.",
+      "additionalInfoJa": "宮崎さんは2013年に引退を発表していましたが、この映画を作るために復帰しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "film",
+          "pos": "名詞",
+          "meaningJa": "映画"
+        },
+        {
+          "word": "written",
+          "pos": "動詞",
+          "meaningJa": "書かれた"
+        },
+        {
+          "word": "directed",
+          "pos": "動詞",
+          "meaningJa": "監督された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "written and directed by ~",
+        "ja": "〜が脚本・監督を務めた"
+      },
+      "explanationJa": "「written and directed by 〜」は、映画のクレジットでよく見る定番の表現です。"
+    },
+    {
+      "id": "sent-anime-boy-and-heron-oscar-2",
+      "english": "Its Japanese title borrows the name of a 1937 novel, \"How Do You Live?\"",
+      "japanese": "日本語のタイトルは、1937年の小説『君たちはどう生きるか』の題名を借りています。",
+      "additionalInfoEn": "The novel by Genzaburo Yoshino appears in the film, though the plot is Miyazaki's own.",
+      "additionalInfoJa": "吉野源三郎のこの小説は映画にも登場しますが、ストーリーは宮崎さんのオリジナルです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "title",
+          "pos": "名詞",
+          "meaningJa": "題名"
+        },
+        {
+          "word": "borrows",
+          "pos": "動詞",
+          "meaningJa": "借りる"
+        },
+        {
+          "word": "novel",
+          "pos": "名詞",
+          "meaningJa": "小説"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "borrows the name of ~",
+        "ja": "〜の名前を借りる"
+      },
+      "explanationJa": "「borrow」は「借りる」。お金や物だけでなく、名前やアイデアを借りるときにも使えます。"
+    },
+    {
+      "id": "sent-anime-boy-and-heron-oscar-3",
+      "english": "Remarkably, Studio Ghibli released it in Japan with almost no advertising beforehand.",
+      "japanese": "驚くべきことに、スタジオジブリは事前の宣伝をほとんどせずに日本で公開しました。",
+      "additionalInfoEn": "Before its release, fans saw only a single poster showing a mysterious bird.",
+      "additionalInfoJa": "公開前にファンが目にしたのは、謎めいた鳥が描かれたポスター1枚だけでした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Remarkably",
+          "pos": "副詞",
+          "meaningJa": "驚くべきことに"
+        },
+        {
+          "word": "advertising",
+          "pos": "名詞",
+          "meaningJa": "宣伝、広告"
+        },
+        {
+          "word": "beforehand",
+          "pos": "副詞",
+          "meaningJa": "事前に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "with almost no ~",
+        "ja": "〜をほとんどせずに"
+      },
+      "explanationJa": "「almost no + 名詞」で「ほとんど〜がない」。「no」を「almost」でやわらげています。"
+    },
+    {
+      "id": "sent-anime-boy-and-heron-oscar-4",
+      "english": "In 2024, it won the Academy Award for Best Animated Feature.",
+      "japanese": "2024年、この作品はアカデミー賞の長編アニメ映画賞を受賞しました。",
+      "additionalInfoEn": "Earlier that year, it had also won a Golden Globe in the same category.",
+      "additionalInfoJa": "同じ年のそれより前には、ゴールデングローブ賞の同じ部門も受賞していました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "won",
+          "pos": "動詞",
+          "meaningJa": "受賞した"
+        },
+        {
+          "word": "Animated",
+          "pos": "形容詞",
+          "meaningJa": "アニメーションの"
+        },
+        {
+          "word": "Feature",
+          "pos": "名詞",
+          "meaningJa": "長編映画"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "won the award for ~",
+        "ja": "〜部門の賞を受賞した"
+      },
+      "explanationJa": "「feature」は「特徴」のほか、映画の世界では「長編作品」という意味で使われます。"
+    },
+    {
+      "id": "sent-anime-boy-and-heron-oscar-5",
+      "english": "This made it Ghibli's second Oscar winner, more than twenty years after Spirited Away.",
+      "japanese": "これでジブリにとって2作目のオスカー受賞作となり、「千と千尋の神隠し」から20年以上がたっていました。",
+      "additionalInfoEn": "Miyazaki did not attend the ceremony, but fans around the world celebrated the win.",
+      "additionalInfoJa": "宮崎さんは授賞式に出席しませんでしたが、世界中のファンがこの受賞を祝いました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "made",
+          "pos": "動詞",
+          "meaningJa": "〜にした"
+        },
+        {
+          "word": "winner",
+          "pos": "名詞",
+          "meaningJa": "受賞作、勝者"
+        },
+        {
+          "word": "more than",
+          "pos": "副詞",
+          "meaningJa": "〜以上"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made it ~",
+        "ja": "それを〜にした"
+      },
+      "explanationJa": "「make + A + B」で「AをBにする」。ここでは「この受賞がそれを2作目の受賞作にした」という意味です。"
+    }
+  ]
+}

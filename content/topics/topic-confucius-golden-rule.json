@@ -1,0 +1,167 @@
+{
+  "id": "topic-confucius-golden-rule",
+  "categoryId": "famous-quotes",
+  "titleEn": "Confucius and the One-Word Rule for Life",
+  "titleJa": "孔子「己の欲せざる所は人に施す勿れ」",
+  "subtitleJa": "一生守るべきひと言は何か、と問われた孔子の答え。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-09",
+  "sentences": [
+    {
+      "id": "sent-confucius-golden-rule-1",
+      "english": "Confucius was a teacher in ancient China about 2,500 years ago.",
+      "japanese": "孔子は、約2500年前の古代中国にいた教師です。",
+      "additionalInfoEn": "His ideas about respect, family, and good leadership shaped East Asia for centuries.",
+      "additionalInfoJa": "敬意や家族、よいリーダーのあり方についての彼の考えは、何世紀にもわたって東アジアに影響を与えました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "teacher",
+          "pos": "名詞",
+          "meaningJa": "教師、先生"
+        },
+        {
+          "word": "ancient",
+          "pos": "形容詞",
+          "meaningJa": "古代の"
+        },
+        {
+          "word": "ago",
+          "pos": "副詞",
+          "meaningJa": "〜前に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "years ago",
+        "ja": "〜年前に"
+      },
+      "explanationJa": "「数字 + years ago」で「〜年前に」。「ago」は必ず期間の後ろに置きます。"
+    },
+    {
+      "id": "sent-confucius-golden-rule-2",
+      "english": "His students wrote down his sayings in a book called the Analects.",
+      "japanese": "弟子たちは、彼の言葉を『論語』という本に書き留めました。",
+      "additionalInfoEn": "Confucius did not write the book himself; it was put together after his death.",
+      "additionalInfoJa": "孔子自身がこの本を書いたわけではなく、彼の死後にまとめられました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "students",
+          "pos": "名詞",
+          "meaningJa": "弟子、生徒（複数形）"
+        },
+        {
+          "word": "sayings",
+          "pos": "名詞",
+          "meaningJa": "言葉、ことわざ（複数形）"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "〜と呼ばれる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wrote down",
+        "ja": "書き留めた"
+      },
+      "explanationJa": "「write down」で「書き留める、メモする」。授業や会議でもよく使う句動詞です。"
+    },
+    {
+      "id": "sent-confucius-golden-rule-3",
+      "english": "One student once asked for a single word to guide his whole life.",
+      "japanese": "ある弟子が、一生の指針となるひと言は何かと尋ねたことがあります。",
+      "additionalInfoEn": "The student was Zigong, one of his best-known followers.",
+      "additionalInfoJa": "その弟子は、孔子の有名な門人のひとり、子貢でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "single",
+          "pos": "形容詞",
+          "meaningJa": "たった一つの"
+        },
+        {
+          "word": "guide",
+          "pos": "動詞",
+          "meaningJa": "導く"
+        },
+        {
+          "word": "whole",
+          "pos": "形容詞",
+          "meaningJa": "全体の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "his whole life",
+        "ja": "彼の一生"
+      },
+      "explanationJa": "「a single + 名詞」で「たった一つの〜」と、数の少なさを強調できます。"
+    },
+    {
+      "id": "sent-confucius-golden-rule-4",
+      "english": "Confucius replied, \"What you do not wish for yourself, do not do to others.\"",
+      "japanese": "孔子は「自分がしてほしくないことは、他人にもしてはいけない」と答えました。",
+      "additionalInfoEn": "The original is 「己の欲せざる所は人に施す勿れ」, and the word he chose was 恕 (consideration).",
+      "additionalInfoJa": "原文は「己の欲せざる所は人に施す勿れ」で、彼が選んだひと言は「恕（思いやり）」でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "replied",
+          "pos": "動詞",
+          "meaningJa": "答えた"
+        },
+        {
+          "word": "wish",
+          "pos": "動詞",
+          "meaningJa": "望む"
+        },
+        {
+          "word": "others",
+          "pos": "代名詞",
+          "meaningJa": "他人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "do to others",
+        "ja": "他人に（何かを）する"
+      },
+      "explanationJa": "「What you do not wish 〜」の「what」は「〜なこと」という意味で、文の主題をつくっています。"
+    },
+    {
+      "id": "sent-confucius-golden-rule-5",
+      "english": "He spent years traveling between states, looking for a ruler who would follow his ideas.",
+      "japanese": "彼は、自分の考えを取り入れてくれる君主を探して、何年も国から国へと旅をしました。",
+      "additionalInfoEn": "Similar \"golden rules\" appear in many cultures and religions around the world.",
+      "additionalInfoJa": "似たような「黄金律」は、世界中の多くの文化や宗教に見られます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "spent",
+          "pos": "動詞",
+          "meaningJa": "費やした（spendの過去形）"
+        },
+        {
+          "word": "ruler",
+          "pos": "名詞",
+          "meaningJa": "支配者、君主"
+        },
+        {
+          "word": "follow",
+          "pos": "動詞",
+          "meaningJa": "従う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "spent years ~ing",
+        "ja": "何年も〜して過ごした"
+      },
+      "explanationJa": "「spend + 時間 + 動詞ing」で「〜して時間を過ごす」。動詞はing形になります。"
+    }
+  ]
+}

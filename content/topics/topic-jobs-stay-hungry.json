@@ -1,0 +1,167 @@
+{
+  "id": "topic-jobs-stay-hungry",
+  "categoryId": "famous-quotes",
+  "titleEn": "Where \"Stay Hungry, Stay Foolish\" Came From",
+  "titleJa": "スティーブ・ジョブズ「ハングリーであれ、愚かであれ」の出どころ",
+  "subtitleJa": "伝説のスピーチを締めくくった言葉には、元ネタがあった。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-15",
+  "sentences": [
+    {
+      "id": "sent-jobs-stay-hungry-1",
+      "english": "In 2005, Steve Jobs gave a speech to graduating students at Stanford University.",
+      "japanese": "2005年、スティーブ・ジョブズはスタンフォード大学の卒業生に向けてスピーチをしました。",
+      "additionalInfoEn": "The speech lasted about 15 minutes and later became hugely popular online.",
+      "additionalInfoJa": "スピーチは約15分で、のちにインターネット上で大人気になりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "gave",
+          "pos": "動詞",
+          "meaningJa": "（スピーチを）した（giveの過去形）"
+        },
+        {
+          "word": "speech",
+          "pos": "名詞",
+          "meaningJa": "スピーチ、演説"
+        },
+        {
+          "word": "graduating",
+          "pos": "形容詞",
+          "meaningJa": "卒業する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "gave a speech",
+        "ja": "スピーチをした"
+      },
+      "explanationJa": "スピーチを「する」は「do」ではなく「give a speech」や「make a speech」と言います。"
+    },
+    {
+      "id": "sent-jobs-stay-hungry-2",
+      "english": "He told three stories from his life, including dropping out of college.",
+      "japanese": "彼は、大学を中退したことも含め、自分の人生から3つの話をしました。",
+      "additionalInfoEn": "After leaving Reed College, he kept attending a calligraphy class, which later shaped the Mac's fonts.",
+      "additionalInfoJa": "リード大学をやめた後も書道（カリグラフィー）の授業に通い続け、それがのちにMacのフォントに生かされました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "stories",
+          "pos": "名詞",
+          "meaningJa": "話、物語（複数形）"
+        },
+        {
+          "word": "including",
+          "pos": "前置詞",
+          "meaningJa": "〜を含めて"
+        },
+        {
+          "word": "dropping",
+          "pos": "動詞",
+          "meaningJa": "（drop outで）中退すること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "dropping out of ~",
+        "ja": "〜を中退すること"
+      },
+      "explanationJa": "「drop out of + 学校」で「〜を中退する」。句動詞としてまとめて覚えましょう。"
+    },
+    {
+      "id": "sent-jobs-stay-hungry-3",
+      "english": "He ended the speech with the words, \"Stay hungry. Stay foolish.\"",
+      "japanese": "彼はスピーチを「ハングリーであれ。愚かであれ」という言葉で締めくくりました。",
+      "additionalInfoEn": "He said he had always wished this for himself, and now wished it for the students.",
+      "additionalInfoJa": "彼は、これはずっと自分自身に願ってきたことで、今は卒業生にも願っていると話しました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "ended",
+          "pos": "動詞",
+          "meaningJa": "終えた"
+        },
+        {
+          "word": "hungry",
+          "pos": "形容詞",
+          "meaningJa": "空腹の、貪欲な"
+        },
+        {
+          "word": "foolish",
+          "pos": "形容詞",
+          "meaningJa": "愚かな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "ended A with B",
+        "ja": "AをBで締めくくった"
+      },
+      "explanationJa": "「stay + 形容詞」で「〜のままでいる」。「Stay safe.（気をつけてね）」も同じ形です。"
+    },
+    {
+      "id": "sent-jobs-stay-hungry-4",
+      "english": "But the words were not his own; they came from a publication he loved.",
+      "japanese": "でもこの言葉は彼自身のものではなく、彼が愛読していた出版物から来ていました。",
+      "additionalInfoEn": "They were printed on the back cover of the final 1974 issue of the Whole Earth Catalog.",
+      "additionalInfoJa": "その言葉は、1974年の『ホール・アース・カタログ』最終号の裏表紙に書かれていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "own",
+          "pos": "形容詞",
+          "meaningJa": "自分自身の"
+        },
+        {
+          "word": "came",
+          "pos": "動詞",
+          "meaningJa": "来た"
+        },
+        {
+          "word": "publication",
+          "pos": "名詞",
+          "meaningJa": "出版物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "came from ~",
+        "ja": "〜から来た"
+      },
+      "explanationJa": "「come from 〜」は「〜出身だ」のほか、「（言葉やアイデアが）〜に由来する」という意味でも使います。"
+    },
+    {
+      "id": "sent-jobs-stay-hungry-5",
+      "english": "The message encourages people to stay curious and not fear looking silly.",
+      "japanese": "このメッセージは、好奇心を持ち続け、ばかに見えることを恐れるなと人々を励ましています。",
+      "additionalInfoEn": "In the speech, Jobs described the catalog as a kind of Google in paperback form.",
+      "additionalInfoJa": "スピーチの中でジョブズは、このカタログを「紙の本になったGoogleのようなもの」と表現しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "encourages",
+          "pos": "動詞",
+          "meaningJa": "励ます、促す"
+        },
+        {
+          "word": "curious",
+          "pos": "形容詞",
+          "meaningJa": "好奇心のある"
+        },
+        {
+          "word": "silly",
+          "pos": "形容詞",
+          "meaningJa": "ばかげた、間抜けな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "encourages people to ~",
+        "ja": "人々に〜するよう励ます"
+      },
+      "explanationJa": "「encourage + 人 + to + 動詞」で「人が〜するよう励ます、背中を押す」という意味です。"
+    }
+  ]
+}

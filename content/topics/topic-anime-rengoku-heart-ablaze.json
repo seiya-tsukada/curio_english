@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-rengoku-heart-ablaze",
+  "categoryId": "anime",
+  "titleEn": "\"Set Your Heart Ablaze\": Rengoku in Mugen Train",
+  "titleJa": "「心を燃やせ」煉獄杏寿郎と『無限列車編』",
+  "subtitleJa": "炎の剣士の言葉が、日本の映画史を塗り替えた作品とともに広まった。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-20",
+  "sentences": [
+    {
+      "id": "sent-anime-rengoku-heart-ablaze-1",
+      "english": "Demon Slayer: Mugen Train is a 2020 anime film made by the studio ufotable.",
+      "japanese": "『劇場版「鬼滅の刃」無限列車編』は、ufotableが制作した2020年のアニメ映画です。",
+      "additionalInfoEn": "It continues the TV anime about Tanjiro, a boy who fights demons to save his sister.",
+      "additionalInfoJa": "妹を救うために鬼と戦う少年・炭治郎を描いたテレビアニメの続きです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "anime",
+          "pos": "名詞",
+          "meaningJa": "アニメ"
+        },
+        {
+          "word": "made",
+          "pos": "動詞",
+          "meaningJa": "作られた"
+        },
+        {
+          "word": "studio",
+          "pos": "名詞",
+          "meaningJa": "スタジオ、制作会社"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made by ~",
+        "ja": "〜によって作られた"
+      },
+      "explanationJa": "「名詞 + made by 〜」で「〜が作った…」と、後ろから名詞を説明できます。"
+    },
+    {
+      "id": "sent-anime-rengoku-heart-ablaze-2",
+      "english": "In the film, Tanjiro and his friends board a train with Kyojuro Rengoku.",
+      "japanese": "映画では、炭治郎たちが煉獄杏寿郎と一緒に列車に乗り込みます。",
+      "additionalInfoEn": "Rengoku is the Flame Hashira, one of the strongest swordsmen in the Demon Slayer Corps.",
+      "additionalInfoJa": "煉獄は「炎柱」で、鬼殺隊の中でも最強クラスの剣士の一人です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "board",
+          "pos": "動詞",
+          "meaningJa": "乗り込む"
+        },
+        {
+          "word": "train",
+          "pos": "名詞",
+          "meaningJa": "列車"
+        },
+        {
+          "word": "friends",
+          "pos": "名詞",
+          "meaningJa": "仲間たち"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "board a train",
+        "ja": "列車に乗り込む"
+      },
+      "explanationJa": "「board」は名詞の「板」のほか、動詞で「（乗り物に）乗る」という意味があります。"
+    },
+    {
+      "id": "sent-anime-rengoku-heart-ablaze-3",
+      "english": "Rengoku is loud and cheerful, and he eats boxed lunches with great energy.",
+      "japanese": "煉獄は声が大きく陽気で、駅弁をものすごい勢いで食べます。",
+      "additionalInfoEn": "Fans love the scene where he eats one bento after another on the train.",
+      "additionalInfoJa": "列車で弁当を次々とたいらげる場面は、ファンに大人気です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "loud",
+          "pos": "形容詞",
+          "meaningJa": "声が大きい"
+        },
+        {
+          "word": "cheerful",
+          "pos": "形容詞",
+          "meaningJa": "陽気な、明るい"
+        },
+        {
+          "word": "energy",
+          "pos": "名詞",
+          "meaningJa": "元気、勢い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "with great energy",
+        "ja": "ものすごい勢いで"
+      },
+      "explanationJa": "「with + 名詞」で様子を表せます。「with great energy」は「元気いっぱいに」という意味です。"
+    },
+    {
+      "id": "sent-anime-rengoku-heart-ablaze-4",
+      "english": "His famous words, \"Set your heart ablaze,\" encourage Tanjiro to keep going.",
+      "japanese": "「心を燃やせ」という彼の有名な言葉は、炭治郎に前へ進み続ける力を与えます。",
+      "additionalInfoEn": "The original Japanese is \"Kokoro wo moyase,\" which literally means \"burn your heart.\"",
+      "additionalInfoJa": "元の日本語は「心を燃やせ」で、文字どおりには「心を燃やせ」という意味です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "ablaze",
+          "pos": "形容詞",
+          "meaningJa": "燃え上がって"
+        },
+        {
+          "word": "encourage",
+          "pos": "動詞",
+          "meaningJa": "励ます"
+        },
+        {
+          "word": "keep going",
+          "pos": "句動詞",
+          "meaningJa": "進み続ける"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "keep going",
+        "ja": "がんばり続ける"
+      },
+      "explanationJa": "「encourage + 人 + to 〜」で「人を〜するよう励ます」。「keep going」は「止まらず続ける」です。"
+    },
+    {
+      "id": "sent-anime-rengoku-heart-ablaze-5",
+      "english": "The film earned more than 40 billion yen and became Japan's highest-grossing movie at the time.",
+      "japanese": "この映画は400億円以上の興行収入をあげ、当時の日本の歴代興行収入1位になりました。",
+      "additionalInfoEn": "It passed Spirited Away, which had held the record since 2001.",
+      "additionalInfoJa": "2001年から記録を保持していた「千と千尋の神隠し」を抜いたのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "earned",
+          "pos": "動詞",
+          "meaningJa": "稼いだ"
+        },
+        {
+          "word": "billion",
+          "pos": "名詞",
+          "meaningJa": "10億"
+        },
+        {
+          "word": "highest-grossing",
+          "pos": "形容詞",
+          "meaningJa": "興行収入が最も高い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at the time",
+        "ja": "当時"
+      },
+      "explanationJa": "「at the time」は「その当時は」。今とは状況が違うかもしれないことを示せます。"
+    }
+  ]
+}

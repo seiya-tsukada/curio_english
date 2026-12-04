@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-infinity-castle-records",
+  "categoryId": "anime",
+  "titleEn": "Demon Slayer: Infinity Castle and Its Record-Breaking Run",
+  "titleJa": "「鬼滅の刃」無限城編、記録ずくめの大ヒット",
+  "subtitleJa": "三部作の第一章が、日本でも海外でも映画館を満員にした。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-07-22",
+  "sentences": [
+    {
+      "id": "sent-anime-infinity-castle-records-1",
+      "english": "In July 2025, Demon Slayer: Infinity Castle opened in Japanese theaters.",
+      "japanese": "2025年7月、『劇場版「鬼滅の刃」無限城編』が日本の映画館で公開されました。",
+      "additionalInfoEn": "It is the first part of a planned trilogy of films that adapts the story's final battle.",
+      "additionalInfoJa": "これは、物語の最終決戦を描く3部作として計画された映画の第1章です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "opened",
+          "pos": "動詞",
+          "meaningJa": "公開された"
+        },
+        {
+          "word": "theaters",
+          "pos": "名詞",
+          "meaningJa": "映画館"
+        },
+        {
+          "word": "Japanese",
+          "pos": "形容詞",
+          "meaningJa": "日本の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "opened in theaters",
+        "ja": "映画館で公開された"
+      },
+      "explanationJa": "映画が「公開される」は open を使えます。「open in theaters」で「劇場公開される」です。"
+    },
+    {
+      "id": "sent-anime-infinity-castle-records-2",
+      "english": "Like the TV anime, it was produced by ufotable, a studio admired for its dazzling action scenes.",
+      "japanese": "テレビアニメと同じく、まばゆいアクションシーンで高く評価されるufotableが制作しました。",
+      "additionalInfoEn": "The studio is known for blending hand-drawn characters with detailed digital effects.",
+      "additionalInfoJa": "このスタジオは、手描きのキャラクターと精巧なデジタル効果を組み合わせることで知られています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 25,
+      "vocabulary": [
+        {
+          "word": "produced",
+          "pos": "動詞",
+          "meaningJa": "制作された"
+        },
+        {
+          "word": "admired",
+          "pos": "動詞",
+          "meaningJa": "称賛される"
+        },
+        {
+          "word": "dazzling",
+          "pos": "形容詞",
+          "meaningJa": "まばゆい、目をみはる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "admired for ~",
+        "ja": "〜で称賛されている"
+      },
+      "explanationJa": "「be admired for 〜」で「〜のことで尊敬・称賛されている」。for の後に理由を置きます。"
+    },
+    {
+      "id": "sent-anime-infinity-castle-records-3",
+      "english": "It set Japan's opening weekend record, earning over five billion yen in three days.",
+      "japanese": "公開から3日間で50億円以上を稼ぎ、日本の初週末の興行記録を打ち立てました。",
+      "additionalInfoEn": "That broke the previous record held by Mugen Train, the earlier Demon Slayer film.",
+      "additionalInfoJa": "これは、前作『無限列車編』が持っていたそれまでの記録を破るものでした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "set",
+          "pos": "動詞",
+          "meaningJa": "（記録を）打ち立てた"
+        },
+        {
+          "word": "record",
+          "pos": "名詞",
+          "meaningJa": "記録"
+        },
+        {
+          "word": "earning",
+          "pos": "動詞",
+          "meaningJa": "稼ぎながら"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "set a record",
+        "ja": "記録を作る"
+      },
+      "explanationJa": "「set a record」で「記録を作る」、「break a record」で「記録を破る」。セットで覚えましょう。"
+    },
+    {
+      "id": "sent-anime-infinity-castle-records-4",
+      "english": "When it reached North America in September, it debuted at number one at the box office.",
+      "japanese": "9月に北米で公開されると、興行ランキングで初登場1位になりました。",
+      "additionalInfoEn": "Its opening was the biggest ever for an anime film in the United States.",
+      "additionalInfoJa": "そのオープニング成績は、アメリカでのアニメ映画として史上最高でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "reached",
+          "pos": "動詞",
+          "meaningJa": "到達した、届いた"
+        },
+        {
+          "word": "debuted",
+          "pos": "動詞",
+          "meaningJa": "初登場した"
+        },
+        {
+          "word": "box office",
+          "pos": "名詞",
+          "meaningJa": "興行成績、チケット売り場"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "debuted at number one",
+        "ja": "初登場1位になった"
+      },
+      "explanationJa": "「debut」は「デビューする、初登場する」。最後の t は発音しないのがポイントです。"
+    },
+    {
+      "id": "sent-anime-infinity-castle-records-5",
+      "english": "By late 2025, it had become the highest-grossing Japanese film ever worldwide.",
+      "japanese": "2025年の終わりまでに、世界で最も興行収入の高い日本映画になっていました。",
+      "additionalInfoEn": "It passed Mugen Train, which had held that global record since 2020.",
+      "additionalInfoJa": "2020年から世界記録を持っていた『無限列車編』を抜いたのです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "highest-grossing",
+          "pos": "形容詞",
+          "meaningJa": "興行収入が最も高い"
+        },
+        {
+          "word": "ever",
+          "pos": "副詞",
+          "meaningJa": "これまでで"
+        },
+        {
+          "word": "worldwide",
+          "pos": "副詞",
+          "meaningJa": "世界中で"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "By late 2025",
+        "ja": "2025年の終わりまでに"
+      },
+      "explanationJa": "「By + 時」と過去完了「had become」を組み合わせると「その時までにはもう〜になっていた」となります。"
+    }
+  ]
+}

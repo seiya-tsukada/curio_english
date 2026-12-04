@@ -1,0 +1,167 @@
+{
+  "id": "topic-kagurabachi-meme-to-hit",
+  "categoryId": "manga",
+  "titleEn": "Kagurabachi: From Internet Meme to Real Hit",
+  "titleJa": "カグラバチ、ネットのミームから本物のヒット作へ",
+  "subtitleJa": "連載前からなぜか海外で大盛り上がり。ネタから始まった人気が本物になるまで。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-11-26",
+  "sentences": [
+    {
+      "id": "sent-kagurabachi-meme-to-hit-1",
+      "english": "Kagurabachi is a sword-action manga by Takeru Hokazono that began in 2023.",
+      "japanese": "『カグラバチ』は、2023年に始まった外薗健さんの刀アクション漫画です。",
+      "additionalInfoEn": "It started in Weekly Shonen Jump in September 2023 as the creator's first series.",
+      "additionalInfoJa": "2023年9月に「週刊少年ジャンプ」で始まった、作者にとって初めての連載作品です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "sword",
+          "pos": "名詞",
+          "meaningJa": "刀、剣"
+        },
+        {
+          "word": "action",
+          "pos": "名詞",
+          "meaningJa": "アクション"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a sword-action manga",
+        "ja": "刀アクション漫画"
+      },
+      "explanationJa": "ハイフンでつないだ「sword-action」は、1つの形容詞のように名詞を説明します。"
+    },
+    {
+      "id": "sent-kagurabachi-meme-to-hit-2",
+      "english": "Its hero, Chihiro, seeks revenge with a magical katana made by his father.",
+      "japanese": "主人公のチヒロは、父が作った妖刀を手に復讐を誓います。",
+      "additionalInfoEn": "His father was a famous swordsmith who forged powerful enchanted blades.",
+      "additionalInfoJa": "彼の父は、強力な妖刀を打った有名な刀匠でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "seeks",
+          "pos": "動詞",
+          "meaningJa": "求める"
+        },
+        {
+          "word": "revenge",
+          "pos": "名詞",
+          "meaningJa": "復讐"
+        },
+        {
+          "word": "magical",
+          "pos": "形容詞",
+          "meaningJa": "魔法の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "seek revenge",
+        "ja": "復讐を求める"
+      },
+      "explanationJa": "「seek」は「探し求める」。少し硬い語で、seek revenge / seek help のように使います。"
+    },
+    {
+      "id": "sent-kagurabachi-meme-to-hit-3",
+      "english": "Before its first chapter even came out, fans overseas started joking about it online.",
+      "japanese": "第1話が出る前から、海外のファンがネット上でこの作品をネタにし始めていました。",
+      "additionalInfoEn": "They posted memes pretending it was already a legendary masterpiece.",
+      "additionalInfoJa": "彼らは、すでに伝説的な名作であるかのようにふるまうミームを投稿しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "chapter",
+          "pos": "名詞",
+          "meaningJa": "（漫画の）話"
+        },
+        {
+          "word": "overseas",
+          "pos": "副詞",
+          "meaningJa": "海外で"
+        },
+        {
+          "word": "joking",
+          "pos": "動詞",
+          "meaningJa": "冗談を言う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "came out",
+        "ja": "出た、公開された"
+      },
+      "explanationJa": "「overseas」は「海外の・海外で」。fans overseas で「海外のファン」になります。"
+    },
+    {
+      "id": "sent-kagurabachi-meme-to-hit-4",
+      "english": "Surprisingly, when readers actually started reading it, many found it genuinely exciting.",
+      "japanese": "驚くことに、読者が実際に読み始めると、多くの人が本気でおもしろいと感じました。",
+      "additionalInfoEn": "The joke hype turned into real fans, and its English version gained wide attention.",
+      "additionalInfoJa": "ネタとしての盛り上がりが本物のファンに変わり、英語版も大きな注目を集めました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "actually",
+          "pos": "副詞",
+          "meaningJa": "実際に"
+        },
+        {
+          "word": "found",
+          "pos": "動詞",
+          "meaningJa": "〜だと感じた（findの過去形）"
+        },
+        {
+          "word": "genuinely",
+          "pos": "副詞",
+          "meaningJa": "本当に、心から"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "find it + 形容詞",
+        "ja": "それが〜だと感じる"
+      },
+      "explanationJa": "「find + 物 + 形容詞」で「物が〜だとわかる・感じる」。I found the book interesting. など。"
+    },
+    {
+      "id": "sent-kagurabachi-meme-to-hit-5",
+      "english": "In 2024, it won first place in the print category of the Next Manga Award.",
+      "japanese": "2024年、この作品は「次にくるマンガ大賞」のコミックス部門で1位を獲得しました。",
+      "additionalInfoEn": "The award is decided by votes from readers, showing how much its fan base has grown.",
+      "additionalInfoJa": "この賞は読者の投票で決まるため、ファンがどれほど増えたかを示しています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "won",
+          "pos": "動詞",
+          "meaningJa": "獲得した"
+        },
+        {
+          "word": "place",
+          "pos": "名詞",
+          "meaningJa": "順位"
+        },
+        {
+          "word": "category",
+          "pos": "名詞",
+          "meaningJa": "部門"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "first place",
+        "ja": "1位"
+      },
+      "explanationJa": "「first place」で「1位」。second place（2位）のように順位を言えます。"
+    }
+  ]
+}

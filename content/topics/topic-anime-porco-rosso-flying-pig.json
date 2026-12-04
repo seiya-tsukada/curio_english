@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-porco-rosso-flying-pig",
+  "categoryId": "anime",
+  "titleEn": "Porco Rosso: \"A Pig That Doesn't Fly...\"",
+  "titleJa": "「飛ばねぇ豚はただの豚だ」紅の豚の名ゼリフ",
+  "subtitleJa": "もともと機内上映用の短編だった、ジブリの空の冒険。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-26",
+  "sentences": [
+    {
+      "id": "sent-anime-porco-rosso-flying-pig-1",
+      "english": "Porco Rosso is a 1992 Studio Ghibli film about a pilot who looks like a pig.",
+      "japanese": "「紅の豚」は、豚の姿をしたパイロットを描いた1992年のスタジオジブリ作品です。",
+      "additionalInfoEn": "His name means \"red pig\" in Italian, and he flies a bright red seaplane.",
+      "additionalInfoJa": "彼の名前はイタリア語で「赤い豚」という意味で、真っ赤な飛行艇に乗っています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "pilot",
+          "pos": "名詞",
+          "meaningJa": "パイロット"
+        },
+        {
+          "word": "looks",
+          "pos": "動詞",
+          "meaningJa": "〜のように見える"
+        },
+        {
+          "word": "pig",
+          "pos": "名詞",
+          "meaningJa": "豚"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "looks like ~",
+        "ja": "〜のように見える"
+      },
+      "explanationJa": "「look like + 名詞」で「〜のように見える、〜に似ている」という意味です。"
+    },
+    {
+      "id": "sent-anime-porco-rosso-flying-pig-2",
+      "english": "The story takes place over the Adriatic Sea, near Italy, in the 1920s.",
+      "japanese": "物語の舞台は、1920年代のイタリア近くのアドリア海の上空です。",
+      "additionalInfoEn": "Porco works as a bounty hunter, chasing sky pirates for money.",
+      "additionalInfoJa": "ポルコは賞金稼ぎとして、お金のために空賊を追いかけています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "takes place",
+          "pos": "句動詞",
+          "meaningJa": "起こる、舞台となる"
+        },
+        {
+          "word": "near",
+          "pos": "前置詞",
+          "meaningJa": "〜の近くに"
+        },
+        {
+          "word": "story",
+          "pos": "名詞",
+          "meaningJa": "物語"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "takes place",
+        "ja": "（物語が）展開する"
+      },
+      "explanationJa": "「take place」は「行われる、起こる」。物語の舞台を説明するときにも便利です。"
+    },
+    {
+      "id": "sent-anime-porco-rosso-flying-pig-3",
+      "english": "In one scene, Porco says, \"A pig that doesn't fly is just a pig.\"",
+      "japanese": "ある場面で、ポルコは「飛ばねぇ豚はただの豚だ」と言います。",
+      "additionalInfoEn": "The original Japanese line is \"Tobanee buta wa tada no buta da.\"",
+      "additionalInfoJa": "日本語の元のセリフは「飛ばねぇ豚はただの豚だ」です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "scene",
+          "pos": "名詞",
+          "meaningJa": "場面"
+        },
+        {
+          "word": "fly",
+          "pos": "動詞",
+          "meaningJa": "飛ぶ"
+        },
+        {
+          "word": "just",
+          "pos": "副詞",
+          "meaningJa": "ただの、単なる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "just a ~",
+        "ja": "ただの〜"
+      },
+      "explanationJa": "「a pig that doesn't fly」の that は関係代名詞で、「飛ばない（豚）」と後ろから説明しています。"
+    },
+    {
+      "id": "sent-anime-porco-rosso-flying-pig-4",
+      "english": "Many fans see the line as a sign of Porco's pride in flying.",
+      "japanese": "多くのファンは、このセリフを空を飛ぶことへのポルコの誇りの表れだと受け止めています。",
+      "additionalInfoEn": "In Japan, people sometimes quote it when they talk about sticking to their passion.",
+      "additionalInfoJa": "日本では、自分の情熱を貫くことについて話すときに、このセリフが引用されることがあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "see",
+          "pos": "動詞",
+          "meaningJa": "〜を…とみなす"
+        },
+        {
+          "word": "sign",
+          "pos": "名詞",
+          "meaningJa": "しるし、表れ"
+        },
+        {
+          "word": "pride",
+          "pos": "名詞",
+          "meaningJa": "誇り"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "see A as B",
+        "ja": "AをBとみなす"
+      },
+      "explanationJa": "「see A as B」は「AをBだと考える・みなす」。see は「見る」以外にもこんな使い方があります。"
+    },
+    {
+      "id": "sent-anime-porco-rosso-flying-pig-5",
+      "english": "Surprisingly, the film was first planned as a short movie for airplane passengers.",
+      "japanese": "驚くことに、この映画はもともと飛行機の乗客向けの短編として企画されていました。",
+      "additionalInfoEn": "It began as an in-flight film for Japan Airlines and then grew into a full movie.",
+      "additionalInfoJa": "日本航空の機内上映用の作品として始まり、その後、長編映画へと発展しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Surprisingly",
+          "pos": "副詞",
+          "meaningJa": "驚くことに"
+        },
+        {
+          "word": "planned",
+          "pos": "動詞",
+          "meaningJa": "計画された"
+        },
+        {
+          "word": "passengers",
+          "pos": "名詞",
+          "meaningJa": "乗客"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was first planned as ~",
+        "ja": "最初は〜として計画された"
+      },
+      "explanationJa": "「Surprisingly,」を文頭に置くと、「意外なことに」という話の盛り上がりを作れます。"
+    }
+  ]
+}

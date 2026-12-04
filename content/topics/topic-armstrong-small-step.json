@@ -1,0 +1,167 @@
+{
+  "id": "topic-armstrong-small-step",
+  "categoryId": "famous-quotes",
+  "titleEn": "Neil Armstrong's First Words on the Moon",
+  "titleJa": "アームストロング船長、月面での第一声",
+  "subtitleJa": "「小さな一歩」の言葉と、そこに隠れた小さな謎。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-31",
+  "sentences": [
+    {
+      "id": "sent-armstrong-small-step-1",
+      "english": "In July 1969, Neil Armstrong became the first person to walk on the Moon.",
+      "japanese": "1969年7月、ニール・アームストロングは月面を歩いた最初の人間になりました。",
+      "additionalInfoEn": "He climbed down the ladder of the lunar module, which was named Eagle.",
+      "additionalInfoJa": "彼は「イーグル」と名づけられた月着陸船のはしごを降りていきました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "became",
+          "pos": "動詞",
+          "meaningJa": "〜になった"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "walk",
+          "pos": "動詞",
+          "meaningJa": "歩く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the first person to ~",
+        "ja": "〜した最初の人"
+      },
+      "explanationJa": "「the first person to + 動詞」で「〜した最初の人」という意味になります。歴史の話でよく使います。"
+    },
+    {
+      "id": "sent-armstrong-small-step-2",
+      "english": "His first words were, \"That's one small step for man, one giant leap for mankind.\"",
+      "japanese": "彼の第一声は「これは人間にとっては小さな一歩だが、人類にとっては偉大な飛躍だ」でした。",
+      "additionalInfoEn": "Hundreds of millions of people around the world watched or listened to the moment live.",
+      "additionalInfoJa": "世界中の何億人もの人々が、その瞬間を生中継で見たり聞いたりしていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "step",
+          "pos": "名詞",
+          "meaningJa": "一歩"
+        },
+        {
+          "word": "giant",
+          "pos": "形容詞",
+          "meaningJa": "巨大な、偉大な"
+        },
+        {
+          "word": "leap",
+          "pos": "名詞",
+          "meaningJa": "跳躍、飛躍"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one small step",
+        "ja": "小さな一歩"
+      },
+      "explanationJa": "「step」は「一歩」、「leap」は「大きく跳ぶこと」。小さいものと大きいものを対比させた表現です。"
+    },
+    {
+      "id": "sent-armstrong-small-step-3",
+      "english": "Later, Armstrong said he meant to say \"one small step for a man.\"",
+      "japanese": "のちにアームストロングは「ひとりの人間にとっての小さな一歩」と言うつもりだったと話しました。",
+      "additionalInfoEn": "The tiny word \"a\" may have been lost in the radio signal, and people still debate it.",
+      "additionalInfoJa": "小さな「a」は無線の音声で聞こえなくなったのかもしれず、今も議論が続いています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Later",
+          "pos": "副詞",
+          "meaningJa": "のちに、あとで"
+        },
+        {
+          "word": "meant",
+          "pos": "動詞",
+          "meaningJa": "〜するつもりだった（meanの過去形）"
+        },
+        {
+          "word": "say",
+          "pos": "動詞",
+          "meaningJa": "言う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "meant to say",
+        "ja": "〜と言うつもりだった"
+      },
+      "explanationJa": "「mean to + 動詞」で「〜するつもりである」。過去形は「meant to」になります。"
+    },
+    {
+      "id": "sent-armstrong-small-step-4",
+      "english": "The line compares one person's step with a huge leap for all humans.",
+      "japanese": "この言葉は、ひとりの人間の一歩を、全人類にとっての大きな飛躍と比べています。",
+      "additionalInfoEn": "The word \"mankind\" means all people on Earth, or humankind.",
+      "additionalInfoJa": "「mankind」は地球上のすべての人々、つまり「人類」という意味です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "compares",
+          "pos": "動詞",
+          "meaningJa": "比べる"
+        },
+        {
+          "word": "huge",
+          "pos": "形容詞",
+          "meaningJa": "とても大きな"
+        },
+        {
+          "word": "humans",
+          "pos": "名詞",
+          "meaningJa": "人間（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "compares A with B",
+        "ja": "AをBと比べる"
+      },
+      "explanationJa": "「compare A with B」で「AをBと比べる」。「compare A to B」の形もよく使われます。"
+    },
+    {
+      "id": "sent-armstrong-small-step-5",
+      "english": "Before becoming an astronaut, Armstrong was a test pilot who flew rocket planes.",
+      "japanese": "宇宙飛行士になる前、アームストロングはロケット機を操縦するテストパイロットでした。",
+      "additionalInfoEn": "He flew the X-15, a rocket plane that reached amazing speeds and heights.",
+      "additionalInfoJa": "彼は、驚くほどの速さと高さに達したロケット機「X-15」を操縦していました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "astronaut",
+          "pos": "名詞",
+          "meaningJa": "宇宙飛行士"
+        },
+        {
+          "word": "pilot",
+          "pos": "名詞",
+          "meaningJa": "パイロット"
+        },
+        {
+          "word": "flew",
+          "pos": "動詞",
+          "meaningJa": "操縦した（flyの過去形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Before becoming ~",
+        "ja": "〜になる前に"
+      },
+      "explanationJa": "「Before + 動詞ing」で「〜する前に」。前置詞の後ろなので動詞はing形になります。"
+    }
+  ]
+}

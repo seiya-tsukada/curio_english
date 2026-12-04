@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-kaiju-no8-global",
+  "categoryId": "anime",
+  "titleEn": "Kaiju No. 8: An Anime Streamed to the World at Once",
+  "titleJa": "「怪獣8号」世界同時に届いたアニメ",
+  "subtitleJa": "ゴジラの会社とエヴァのスタジオ、海外アーティストがそろった話題作。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-08-21",
+  "sentences": [
+    {
+      "id": "sent-anime-kaiju-no8-global-1",
+      "english": "Kaiju No. 8 is an anime about a man who can turn into a monster.",
+      "japanese": "「怪獣8号」は、怪獣に変身できる男性を描いたアニメです。",
+      "additionalInfoEn": "The hero, Kafka Hibino, is 32 and cleans up after kaiju attacks, but dreams of fighting them.",
+      "additionalInfoJa": "主人公の日比野カフカは32歳で、怪獣の後片付けの仕事をしながら、怪獣と戦うことを夢見ています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "turn into",
+          "pos": "句動詞",
+          "meaningJa": "〜に変身する"
+        },
+        {
+          "word": "monster",
+          "pos": "名詞",
+          "meaningJa": "怪物、怪獣"
+        },
+        {
+          "word": "man",
+          "pos": "名詞",
+          "meaningJa": "男性"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "turn into ~",
+        "ja": "〜に変わる"
+      },
+      "explanationJa": "「turn into 〜」は「〜に変わる、変身する」。変化を表すとても便利な句動詞です。"
+    },
+    {
+      "id": "sent-anime-kaiju-no8-global-2",
+      "english": "The anime started in April 2024 and was made by Production I.G.",
+      "japanese": "アニメは2024年4月に始まり、Production I.Gが制作しました。",
+      "additionalInfoEn": "Studio Khara, famous for Evangelion, worked on the kaiju designs.",
+      "additionalInfoJa": "「エヴァンゲリオン」で知られるスタジオカラーが、怪獣のデザインを手がけました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "made",
+          "pos": "動詞",
+          "meaningJa": "作られた"
+        },
+        {
+          "word": "April",
+          "pos": "名詞",
+          "meaningJa": "4月"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was made by ~",
+        "ja": "〜によって作られた"
+      },
+      "explanationJa": "「be made by + 作った人・会社」で「〜が作った」。受け身の基本形です。"
+    },
+    {
+      "id": "sent-anime-kaiju-no8-global-3",
+      "english": "It was shown live on X around the world at the same time.",
+      "japanese": "この作品は、X（旧Twitter）で世界中に同時にライブ配信されました。",
+      "additionalInfoEn": "Streaming a TV anime live to the whole world on X was a new idea.",
+      "additionalInfoJa": "テレビアニメをXで全世界に生配信するのは、新しい試みでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "shown",
+          "pos": "動詞",
+          "meaningJa": "放映された（showの過去分詞）"
+        },
+        {
+          "word": "live",
+          "pos": "副詞",
+          "meaningJa": "生で、ライブで"
+        },
+        {
+          "word": "same",
+          "pos": "形容詞",
+          "meaningJa": "同じ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at the same time",
+        "ja": "同時に"
+      },
+      "explanationJa": "「live」は形容詞・副詞では「ライブ、生で」と発音が「ライブ」になります。"
+    },
+    {
+      "id": "sent-anime-kaiju-no8-global-4",
+      "english": "Its opening song, \"Abyss,\" was sung by the British singer Yungblud.",
+      "japanese": "オープニング曲「Abyss」は、イギリスの歌手YUNGBLUDが歌いました。",
+      "additionalInfoEn": "The ending song, \"Nobody,\" was by the American band OneRepublic.",
+      "additionalInfoJa": "エンディング曲「Nobody」は、アメリカのバンドOneRepublicによるものです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "opening",
+          "pos": "形容詞",
+          "meaningJa": "オープニングの、最初の"
+        },
+        {
+          "word": "sung",
+          "pos": "動詞",
+          "meaningJa": "歌われた（singの過去分詞）"
+        },
+        {
+          "word": "British",
+          "pos": "形容詞",
+          "meaningJa": "イギリスの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was sung by ~",
+        "ja": "〜によって歌われた"
+      },
+      "explanationJa": "「sing – sang – sung」と変化します。受け身では過去分詞の sung を使います。"
+    },
+    {
+      "id": "sent-anime-kaiju-no8-global-5",
+      "english": "The show was produced by Toho, the famous company behind Godzilla.",
+      "japanese": "この作品は、ゴジラで有名な東宝が製作しました。",
+      "additionalInfoEn": "A second season followed in July 2025, so the monster battles continue.",
+      "additionalInfoJa": "2025年7月には第2期が放送され、怪獣とのバトルはさらに続いています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "produced",
+          "pos": "動詞",
+          "meaningJa": "製作された"
+        },
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "behind",
+          "pos": "前置詞",
+          "meaningJa": "〜の背後に、〜を手がけた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the company behind ~",
+        "ja": "〜を手がけた会社"
+      },
+      "explanationJa": "「the company behind 〜」で「〜を生み出した（裏にいる）会社」という意味になります。"
+    }
+  ]
+}

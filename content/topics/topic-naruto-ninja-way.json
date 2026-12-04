@@ -1,0 +1,167 @@
+{
+  "id": "topic-naruto-ninja-way",
+  "categoryId": "manga",
+  "titleEn": "Naruto: \"I Never Go Back on My Word\"",
+  "titleJa": "NARUTO「まっすぐ自分の言葉は曲げねぇ」",
+  "subtitleJa": "落ちこぼれ忍者がくり返し口にした、自分だけの「忍道」。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-10-23",
+  "sentences": [
+    {
+      "id": "sent-naruto-ninja-way-1",
+      "english": "Naruto is a ninja manga by Masashi Kishimoto that ran for about fifteen years.",
+      "japanese": "『NARUTO』は、岸本斉史さんによる約15年間連載された忍者漫画です。",
+      "additionalInfoEn": "It appeared in Weekly Shonen Jump from 1999 to 2014.",
+      "additionalInfoJa": "1999年から2014年まで「週刊少年ジャンプ」に掲載されました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "ninja",
+          "pos": "名詞",
+          "meaningJa": "忍者"
+        },
+        {
+          "word": "ran",
+          "pos": "動詞",
+          "meaningJa": "連載された（runの過去形）"
+        },
+        {
+          "word": "about",
+          "pos": "副詞",
+          "meaningJa": "約、およそ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "ran for about fifteen years",
+        "ja": "約15年間連載された"
+      },
+      "explanationJa": "「run」は「走る」のほか、連載や番組が「続く」という意味でもよく使われます。"
+    },
+    {
+      "id": "sent-naruto-ninja-way-2",
+      "english": "The hero, Naruto Uzumaki, is a noisy boy whom many villagers avoid at first.",
+      "japanese": "主人公のうずまきナルトは、最初は多くの村人から避けられている騒がしい少年です。",
+      "additionalInfoEn": "He shares his name with the swirly fish cake you often see in ramen.",
+      "additionalInfoJa": "彼の名前は、ラーメンによく入っているうず巻き模様のかまぼこ「なると」と同じです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "noisy",
+          "pos": "形容詞",
+          "meaningJa": "騒がしい"
+        },
+        {
+          "word": "villagers",
+          "pos": "名詞",
+          "meaningJa": "村人たち"
+        },
+        {
+          "word": "avoid",
+          "pos": "動詞",
+          "meaningJa": "避ける"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at first",
+        "ja": "最初は"
+      },
+      "explanationJa": "「at first」は「最初は（でも後で変わる）」というニュアンスを含みます。"
+    },
+    {
+      "id": "sent-naruto-ninja-way-3",
+      "english": "His dream is to become Hokage, the leader and strongest ninja of his village.",
+      "japanese": "彼の夢は、村のリーダーであり最強の忍である「火影」になることです。",
+      "additionalInfoEn": "Fittingly, Naruto's favorite food in the story is ramen.",
+      "additionalInfoJa": "ぴったりなことに、物語の中でナルトの大好物はラーメンです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "dream",
+          "pos": "名詞",
+          "meaningJa": "夢"
+        },
+        {
+          "word": "leader",
+          "pos": "名詞",
+          "meaningJa": "リーダー、長"
+        },
+        {
+          "word": "strongest",
+          "pos": "形容詞",
+          "meaningJa": "最も強い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "His dream is to ~",
+        "ja": "彼の夢は〜することだ"
+      },
+      "explanationJa": "「dream is to + 動詞」で「夢は〜することだ」。自己紹介でも使える形です。"
+    },
+    {
+      "id": "sent-naruto-ninja-way-4",
+      "english": "When things get hard, he says, \"I never go back on my word.\"",
+      "japanese": "つらい時、彼は「まっすぐ自分の言葉は曲げねぇ」と言います。",
+      "additionalInfoEn": "He calls this promise his \"ninja way,\" or 「忍道」 in Japanese.",
+      "additionalInfoJa": "彼はこの誓いを自分の「忍道」と呼んでいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "things",
+          "pos": "名詞",
+          "meaningJa": "物事、状況"
+        },
+        {
+          "word": "hard",
+          "pos": "形容詞",
+          "meaningJa": "つらい、難しい"
+        },
+        {
+          "word": "word",
+          "pos": "名詞",
+          "meaningJa": "約束、言葉"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "go back on my word",
+        "ja": "約束を破る"
+      },
+      "explanationJa": "「go back on one's word」で「約束を破る・前言をひるがえす」という熟語です。"
+    },
+    {
+      "id": "sent-naruto-ninja-way-5",
+      "english": "Interestingly, Kishimoto's twin brother is also a professional manga artist.",
+      "japanese": "おもしろいことに、岸本さんの双子の弟もプロの漫画家です。",
+      "additionalInfoEn": "Naruto's son later became the hero of a sequel series, Boruto.",
+      "additionalInfoJa": "のちに、ナルトの息子が続編『BORUTO』の主人公になりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Interestingly",
+          "pos": "副詞",
+          "meaningJa": "おもしろいことに"
+        },
+        {
+          "word": "twin",
+          "pos": "形容詞",
+          "meaningJa": "双子の"
+        },
+        {
+          "word": "professional",
+          "pos": "形容詞",
+          "meaningJa": "プロの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "twin brother",
+        "ja": "双子の兄弟"
+      },
+      "explanationJa": "「Interestingly,」を文頭に置くと「おもしろいことに」と聞き手の興味を引けます。"
+    }
+  ]
+}

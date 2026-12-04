@@ -1,0 +1,167 @@
+{
+  "id": "topic-fosbury-flop-jump",
+  "categoryId": "sports",
+  "titleEn": "The Backward Jump That Changed High Jumping",
+  "titleJa": "走り高跳びを変えた「背面跳び」",
+  "subtitleJa": "常識はずれのジャンプが、競技の標準になるまで。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-10-24",
+  "sentences": [
+    {
+      "id": "sent-fosbury-flop-jump-1",
+      "english": "Until the 1960s, high jumpers usually went over the bar facing it or rolling sideways.",
+      "japanese": "1960年代まで、走り高跳びの選手はたいていバーの方を向いたり、横向きに転がるようにしてバーを越えていました。",
+      "additionalInfoEn": "Popular styles included the scissors kick and the straddle.",
+      "additionalInfoJa": "代表的な跳び方には、はさみ跳びやベリーロールがありました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "Until",
+          "pos": "前置詞",
+          "meaningJa": "〜まで"
+        },
+        {
+          "word": "facing",
+          "pos": "動詞",
+          "meaningJa": "〜の方を向いて"
+        },
+        {
+          "word": "sideways",
+          "pos": "副詞",
+          "meaningJa": "横向きに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "went over the bar",
+        "ja": "バーを越えた"
+      },
+      "explanationJa": "「until」は「〜までずっと」と継続を表します。「by（〜までに）」との違いに注意しましょう。"
+    },
+    {
+      "id": "sent-fosbury-flop-jump-2",
+      "english": "Then an American athlete named Dick Fosbury started jumping backward, head first.",
+      "japanese": "そこへ、ディック・フォスベリーというアメリカの選手が、頭から背中向きに跳び始めました。",
+      "additionalInfoEn": "He developed the style in high school because the older methods did not suit him.",
+      "additionalInfoJa": "昔ながらの跳び方が自分に合わなかったので、彼は高校時代にこの跳び方を編み出しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "athlete",
+          "pos": "名詞",
+          "meaningJa": "運動選手"
+        },
+        {
+          "word": "backward",
+          "pos": "副詞",
+          "meaningJa": "後ろ向きに"
+        },
+        {
+          "word": "head first",
+          "pos": "副詞句",
+          "meaningJa": "頭から"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "started jumping",
+        "ja": "跳び始めた"
+      },
+      "explanationJa": "「start + 〜ing」と「start to + 動詞」はどちらも「〜し始める」で、ほぼ同じ意味です。"
+    },
+    {
+      "id": "sent-fosbury-flop-jump-3",
+      "english": "At the 1968 Mexico City Olympics, his strange-looking style won him the gold medal.",
+      "japanese": "1968年のメキシコシティ五輪で、その奇妙に見える跳び方が彼に金メダルをもたらしました。",
+      "additionalInfoEn": "He cleared 2.24 meters, which was an Olympic record at the time.",
+      "additionalInfoJa": "彼は2メートル24を跳び、これは当時のオリンピック記録でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "strange-looking",
+          "pos": "形容詞",
+          "meaningJa": "奇妙に見える"
+        },
+        {
+          "word": "style",
+          "pos": "名詞",
+          "meaningJa": "スタイル、やり方"
+        },
+        {
+          "word": "medal",
+          "pos": "名詞",
+          "meaningJa": "メダル"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "won him the gold medal",
+        "ja": "彼に金メダルをもたらした"
+      },
+      "explanationJa": "「win + 人 + 物」で「人に物をもたらす」。主語が人でなくても使える面白い形です。"
+    },
+    {
+      "id": "sent-fosbury-flop-jump-4",
+      "english": "His technique only became practical because soft foam mats had replaced sand pits.",
+      "japanese": "彼の技術が実用的になったのは、砂場のかわりにやわらかいマットが使われるようになっていたからでした。",
+      "additionalInfoEn": "Landing on your back in sand or sawdust would have been painful and dangerous.",
+      "additionalInfoJa": "砂やおがくずの上に背中から落ちるのは、痛くて危険だったはずです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "technique",
+          "pos": "名詞",
+          "meaningJa": "技術、テクニック"
+        },
+        {
+          "word": "practical",
+          "pos": "形容詞",
+          "meaningJa": "実用的な"
+        },
+        {
+          "word": "replaced",
+          "pos": "動詞",
+          "meaningJa": "取って代わった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "only became practical because",
+        "ja": "〜だからこそ実用的になった"
+      },
+      "explanationJa": "「had replaced」は過去完了で、「（その時点までに）すでに置き換わっていた」ことを表します。"
+    },
+    {
+      "id": "sent-fosbury-flop-jump-5",
+      "english": "Today, nearly every elite high jumper uses the move known as the Fosbury Flop.",
+      "japanese": "今では、ほぼすべてのトップ選手が「フォスベリー・フロップ（背面跳び）」と呼ばれる跳び方を使っています。",
+      "additionalInfoEn": "It is now so common that young jumpers learn it as the basic style.",
+      "additionalInfoJa": "今ではあまりに一般的なので、若い選手は基本の跳び方としてこれを習います。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "nearly",
+          "pos": "副詞",
+          "meaningJa": "ほとんど"
+        },
+        {
+          "word": "elite",
+          "pos": "形容詞",
+          "meaningJa": "一流の、エリートの"
+        },
+        {
+          "word": "known as",
+          "pos": "句動詞",
+          "meaningJa": "〜として知られる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "known as",
+        "ja": "〜として知られている"
+      },
+      "explanationJa": "「名詞 + known as 〜」で「〜として知られる…」。名前や呼び名を紹介するときに便利です。"
+    }
+  ]
+}

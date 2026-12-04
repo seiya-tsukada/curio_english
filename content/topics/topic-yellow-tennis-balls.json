@@ -1,0 +1,167 @@
+{
+  "id": "topic-yellow-tennis-balls",
+  "categoryId": "sports",
+  "titleEn": "Why Tennis Balls Turned Yellow",
+  "titleJa": "テニスボールが黄色になった理由",
+  "subtitleJa": "白いボールが黄色に変わったきっかけは、テレビでした。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-05",
+  "sentences": [
+    {
+      "id": "sent-yellow-tennis-balls-1",
+      "english": "For many years, tennis balls were usually white.",
+      "japanese": "長いあいだ、テニスボールはたいてい白色でした。",
+      "additionalInfoEn": "Players also wore white clothes, a tradition that Wimbledon still keeps today.",
+      "additionalInfoJa": "選手も白い服を着ていて、ウィンブルドンでは今でもその伝統が守られています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "years",
+          "pos": "名詞",
+          "meaningJa": "年（複数形）"
+        },
+        {
+          "word": "usually",
+          "pos": "副詞",
+          "meaningJa": "たいてい、ふつうは"
+        },
+        {
+          "word": "white",
+          "pos": "形容詞",
+          "meaningJa": "白い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "For many years",
+        "ja": "長年のあいだ"
+      },
+      "explanationJa": "「for + 期間」で「〜のあいだ」。「for many years」は「何年もの間」という定番表現です。"
+    },
+    {
+      "id": "sent-yellow-tennis-balls-2",
+      "english": "Then color TV arrived, and white balls were hard for viewers to follow.",
+      "japanese": "やがてカラーテレビが登場すると、白いボールは視聴者には目で追いにくいものになりました。",
+      "additionalInfoEn": "On screen, a small white ball could easily blend into the white lines and clothes.",
+      "additionalInfoJa": "画面の上では、小さな白いボールが白いラインや服にまぎれてしまいがちでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "arrived",
+          "pos": "動詞",
+          "meaningJa": "登場した、到着した"
+        },
+        {
+          "word": "viewers",
+          "pos": "名詞",
+          "meaningJa": "視聴者"
+        },
+        {
+          "word": "follow",
+          "pos": "動詞",
+          "meaningJa": "目で追う、ついていく"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "hard for viewers to follow",
+        "ja": "視聴者が追うのは難しい"
+      },
+      "explanationJa": "「hard for 人 to 動詞」で「人が〜するのは難しい」という形になります。"
+    },
+    {
+      "id": "sent-yellow-tennis-balls-3",
+      "english": "In 1972, the sport's world organization officially approved yellow balls.",
+      "japanese": "1972年、テニスの国際団体が黄色いボールを正式に認めました。",
+      "additionalInfoEn": "The bright color is often called \"optic yellow.\"",
+      "additionalInfoJa": "この明るい色は「オプティック・イエロー」とよく呼ばれます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "organization",
+          "pos": "名詞",
+          "meaningJa": "団体、組織"
+        },
+        {
+          "word": "officially",
+          "pos": "副詞",
+          "meaningJa": "正式に"
+        },
+        {
+          "word": "approved",
+          "pos": "動詞",
+          "meaningJa": "承認した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "officially approved",
+        "ja": "正式に認めた"
+      },
+      "explanationJa": "「officially」は「公式に・正式に」。ニュースでよく見かける副詞です。"
+    },
+    {
+      "id": "sent-yellow-tennis-balls-4",
+      "english": "But Wimbledon, famous for tradition, kept using white balls until 1986.",
+      "japanese": "しかし伝統で有名なウィンブルドンは、1986年まで白いボールを使い続けました。",
+      "additionalInfoEn": "Today, Wimbledon uses yellow balls but still asks players to wear almost all white.",
+      "additionalInfoJa": "今はウィンブルドンも黄色いボールを使いますが、選手にはほぼ全身白の服装を求めています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "tradition",
+          "pos": "名詞",
+          "meaningJa": "伝統"
+        },
+        {
+          "word": "kept",
+          "pos": "動詞",
+          "meaningJa": "〜し続けた（keepの過去形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "kept using",
+        "ja": "使い続けた"
+      },
+      "explanationJa": "「keep + 〜ing」で「〜し続ける」。過去形は「kept」です。"
+    },
+    {
+      "id": "sent-yellow-tennis-balls-5",
+      "english": "Now, yellow balls are easy to spot for players, fans, and cameras.",
+      "japanese": "今では、黄色いボールは選手にもファンにもカメラにも見つけやすくなっています。",
+      "additionalInfoEn": "Some people even argue about whether the color is really yellow or green!",
+      "additionalInfoJa": "その色が本当は黄色なのか緑なのか、言い合う人までいます！",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "easy",
+          "pos": "形容詞",
+          "meaningJa": "簡単な"
+        },
+        {
+          "word": "spot",
+          "pos": "動詞",
+          "meaningJa": "見つける"
+        },
+        {
+          "word": "cameras",
+          "pos": "名詞",
+          "meaningJa": "カメラ（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "easy to spot",
+        "ja": "見つけやすい"
+      },
+      "explanationJa": "「spot」は名詞の「場所・点」のほか、動詞で「見つける」という意味でもよく使います。"
+    }
+  ]
+}

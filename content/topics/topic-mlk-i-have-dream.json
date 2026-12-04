@@ -1,0 +1,167 @@
+{
+  "id": "topic-mlk-i-have-dream",
+  "categoryId": "famous-quotes",
+  "titleEn": "The Moment Martin Luther King Jr. Said \"I Have a Dream\"",
+  "titleJa": "キング牧師「私には夢がある」が生まれた瞬間",
+  "subtitleJa": "原稿を離れて語られた、歴史に残るスピーチの裏話。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-18",
+  "sentences": [
+    {
+      "id": "sent-mlk-i-have-dream-1",
+      "english": "In August 1963, about 250,000 people gathered in Washington, D.C.",
+      "japanese": "1963年8月、約25万人の人々がワシントンD.C.に集まりました。",
+      "additionalInfoEn": "The March on Washington called for jobs, freedom, and equal rights for Black Americans.",
+      "additionalInfoJa": "この「ワシントン大行進」は、黒人の仕事と自由、平等な権利を求めるものでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "August",
+          "pos": "名詞",
+          "meaningJa": "8月"
+        },
+        {
+          "word": "about",
+          "pos": "副詞",
+          "meaningJa": "約、およそ"
+        },
+        {
+          "word": "gathered",
+          "pos": "動詞",
+          "meaningJa": "集まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "gathered in ~",
+        "ja": "〜に集まった"
+      },
+      "explanationJa": "「gather」は「集まる」。人が一か所に集まる様子を表すのにぴったりの動詞です。"
+    },
+    {
+      "id": "sent-mlk-i-have-dream-2",
+      "english": "Martin Luther King Jr. spoke to the crowd from the steps of the Lincoln Memorial.",
+      "japanese": "マーティン・ルーサー・キング・ジュニアは、リンカーン記念堂の階段から群衆に語りかけました。",
+      "additionalInfoEn": "About 100 years earlier, Lincoln had declared freedom for enslaved people in the Confederate states.",
+      "additionalInfoJa": "その約100年前、リンカーンは南部連合の州の奴隷を解放すると宣言していました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "crowd",
+          "pos": "名詞",
+          "meaningJa": "群衆、人だかり"
+        },
+        {
+          "word": "steps",
+          "pos": "名詞",
+          "meaningJa": "階段（複数形）"
+        },
+        {
+          "word": "Memorial",
+          "pos": "名詞",
+          "meaningJa": "記念館、記念碑"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "spoke to the crowd",
+        "ja": "群衆に語りかけた"
+      },
+      "explanationJa": "「speak to + 人」で「〜に話しかける、語りかける」という意味になります。"
+    },
+    {
+      "id": "sent-mlk-i-have-dream-3",
+      "english": "During the speech, singer Mahalia Jackson urged him to talk about his dream.",
+      "japanese": "スピーチの最中、歌手のマヘリア・ジャクソンが、夢の話をしてと彼に呼びかけました。",
+      "additionalInfoEn": "He then put aside his prepared text and spoke more freely.",
+      "additionalInfoJa": "すると彼は用意していた原稿から離れ、より自由に語り始めました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "singer",
+          "pos": "名詞",
+          "meaningJa": "歌手"
+        },
+        {
+          "word": "urged",
+          "pos": "動詞",
+          "meaningJa": "強く勧めた、促した"
+        },
+        {
+          "word": "dream",
+          "pos": "名詞",
+          "meaningJa": "夢"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "urged him to ~",
+        "ja": "彼に〜するよう促した"
+      },
+      "explanationJa": "「urge + 人 + to + 動詞」で「人に〜するよう強く勧める」という意味です。"
+    },
+    {
+      "id": "sent-mlk-i-have-dream-4",
+      "english": "He repeated the famous words, \"I have a dream,\" again and again.",
+      "japanese": "彼は「私には夢がある」という有名な言葉を、何度もくり返しました。",
+      "additionalInfoEn": "He dreamed that his children would be judged by their character, not their skin color.",
+      "additionalInfoJa": "彼は、自分の子どもたちが肌の色ではなく人柄で評価される日を夢見ていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "repeated",
+          "pos": "動詞",
+          "meaningJa": "くり返した"
+        },
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        },
+        {
+          "word": "words",
+          "pos": "名詞",
+          "meaningJa": "言葉（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "again and again",
+        "ja": "何度も何度も"
+      },
+      "explanationJa": "「again and again」で「何度もくり返して」。同じ言葉を重ねて強調する表現です。"
+    },
+    {
+      "id": "sent-mlk-i-have-dream-5",
+      "english": "The next year, he became the youngest winner of the Nobel Peace Prize at the time.",
+      "japanese": "翌年、彼は当時としては最年少でノーベル平和賞を受賞しました。",
+      "additionalInfoEn": "He was just 35 years old when he received the prize in 1964.",
+      "additionalInfoJa": "1964年に受賞したとき、彼はまだ35歳でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "youngest",
+          "pos": "形容詞",
+          "meaningJa": "最も若い"
+        },
+        {
+          "word": "winner",
+          "pos": "名詞",
+          "meaningJa": "受賞者、勝者"
+        },
+        {
+          "word": "Peace",
+          "pos": "名詞",
+          "meaningJa": "平和"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at the time",
+        "ja": "当時は"
+      },
+      "explanationJa": "「at the time」は「その当時は」。今は事情が違うかもしれないことを示せます。"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "topic-spy-x-family-fake-family",
+  "categoryId": "manga",
+  "titleEn": "Spy x Family: A Family Full of Secrets",
+  "titleJa": "SPY×FAMILY、秘密だらけの仮の家族",
+  "subtitleJa": "スパイと殺し屋と超能力者。正体を隠したまま家族になった三人の物語。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-18",
+  "sentences": [
+    {
+      "id": "sent-spy-x-family-fake-family-1",
+      "english": "Spy x Family is a comedy manga by Tatsuya Endo that started in 2019.",
+      "japanese": "『SPY×FAMILY』は、2019年に始まった遠藤達哉さんのコメディ漫画です。",
+      "additionalInfoEn": "It runs online on the Shonen Jump+ app and website.",
+      "additionalInfoJa": "アプリとウェブサイトの「少年ジャンプ+」で連載されています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "comedy",
+          "pos": "名詞",
+          "meaningJa": "コメディ"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a comedy manga",
+        "ja": "コメディ漫画"
+      },
+      "explanationJa": "タイトルの「x」は英語で「ばつ」ではなく、「and」や「〜と〜」のような意味で使われています。"
+    },
+    {
+      "id": "sent-spy-x-family-fake-family-2",
+      "english": "A top spy needs a family quickly for a secret mission.",
+      "japanese": "一流のスパイが、秘密の任務のために急いで家族を必要とします。",
+      "additionalInfoEn": "His code name is Twilight, and in the story he calls himself Loid Forger.",
+      "additionalInfoJa": "彼のコードネームは「黄昏（たそがれ）」で、物語ではロイド・フォージャーと名乗っています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "spy",
+          "pos": "名詞",
+          "meaningJa": "スパイ"
+        },
+        {
+          "word": "quickly",
+          "pos": "副詞",
+          "meaningJa": "急いで、すぐに"
+        },
+        {
+          "word": "mission",
+          "pos": "名詞",
+          "meaningJa": "任務"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a secret mission",
+        "ja": "秘密の任務"
+      },
+      "explanationJa": "「need + 名詞 + quickly」で「急いで〜が必要だ」。副詞は文の最後に置くことが多いです。"
+    },
+    {
+      "id": "sent-spy-x-family-fake-family-3",
+      "english": "He adopts a little girl, Anya, and marries a woman named Yor.",
+      "japanese": "彼はアーニャという小さな女の子を養子にし、ヨルという女性と結婚します。",
+      "additionalInfoEn": "Their marriage is fake at first, because each of them has a reason to need a family.",
+      "additionalInfoJa": "それぞれに家族が必要な理由があるため、最初は偽りの結婚です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "adopts",
+          "pos": "動詞",
+          "meaningJa": "養子にする"
+        },
+        {
+          "word": "little",
+          "pos": "形容詞",
+          "meaningJa": "小さな"
+        },
+        {
+          "word": "marries",
+          "pos": "動詞",
+          "meaningJa": "結婚する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a woman named ~",
+        "ja": "〜という名前の女性"
+      },
+      "explanationJa": "「marry + 人」で「〜と結婚する」。with は不要なので注意しましょう。"
+    },
+    {
+      "id": "sent-spy-x-family-fake-family-4",
+      "english": "Secretly, Yor is an assassin, and Anya can read people's minds.",
+      "japanese": "実はヨルは殺し屋で、アーニャは人の心を読むことができます。",
+      "additionalInfoEn": "Only Anya knows everyone's secrets, which leads to many funny moments.",
+      "additionalInfoJa": "みんなの秘密を知っているのはアーニャだけで、それがたくさんの笑える場面を生みます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "Secretly",
+          "pos": "副詞",
+          "meaningJa": "ひそかに、実は"
+        },
+        {
+          "word": "assassin",
+          "pos": "名詞",
+          "meaningJa": "暗殺者、殺し屋"
+        },
+        {
+          "word": "minds",
+          "pos": "名詞",
+          "meaningJa": "心"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "read people's minds",
+        "ja": "人の心を読む"
+      },
+      "explanationJa": "「read one's mind」で「〜の心を読む」。I can read your mind!（君の考えはお見通し！）"
+    },
+    {
+      "id": "sent-spy-x-family-fake-family-5",
+      "english": "Anya loves peanuts and says \"waku waku\" when she is excited.",
+      "japanese": "アーニャはピーナッツが大好きで、ワクワクすると「わくわく」と言います。",
+      "additionalInfoEn": "Later, the family also gets a big white dog named Bond who can see the future.",
+      "additionalInfoJa": "のちに家族は、未来が見えるボンドという大きな白い犬も迎えます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "peanuts",
+          "pos": "名詞",
+          "meaningJa": "ピーナッツ"
+        },
+        {
+          "word": "says",
+          "pos": "動詞",
+          "meaningJa": "言う"
+        },
+        {
+          "word": "excited",
+          "pos": "形容詞",
+          "meaningJa": "わくわくした"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "when she is excited",
+        "ja": "わくわくすると"
+      },
+      "explanationJa": "「excited」は「（人が）わくわくしている」。exciting は「（物事が）わくわくさせる」です。"
+    }
+  ]
+}

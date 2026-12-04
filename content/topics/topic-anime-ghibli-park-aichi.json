@@ -1,0 +1,167 @@
+{
+  "id": "topic-anime-ghibli-park-aichi",
+  "categoryId": "anime",
+  "titleEn": "Ghibli Park: A Theme Park With No Rides",
+  "titleJa": "乗り物がないテーマパーク「ジブリパーク」",
+  "subtitleJa": "歩いて、のぞいて、作品の世界に入りこむ愛知の公園。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-09-28",
+  "sentences": [
+    {
+      "id": "sent-anime-ghibli-park-aichi-1",
+      "english": "Ghibli Park opened in Aichi Prefecture, Japan, in November 2022.",
+      "japanese": "ジブリパークは2022年11月、愛知県にオープンしました。",
+      "additionalInfoEn": "It was built inside a large public park made for the 2005 World Expo.",
+      "additionalInfoJa": "2005年の万博（愛・地球博）のために作られた大きな公園の中に造られました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "opened",
+          "pos": "動詞",
+          "meaningJa": "開園した"
+        },
+        {
+          "word": "Prefecture",
+          "pos": "名詞",
+          "meaningJa": "県"
+        },
+        {
+          "word": "November",
+          "pos": "名詞",
+          "meaningJa": "11月"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "opened in ~",
+        "ja": "〜に開園した"
+      },
+      "explanationJa": "「Prefecture」は日本の「県」を英語で言うときの単語です。「Aichi Prefecture」で愛知県。"
+    },
+    {
+      "id": "sent-anime-ghibli-park-aichi-2",
+      "english": "Unlike most theme parks, it has no roller coasters or other rides.",
+      "japanese": "多くのテーマパークと違って、ジェットコースターなどの乗り物はありません。",
+      "additionalInfoEn": "Instead, visitors walk around and explore buildings and scenes from Ghibli films.",
+      "additionalInfoJa": "そのかわり、来場者は歩き回って、ジブリ作品の建物や場面を探検します。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Unlike",
+          "pos": "前置詞",
+          "meaningJa": "〜と違って"
+        },
+        {
+          "word": "most",
+          "pos": "形容詞",
+          "meaningJa": "ほとんどの"
+        },
+        {
+          "word": "rides",
+          "pos": "名詞",
+          "meaningJa": "乗り物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Unlike most ~",
+        "ja": "多くの〜とは違って"
+      },
+      "explanationJa": "「Unlike 〜」は「〜と違って」。文頭に置いて、比べながら特徴を説明できます。"
+    },
+    {
+      "id": "sent-anime-ghibli-park-aichi-3",
+      "english": "One popular spot is the house of Satsuki and Mei from My Neighbor Totoro.",
+      "japanese": "人気スポットの一つが、「となりのトトロ」に出てくるサツキとメイの家です。",
+      "additionalInfoEn": "This house was first built for the 2005 Expo and has stood there ever since.",
+      "additionalInfoJa": "この家は2005年の万博のために建てられ、それ以来ずっとそこにあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "popular",
+          "pos": "形容詞",
+          "meaningJa": "人気のある"
+        },
+        {
+          "word": "spot",
+          "pos": "名詞",
+          "meaningJa": "場所、スポット"
+        },
+        {
+          "word": "house",
+          "pos": "名詞",
+          "meaningJa": "家"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "One popular spot is ~",
+        "ja": "人気スポットの一つは〜です"
+      },
+      "explanationJa": "「One + 名詞 + is 〜」で「〜の一つは…です」と、たくさんある中から一つを紹介できます。"
+    },
+    {
+      "id": "sent-anime-ghibli-park-aichi-4",
+      "english": "Inside, you can open drawers and closets, just like the sisters did.",
+      "japanese": "家の中では、姉妹がしたのと同じように、引き出しや押し入れを開けることができます。",
+      "additionalInfoEn": "Small details, from old books to kitchen tools, match the world of the film.",
+      "additionalInfoJa": "古い本から台所道具まで、細かいところまで映画の世界と同じように作られています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Inside",
+          "pos": "副詞",
+          "meaningJa": "中では"
+        },
+        {
+          "word": "drawers",
+          "pos": "名詞",
+          "meaningJa": "引き出し"
+        },
+        {
+          "word": "closets",
+          "pos": "名詞",
+          "meaningJa": "押し入れ、収納"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "just like ~",
+        "ja": "〜とまったく同じように"
+      },
+      "explanationJa": "「just like + 主語 + 動詞」で「〜がしたのとまったく同じように」と言えます。"
+    },
+    {
+      "id": "sent-anime-ghibli-park-aichi-5",
+      "english": "The park keeps growing, with new areas for Princess Mononoke and Kiki's Delivery Service.",
+      "japanese": "パークは「もののけ姫」や「魔女の宅急便」のエリアが加わり、広がり続けています。",
+      "additionalInfoEn": "Mononoke Village opened in 2023, and the Valley of Witches opened in 2024.",
+      "additionalInfoJa": "「もののけの里」は2023年に、「魔女の谷」は2024年にオープンしました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "keeps",
+          "pos": "動詞",
+          "meaningJa": "〜し続ける"
+        },
+        {
+          "word": "growing",
+          "pos": "動詞",
+          "meaningJa": "成長している、広がっている"
+        },
+        {
+          "word": "areas",
+          "pos": "名詞",
+          "meaningJa": "エリア、区域"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "keeps growing",
+        "ja": "広がり続けている"
+      },
+      "explanationJa": "「keep + -ing」で「〜し続ける」。変化がずっと続いている様子を表せます。"
+    }
+  ]
+}

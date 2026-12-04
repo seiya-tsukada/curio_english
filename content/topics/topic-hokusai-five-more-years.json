@@ -1,0 +1,167 @@
+{
+  "id": "topic-hokusai-five-more-years",
+  "categoryId": "famous-quotes",
+  "titleEn": "Hokusai Wanted Just Five More Years",
+  "titleJa": "葛飾北斎「あと5年あれば本物の絵描きになれた」",
+  "subtitleJa": "90歳近くまで描き続けた天才絵師の、尽きない向上心。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 3,
+  "publishedAt": "2026-08-27",
+  "sentences": [
+    {
+      "id": "sent-hokusai-five-more-years-1",
+      "english": "Katsushika Hokusai created The Great Wave off Kanagawa, one of the world's most famous artworks.",
+      "japanese": "葛飾北斎は、世界で最も有名な美術作品のひとつ「神奈川沖浪裏」を生み出しました。",
+      "additionalInfoEn": "It belongs to his series Thirty-six Views of Mount Fuji, made when he was in his seventies.",
+      "additionalInfoJa": "この作品は、彼が70代のときに手がけた連作「富嶽三十六景」の一枚です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "created",
+          "pos": "動詞",
+          "meaningJa": "生み出した、創作した"
+        },
+        {
+          "word": "Wave",
+          "pos": "名詞",
+          "meaningJa": "波"
+        },
+        {
+          "word": "artworks",
+          "pos": "名詞",
+          "meaningJa": "美術作品（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one of the world's most ~",
+        "ja": "世界で最も〜なもののひとつ"
+      },
+      "explanationJa": "「one of the world's most famous + 複数名詞」で「世界で最も有名な〜のひとつ」です。"
+    },
+    {
+      "id": "sent-hokusai-five-more-years-2",
+      "english": "Yet in a later book, he wrote that nothing he drew before seventy was worth much.",
+      "japanese": "それでも彼はのちの本で、70歳より前に描いたものはどれも大したものではないと書きました。",
+      "additionalInfoEn": "He wrote this in the afterword to One Hundred Views of Mount Fuji, published in 1834.",
+      "additionalInfoJa": "これは、1834年に出版された『富嶽百景』のあとがきに書かれています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "Yet",
+          "pos": "接続詞",
+          "meaningJa": "それでも、しかし"
+        },
+        {
+          "word": "drew",
+          "pos": "動詞",
+          "meaningJa": "描いた（drawの過去形）"
+        },
+        {
+          "word": "worth",
+          "pos": "形容詞",
+          "meaningJa": "価値がある"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was worth much",
+        "ja": "大いに価値があった"
+      },
+      "explanationJa": "「not worth much」で「たいした価値がない」。ここでは「nothing」が否定の役割を果たしています。"
+    },
+    {
+      "id": "sent-hokusai-five-more-years-3",
+      "english": "He predicted that by 110, every dot and line he drew would seem alive.",
+      "japanese": "彼は、110歳になれば、描く点や線の一つひとつが生きているように見えるだろうと予言しました。",
+      "additionalInfoEn": "The original says 「百有十歳にしては一点一格にして生るがごとくならん」.",
+      "additionalInfoJa": "原文は「百有十歳にしては一点一格にして生るがごとくならん」です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "predicted",
+          "pos": "動詞",
+          "meaningJa": "予言した、予測した"
+        },
+        {
+          "word": "dot",
+          "pos": "名詞",
+          "meaningJa": "点"
+        },
+        {
+          "word": "alive",
+          "pos": "形容詞",
+          "meaningJa": "生きている"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "seem alive",
+        "ja": "生きているように見える"
+      },
+      "explanationJa": "「seem + 形容詞」で「〜のように見える、思える」。見た目や印象を表すときに使います。"
+    },
+    {
+      "id": "sent-hokusai-five-more-years-4",
+      "english": "On his deathbed, he reportedly said, \"If Heaven gave me five more years...\"",
+      "japanese": "死の床で、彼は「天があと5年の命をくれたなら……」と言ったと伝えられています。",
+      "additionalInfoEn": "He is said to have added that he could then become a true artist; the original is 「天我をして五年の命を保たしめば真正の画工となるを得べし」.",
+      "additionalInfoJa": "そうすれば本物の絵描きになれたのに、と続けたとされます。原文は「天我をして五年の命を保たしめば真正の画工となるを得べし」です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "deathbed",
+          "pos": "名詞",
+          "meaningJa": "死の床"
+        },
+        {
+          "word": "reportedly",
+          "pos": "副詞",
+          "meaningJa": "伝えられるところでは"
+        },
+        {
+          "word": "Heaven",
+          "pos": "名詞",
+          "meaningJa": "天"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "five more years",
+        "ja": "あと5年"
+      },
+      "explanationJa": "「数字 + more + 名詞」で「あと〜」。「two more minutes（あと2分）」のように日常でもよく使います。"
+    },
+    {
+      "id": "sent-hokusai-five-more-years-5",
+      "english": "He is also said to have moved house about 93 times and used over 30 artist names.",
+      "japanese": "彼はまた、約93回も引っ越しをし、30以上の画号を使ったと言われています。",
+      "additionalInfoEn": "He died in 1849, close to the age of 90, and kept drawing until the very end.",
+      "additionalInfoJa": "彼は1849年に90歳近くで亡くなるまで、最期まで絵を描き続けました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "moved",
+          "pos": "動詞",
+          "meaningJa": "引っ越した"
+        },
+        {
+          "word": "times",
+          "pos": "名詞",
+          "meaningJa": "回、度（複数形）"
+        },
+        {
+          "word": "artist",
+          "pos": "名詞",
+          "meaningJa": "芸術家、絵師"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is said to have ~",
+        "ja": "〜したと言われている"
+      },
+      "explanationJa": "「be said to have + 過去分詞」で「（過去に）〜したと言われている」。伝聞の事実を紹介するときの表現です。"
+    }
+  ]
+}

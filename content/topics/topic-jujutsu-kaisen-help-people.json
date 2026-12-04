@@ -1,0 +1,167 @@
+{
+  "id": "topic-jujutsu-kaisen-help-people",
+  "categoryId": "manga",
+  "titleEn": "Jujutsu Kaisen: \"You're Strong, So Help People\"",
+  "titleJa": "呪術廻戦「オマエは強いから人を助けろ」",
+  "subtitleJa": "祖父が残した最後の言葉が、主人公の生き方を決めました。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-07-04",
+  "sentences": [
+    {
+      "id": "sent-jujutsu-kaisen-help-people-1",
+      "english": "Jujutsu Kaisen is a dark fantasy manga by Gege Akutami.",
+      "japanese": "『呪術廻戦』は、芥見下々さんによるダークファンタジー漫画です。",
+      "additionalInfoEn": "It ran in Weekly Shonen Jump from 2018 to 2024.",
+      "additionalInfoJa": "2018年から2024年まで「週刊少年ジャンプ」で連載されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "dark",
+          "pos": "形容詞",
+          "meaningJa": "ダークな、暗い"
+        },
+        {
+          "word": "fantasy",
+          "pos": "名詞",
+          "meaningJa": "ファンタジー"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a manga by ~",
+        "ja": "〜による漫画"
+      },
+      "explanationJa": "「dark fantasy」は、怖さや暗さのあるファンタジー作品のジャンル名です。"
+    },
+    {
+      "id": "sent-jujutsu-kaisen-help-people-2",
+      "english": "In its world, sorcerers fight curses born from people's negative feelings.",
+      "japanese": "その世界では、呪術師たちが人々の負の感情から生まれる「呪い」と戦います。",
+      "additionalInfoEn": "In the title, 「呪術」 means sorcery, and 「廻戦」 combines the characters for \"turning\" and \"battle.\"",
+      "additionalInfoJa": "タイトルの「呪術」は魔術のような力を意味し、「廻戦」は「めぐる」と「戦い」の字を組み合わせた言葉です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "sorcerers",
+          "pos": "名詞",
+          "meaningJa": "魔術師、呪術師"
+        },
+        {
+          "word": "curses",
+          "pos": "名詞",
+          "meaningJa": "呪い"
+        },
+        {
+          "word": "negative",
+          "pos": "形容詞",
+          "meaningJa": "負の、否定的な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "born from ~",
+        "ja": "〜から生まれた"
+      },
+      "explanationJa": "「born from ~」は「〜から生まれた」。感情やアイデアが生まれるときにも使えます。"
+    },
+    {
+      "id": "sent-jujutsu-kaisen-help-people-3",
+      "english": "The hero, Yuji Itadori, is a high school student with amazing physical strength.",
+      "japanese": "主人公の虎杖悠仁は、すごい身体能力をもつ高校生です。",
+      "additionalInfoEn": "He lives with his grandfather and visits him often in the hospital.",
+      "additionalInfoJa": "彼は祖父と暮らしていて、病院にいる祖父のもとをよく訪れています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "student",
+          "pos": "名詞",
+          "meaningJa": "生徒、学生"
+        },
+        {
+          "word": "amazing",
+          "pos": "形容詞",
+          "meaningJa": "驚くべき、すごい"
+        },
+        {
+          "word": "strength",
+          "pos": "名詞",
+          "meaningJa": "力"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "physical strength",
+        "ja": "身体能力、体力"
+      },
+      "explanationJa": "「physical」は「体の・身体的な」。physical strength で「体の力・身体能力」です。"
+    },
+    {
+      "id": "sent-jujutsu-kaisen-help-people-4",
+      "english": "In the first chapter, his grandfather tells him, \"You're strong, so help people.\"",
+      "japanese": "第1話で、祖父は彼に「オマエは強いから人を助けろ」と伝えます。",
+      "additionalInfoEn": "The original line is 「オマエは強いから人を助けろ」, and they are his grandfather's last words.",
+      "additionalInfoJa": "原作のセリフは「オマエは強いから人を助けろ」で、祖父の最後の言葉になります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "chapter",
+          "pos": "名詞",
+          "meaningJa": "（漫画の）話、章"
+        },
+        {
+          "word": "strong",
+          "pos": "形容詞",
+          "meaningJa": "強い"
+        },
+        {
+          "word": "help",
+          "pos": "動詞",
+          "meaningJa": "助ける"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "so help people",
+        "ja": "だから人を助けろ"
+      },
+      "explanationJa": "「so」は「だから」。理由 + so + 結果 の順で、話の流れを自然につなげます。"
+    },
+    {
+      "id": "sent-jujutsu-kaisen-help-people-5",
+      "english": "These simple words guide Yuji through every hard choice he makes.",
+      "japanese": "このシンプルな言葉が、虎杖がする困難な選択のすべてを導いていきます。",
+      "additionalInfoEn": "The anime by studio MAPPA, which started in 2020, made the series a global hit.",
+      "additionalInfoJa": "2020年に始まったスタジオMAPPAによるアニメで、作品は世界的なヒットになりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "simple",
+          "pos": "形容詞",
+          "meaningJa": "シンプルな"
+        },
+        {
+          "word": "guide",
+          "pos": "動詞",
+          "meaningJa": "導く"
+        },
+        {
+          "word": "choice",
+          "pos": "名詞",
+          "meaningJa": "選択"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "guide ~ through ...",
+        "ja": "〜を…の中で導く"
+      },
+      "explanationJa": "「guide + 人 + through ~」で「人を〜の間ずっと導く」という意味になります。"
+    }
+  ]
+}

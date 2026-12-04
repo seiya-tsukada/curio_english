@@ -1,0 +1,167 @@
+{
+  "id": "topic-fullmetal-equivalent-exchange",
+  "categoryId": "manga",
+  "titleEn": "Fullmetal Alchemist: The Law of Equivalent Exchange",
+  "titleJa": "鋼の錬金術師「等価交換」の名セリフ",
+  "subtitleJa": "何かを得るには、同じ価値のものを差し出す。兄弟の旅を貫くルール。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-11-15",
+  "sentences": [
+    {
+      "id": "sent-fullmetal-equivalent-exchange-1",
+      "english": "Fullmetal Alchemist is a fantasy manga by Hiromu Arakawa.",
+      "japanese": "『鋼の錬金術師』は、荒川弘さんによるファンタジー漫画です。",
+      "additionalInfoEn": "It ran in Monthly Shonen Gangan from 2001 to 2010.",
+      "additionalInfoJa": "2001年から2010年まで「月刊少年ガンガン」で連載されました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 15,
+      "vocabulary": [
+        {
+          "word": "fantasy",
+          "pos": "名詞",
+          "meaningJa": "ファンタジー"
+        },
+        {
+          "word": "manga",
+          "pos": "名詞",
+          "meaningJa": "漫画"
+        },
+        {
+          "word": "by",
+          "pos": "前置詞",
+          "meaningJa": "〜による"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a fantasy manga",
+        "ja": "ファンタジー漫画"
+      },
+      "explanationJa": "名詞の前に別の名詞を置くと「〜の…」という意味になります（fantasy manga など）。"
+    },
+    {
+      "id": "sent-fullmetal-equivalent-exchange-2",
+      "english": "In its world, alchemists can change one thing into another.",
+      "japanese": "この作品の世界では、錬金術師があるものを別のものに変えることができます。",
+      "additionalInfoEn": "But alchemy has a strict rule: you cannot create something from nothing.",
+      "additionalInfoJa": "ただし錬金術には厳しいルールがあり、無から何かを生み出すことはできません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "alchemists",
+          "pos": "名詞",
+          "meaningJa": "錬金術師たち"
+        },
+        {
+          "word": "change",
+          "pos": "動詞",
+          "meaningJa": "変える"
+        },
+        {
+          "word": "another",
+          "pos": "代名詞",
+          "meaningJa": "別のもの"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "change A into B",
+        "ja": "AをBに変える"
+      },
+      "explanationJa": "「change A into B」で「AをBに変える」。into は変化の結果を表します。"
+    },
+    {
+      "id": "sent-fullmetal-equivalent-exchange-3",
+      "english": "The story opens with the idea that something of equal value must be lost.",
+      "japanese": "物語は「何かを得るには、同等の代価が必要だ」という考えから始まります。",
+      "additionalInfoEn": "This rule is called equivalent exchange, or 「等価交換」 in Japanese.",
+      "additionalInfoJa": "このルールは「等価交換」と呼ばれています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "opens",
+          "pos": "動詞",
+          "meaningJa": "始まる"
+        },
+        {
+          "word": "equal",
+          "pos": "形容詞",
+          "meaningJa": "等しい"
+        },
+        {
+          "word": "value",
+          "pos": "名詞",
+          "meaningJa": "価値"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "of equal value",
+        "ja": "同じ価値の"
+      },
+      "explanationJa": "「of + 名詞」で性質を表せます。of equal value は「同じ価値をもつ」という意味です。"
+    },
+    {
+      "id": "sent-fullmetal-equivalent-exchange-4",
+      "english": "Two brothers, Edward and Alphonse, pay a terrible price for breaking the rules.",
+      "japanese": "エドワードとアルフォンスの兄弟は、禁忌を犯したことでひどい代償を払います。",
+      "additionalInfoEn": "Edward loses an arm and a leg, and Alphonse's soul ends up inside a suit of armor.",
+      "additionalInfoJa": "エドは片腕と片脚を失い、アルの魂は鎧の中に宿ることになります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "brothers",
+          "pos": "名詞",
+          "meaningJa": "兄弟"
+        },
+        {
+          "word": "terrible",
+          "pos": "形容詞",
+          "meaningJa": "ひどい、恐ろしい"
+        },
+        {
+          "word": "price",
+          "pos": "名詞",
+          "meaningJa": "代償"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "pay a price",
+        "ja": "代償を払う"
+      },
+      "explanationJa": "「pay a price」はお金だけでなく「（行動の）代償を払う」という比ゆでもよく使います。"
+    },
+    {
+      "id": "sent-fullmetal-equivalent-exchange-5",
+      "english": "Arakawa grew up on a dairy farm in Hokkaido and often draws herself as a cow.",
+      "japanese": "荒川さんは北海道の酪農家で育ち、自画像をよく牛の姿で描いています。",
+      "additionalInfoEn": "Her later manga, Silver Spoon, is about students at an agricultural high school.",
+      "additionalInfoJa": "のちの作品『銀の匙 Silver Spoon』は、農業高校の生徒たちの物語です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "grew up",
+          "pos": "句動詞",
+          "meaningJa": "育った"
+        },
+        {
+          "word": "dairy farm",
+          "pos": "名詞",
+          "meaningJa": "酪農場"
+        },
+        {
+          "word": "draws",
+          "pos": "動詞",
+          "meaningJa": "描く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "grew up on a farm",
+        "ja": "農場で育った"
+      },
+      "explanationJa": "「grow up」は「育つ・大人になる」。農場は on a farm と前置詞 on を使います。"
+    }
+  ]
+}
