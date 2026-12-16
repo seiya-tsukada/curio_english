@@ -3,6 +3,17 @@ import path from 'node:path';
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig, type Plugin } from 'vite';
+import type { TopicFile } from './src/content/schema';
+import {
+  SITE_URL,
+  buildLlmsTxt,
+  buildRobotsTxt,
+  buildSitemapXml,
+  buildTopicMarkdown,
+  publishedTopics,
+  todayInJapan,
+  topicMarkdownPath,
+} from './src/content/siteFiles';
 import { validateTopicFiles } from './src/content/validate';
 
 const TOPICS_DIR = path.resolve(import.meta.dirname, 'content/topics');
@@ -44,14 +55,7 @@ function validateContent(): Plugin {
   };
 }
 
-/**
- * Public origin used for absolute URLs in social meta tags (crawlers ignore
- * relative og:image). Fixed to the canonical production domain: the apex
- * curio-english.net redirects here, and Vercel's own production-URL variable
- * can name the vercel.app or apex domain depending on project settings.
- */
-const SITE_URL = 'https://www.curio-english.net';
-
+/** Absolute URLs are required in social meta tags (crawlers ignore relative og:image). */
 function socialMeta(): Plugin {
   const imageUrl = `${SITE_URL}/og-image.png`;
   return {
@@ -72,6 +76,33 @@ function socialMeta(): Plugin {
   };
 }
 
+/**
+ * Emits robots.txt, sitemap.xml, llms.txt and a Markdown copy of each published
+ * article, so crawlers and AI agents that do not run JavaScript can read the
+ * content. Built from content/topics (already validated by validateContent).
+ * Topics with a future publishedAt appear from the first build on or after
+ * that date (in Japan time).
+ */
+function agentFiles(): Plugin {
+  return {
+    name: 'agent-files',
+    apply: 'build',
+    generateBundle() {
+      const all = fs
+        .readdirSync(TOPICS_DIR)
+        .filter((name) => name.endsWith('.json'))
+        .map((name) => JSON.parse(fs.readFileSync(path.join(TOPICS_DIR, name), 'utf8')) as TopicFile);
+      const topics = publishedTopics(all, todayInJapan());
+      const emit = (fileName: string, source: string) =>
+        this.emitFile({ type: 'asset', fileName, source });
+      emit('robots.txt', buildRobotsTxt());
+      emit('sitemap.xml', buildSitemapXml(topics));
+      emit('llms.txt', buildLlmsTxt(topics));
+      for (const topic of topics) emit(topicMarkdownPath(topic.id), buildTopicMarkdown(topic));
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [validateContent(), socialMeta(), react(), tailwindcss()],
+  plugins: [validateContent(), socialMeta(), agentFiles(), react(), tailwindcss()],
 });
