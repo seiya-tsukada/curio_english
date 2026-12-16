@@ -46,19 +46,14 @@ function validateContent(): Plugin {
 
 /**
  * Public origin used for absolute URLs in social meta tags (crawlers ignore
- * relative og:image). SITE_URL wins; on Vercel it falls back to the project's
- * production domain, which Vercel exposes to builds.
+ * relative og:image). Fixed to the canonical production domain: the apex
+ * curio-english.net redirects here, and Vercel's own production-URL variable
+ * can name the vercel.app or apex domain depending on project settings.
  */
-function resolveSiteUrl(): string | undefined {
-  const explicit = process.env.SITE_URL;
-  if (explicit) return explicit.replace(/\/+$/, '');
-  const vercelDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-  return vercelDomain ? `https://${vercelDomain}` : undefined;
-}
+const SITE_URL = 'https://www.curio-english.net';
 
 function socialMeta(): Plugin {
-  const siteUrl = resolveSiteUrl();
-  const imageUrl = `${siteUrl ?? ''}/og-image.png`;
+  const imageUrl = `${SITE_URL}/og-image.png`;
   return {
     name: 'social-meta',
     transformIndexHtml() {
