@@ -166,6 +166,21 @@ topic = llm.generate(prompt, GeneratedTopic)  # Pydantic モデルで受け取�
 
 ビルド設定・キャッシュ・セキュリティヘッダーは [`vercel.json`](vercel.json) で管理しています（ダッシュボード側の設定より優先されます）。
 
+本番ドメインは `https://www.curio-english.net` です（`curio-english.net` は www 付きへ転送）。SNS 共有用の画像 URL などで使うため、[`src/content/siteFiles.ts`](src/content/siteFiles.ts) の `SITE_URL` に固定しています。ドメインを変えるときはここを直してください。
+
+### 検索エンジン・AI エージェント向けのファイル
+
+アプリの画面は JavaScript で描画されるため、JavaScript を動かさないクローラーや AI エージェントでも内容を読めるよう、`npm run build` 時に記事データから次のファイルを生成しています（[`src/content/siteFiles.ts`](src/content/siteFiles.ts)）。
+
+| URL | 内容 |
+| --- | --- |
+| `/robots.txt` | すべてのクローラー（AI を含む）に `/api/` 以外の閲覧を許可し、sitemap の場所を示す |
+| `/sitemap.xml` | トップ・記事一覧・公開中の各記事ページの URL と公開日 |
+| `/llms.txt` | AI エージェント向けのサイト概要と、カテゴリ別の記事一覧（[llms.txt の形式](https://llmstxt.org)） |
+| `/topics/<記事ID>.md` | 各記事の Markdown 版（英文・和訳・補足・単語・フレーズ・解説） |
+
+- 対象は、ビルドした日（日本時間）までに公開日を迎えた記事です。`publishedAt` を未来日付にした記事は、その日以降の最初のデプロイで載ります。
+
 ### ご意見の通知（Slack）
 
 アプリ内の「ご意見を送る」（設定画面）と「この文の誤りを報告」（記事の画面）から送られた内容は、`POST /api/feedback` を経由して Slack に投稿されます。記事の画面から送られた場合は、記事へのリンクと対象の文も付きます。
