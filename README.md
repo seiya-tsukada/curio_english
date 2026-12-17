@@ -71,31 +71,33 @@ npm run dev
 
 ## 記事の自動生成と運用
 
-GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/generate-topic.yml)）が毎日 06:00 JST に記事を1件生成し、**PR として提出**します。人がレビューしてマージした記事だけが本番に出ます。
+GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/generate-topic.yml)）が毎日 06:00 JST に記事を1件生成し、**PR として提出**します。続けて LLM がウェブ検索で事実確認し、**問題がなければ自動でマージ**します。怪しい点がある記事だけが `needs-review` ラベル付きで PR に残り、人が確認します。
 
 ```
 毎日 06:00 JST  GitHub Actions
-  → scripts/generate_topic.py（Python）が LLM でトピックを1件生成（既定は Claude）
+  → scripts/generate_topic.py が LLM でトピックを1件生成（既定は OpenRouter の DeepSeek 最新版）
   → スキーマ検証・テスト・ビルド（不正ならここで失敗し、PR は作られない）
+  → scripts/verify_topic.py が事実確認（ウェブ検索あり。結果と出典を PR に記載）
   → ブランチ content/topic-<slug> を作成して PR を提出
-  → Vercel が PR ごとにプレビュー URL を発行
-人がレビュー → マージ → Vercel が本番へ自動デプロイ
+  → 確認が通れば自動マージ → Vercel が本番へ自動デプロイ
+     通らなければ needs-review ラベルを付けて PR に残す → 人が確認してマージ／クローズ
 ```
 
 ### 初回セットアップ
 
-1. **LLM の選択と API キー:** GitHub リポジトリの Settings → Secrets and variables → Actions で設定する。
-   - *Variables* に `LLM_PROVIDER`（`claude` / `openai` / `gemini`。未設定なら `claude`）と、必要なら `LLM_MODEL` を登録
-   - *Secrets* に、選んだプロバイダのキーを登録（`ANTHROPIC_API_KEY` / `OPENAI_API_KEY` / `GEMINI_API_KEY`）
-   - キーが未登録の間はワークフローが「スキップ」と表示して何もしません。
+1. **API キー:** GitHub リポジトリの Settings → Secrets and variables → Actions → *Secrets* に `OPENROUTER_API_KEY`（[OpenRouter](https://openrouter.ai/keys) で発行）を登録する。
+   - 事実確認には常に OpenRouter を使うため、このキーは必須です。未登録の間はワークフローが「スキップ」と表示して何もしません。
+   - 既定では生成も OpenRouter の `~deepseek/deepseek-flash-latest` で行います。変えるときは下記「LLM プロバイダ」を参照。
 2. **PR 作成の許可:** Settings → Actions → General → *Workflow permissions* で「Allow GitHub Actions to create and approve pull requests」にチェックを入れる。
-3. **動作確認:** Actions タブ → *Generate topic* → *Run workflow* で手動実行し、PR が作られることを確認する。
+3. **動作確認:** Actions タブ → *Generate topic* → *Run workflow* で手動実行し、PR が作られ、事実確認の結果が PR に載ることを確認する（最初は *auto_merge* のチェックを外して試すと安心です）。
+
+`main` にブランチ保護（レビュー必須など）を設定すると自動マージができず、すべての PR が残ります。
 
 ### 日々の運用（レビュー）
 
-生成された PR ごとに以下を確認し、問題なければマージ、不要なら PR をクローズするだけです。
+確認が必要なのは `needs-review` ラベルの付いた PR だけです（[一覧](https://github.com/seiya-tsukada/curio_english/pulls?q=is%3Aopen+label%3Aneeds-review)）。PR の「自動の事実確認」に、指摘された文と理由、出典が載っています。以下を確認し、問題なければマージ、不要なら PR をクローズします。
 
-- 事実関係が正しいか（意外な内容ほど裏取りする）
+- 指摘された文の事実関係（出典を開いて裏取りする）
 - 英文が自然で、レベル（beginner / elementary / intermediate）に合っているか
 - 和訳・解説・単語の意味が正しいか
 - Vercel のプレビューで表示が崩れていないか
@@ -108,6 +110,7 @@ GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/gene
 - **難易度:** そのカテゴリで最も少ない難易度を自動選択
 - **重複回避:** 既存の全トピックのタイトルをプロンプトに渡して重複を避ける
 - **ID・公開日:** スクリプトが `topic-<slug>` / `sent-<slug>-N` と、実行日（JST）の `publishedAt` を付与
+- **事実確認:** [`scripts/verify_topic.py`](scripts/verify_topic.py) が、単語リストの単語が英文に含まれるかを機械的に確かめたうえで、LLM にウェブ検索つきで各文（英文・補足・和訳）を確認させます。5文すべてが「OK」で出典 URL があるときだけ自動マージします。確認自体が失敗した場合も、人の確認に回します。
 - **検証:** 記事の正式なスキーマは [`src/content/schema.ts`](src/content/schema.ts)（Zod）だけです。Python 側は LLM への出力形式（Pydantic）と ID・文数・重複のチェックのみを持ち、生成後にワークフローが `npm test` / `npm run build` でスキーマ検証します。スキーマに項目を足すときは Python の `GeneratedTopic` も合わせて更新してください。
 - **LLM の切り替え:** AI を呼ぶ部分は [`scripts/llm/`](scripts/llm/) に分離しています（下記「LLM プロバイダ」）。
 - **依存関係:** スクリプト先頭の `# /// script` ブロック（PEP 723）に記載しています。`uv run` が自動でインストールするため、`requirements.txt` などは不要です。
@@ -121,6 +124,9 @@ GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/gene
 | 予約公開する | PR 上で `publishedAt` を未来日付に変えてマージ（その日から表示） |
 | 記事を取り下げる | 該当 JSON を削除してコミット（ID は再利用しない） |
 | LLM を切り替える | リポジトリ変数 `LLM_PROVIDER` / `LLM_MODEL` を変更し、対応する Secret を登録（手動実行時は画面で一時的に指定も可） |
+| 事実確認のモデルを変える | リポジトリ変数 `VERIFY_MODEL` に OpenRouter のモデル名を登録（生成と別のモデルにすると、思い込みの一致を減らせます） |
+| 自動マージをやめる | 手動実行では *auto_merge* のチェックを外す。定期実行も止めるなら、リポジトリ変数 `AUTO_MERGE` に `false` を登録する |
+| 事実確認だけ試す | `uv run scripts/verify_topic.py content/topics/<ファイル>.json`（`OPENROUTER_API_KEY` が必要） |
 | 文体・方針を変える | [`scripts/generate_topic.py`](scripts/generate_topic.py) の `build_prompt` |
 | ローカルで試す | `uv run scripts/generate_topic.py --dry-run`（ファイルを書かずに出力のみ。`--provider openai --model <name>` で切り替え可） |
 | カテゴリ・日付を指定して生成 | `uv run scripts/generate_topic.py --category history --date 2026-12-24` → `npm test` で検証 |
@@ -128,8 +134,9 @@ GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/gene
 ### 注意点
 
 - GitHub の定期実行は数分〜数十分遅れることがあります。また、公開リポジトリは 60 日間アクティビティがないと自動で無効化されます（Actions タブから再有効化できます）。
-- 未マージの PR が溜まると、同じ題材が重複して生成される可能性があります（重複チェックはマージ済みの記事だけが対象）。PR はこまめにマージ／クローズしてください。
-- API 利用料は 1 回あたり数十円程度が目安です（既定の claude-opus-5-5 の場合。プロバイダ・モデルと入出力トークン量で変わります）。
+- `needs-review` の PR が溜まると、同じ題材が重複して生成される可能性があります（重複チェックはマージ済みの記事だけが対象）。こまめにマージ／クローズしてください。
+- 自動の事実確認は、人の裏取りの代わりにはなりません。LLM が見落とすこともあるため、「この文の誤りを報告」で届いた指摘は早めに直してください。
+- API 利用料は 1 回あたり数円程度が目安です（既定の DeepSeek Flash の場合。生成と確認のトークン代に、OpenRouter のウェブ検索料金が加わります）。
 
 ### LLM プロバイダ
 
@@ -144,17 +151,21 @@ topic = llm.generate(prompt, GeneratedTopic)  # Pydantic モデルで受け取�
 
 | プロバイダ | `LLM_PROVIDER` | API キー | `LLM_MODEL` |
 | --- | --- | --- | --- |
-| Anthropic Claude | `claude`（既定） | `ANTHROPIC_API_KEY` | 省略時 `claude-opus-5-5` |
+| OpenRouter | `openrouter`（既定） | `OPENROUTER_API_KEY` | 省略時 `~deepseek/deepseek-flash-latest` |
+| Anthropic Claude | `claude` | `ANTHROPIC_API_KEY` | 省略時 `claude-opus-5-5` |
 | OpenAI | `openai` | `OPENAI_API_KEY` | 必須 |
 | Google Gemini | `gemini` | `GEMINI_API_KEY` | 必須 |
 
-いずれも各社の公式 SDK の「構造化出力（JSON スキーマ指定）」機能を使い、結果を同じ Pydantic モデルで受け取ります。拒否・パース失敗・API エラーはすべて `GenerationError` に統一されます。
+OpenRouter の既定モデル `~deepseek/deepseek-flash-latest` は、OpenRouter が DeepSeek Flash の最新版を指すように更新する別名です。新しい版が出ると、設定を変えずに自動で切り替わります。版を固定したいときは、`LLM_MODEL` に `deepseek/deepseek-v4.1-flash-1214` のような日付付きの名前を指定してください。ウェブ検索（`generate(..., web_search=True)`）に対応しているのは OpenRouter だけで、事実確認はこれを使います。
+
+いずれも各社の公式 SDK（OpenRouter は OpenAI SDK）の「構造化出力（JSON スキーマ指定）」機能を使い、結果を同じ Pydantic モデルで受け取ります。拒否・パース失敗・API エラーはすべて `GenerationError` に統一されます。
 
 **プロバイダを追加するには:**
 
 1. `scripts/llm/<name>.py` に `Provider` クラスを作る（`name` / `model` 属性と `generate(prompt, schema)` メソッド）
 2. [`scripts/llm/__init__.py`](scripts/llm/__init__.py) の `PROVIDERS` に登録する
 3. `scripts/generate_topic.py` 先頭の依存関係に SDK を追加し、ワークフローの `check` ジョブと環境変数に API キーを追加する
+4. 事実確認にも使うなら、ウェブ検索を実装して `supports_web_search = True` にし、`scripts/verify_topic.py` の依存関係にも SDK を追加する
 
 ## デプロイ（Vercel）
 
@@ -207,7 +218,7 @@ npx vercel --prod
 api/                  Vercel Functions（ご意見の Slack 通知）
 content/topics/       記事データ（1トピック = 1 JSON）
 public/images/        カテゴリ画像
-scripts/              記事生成スクリプト（Python / uv）
+scripts/              記事生成・事実確認スクリプト（Python / uv）
   llm/                LLM プロバイダの共通インターフェースと実装
 src/
   components/         UI コンポーネント
