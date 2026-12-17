@@ -14,7 +14,7 @@
                                      [--provider NAME] [--model NAME] [--dry-run]
 
 The LLM is chosen by --provider/--model or LLM_PROVIDER/LLM_MODEL (default:
-Claude); see llm/__init__.py. This script only checks what it is responsible for
+OpenRouter with the latest DeepSeek Flash); see llm/__init__.py. This script only checks what it is responsible for
 (ids, sentence count, duplicates). The full schema lives in
 src/content/schema.ts (Zod) and is enforced by `npm test` / `npm run build`,
 which the workflow runs right after this script.
@@ -189,7 +189,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--category", choices=get_args(CategoryId), help="default: the category with the fewest topics")
     parser.add_argument("--date", help="publishedAt (YYYY-MM-DD). default: today in JST")
-    parser.add_argument("--provider", help="LLM provider (default: $LLM_PROVIDER or claude)")
+    parser.add_argument("--provider", help="LLM provider (default: $LLM_PROVIDER or openrouter)")
     parser.add_argument("--model", help="model name (default: $LLM_MODEL or the provider's default)")
     parser.add_argument("--dry-run", action="store_true", help="print the topic instead of writing it")
     args = parser.parse_args()
