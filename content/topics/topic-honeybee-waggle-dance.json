@@ -1,0 +1,192 @@
+{
+  "id": "topic-honeybee-waggle-dance",
+  "categoryId": "space-science",
+  "titleEn": "How Honeybees Dance to Give Directions",
+  "titleJa": "ミツバチは踊って道案内をする",
+  "subtitleJa": "暗い巣の中で交わされる、8の字の小さなダンス。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-17",
+  "sentences": [
+    {
+      "id": "sent-honeybee-waggle-dance-1",
+      "english": "When a honeybee finds a rich patch of flowers, she flies home and dances.",
+      "japanese": "ミツバチは、花の多く咲く場所を見つけると、巣に帰ってダンスを踊ります。",
+      "additionalInfoEn": "The dance happens on the honeycomb, inside a dark hive.",
+      "additionalInfoJa": "ダンスは、暗い巣の中の巣板の上で踊られます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "honeybee",
+          "pos": "名詞",
+          "meaningJa": "ミツバチ"
+        },
+        {
+          "word": "finds",
+          "pos": "動詞",
+          "meaningJa": "見つける"
+        },
+        {
+          "word": "rich",
+          "pos": "形容詞",
+          "meaningJa": "豊かな、たっぷりの"
+        },
+        {
+          "word": "patch",
+          "pos": "名詞",
+          "meaningJa": "一画、小区画"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a rich patch of flowers",
+        "ja": "花がたくさん咲いている場所"
+      },
+      "explanationJa": "「When 〜,」は「〜したときに」。主語が単数のとき、現在形の動詞に s がつくことを確認しましょう（finds, flies, dances）。"
+    },
+    {
+      "id": "sent-honeybee-waggle-dance-2",
+      "english": "The dance is shaped like a figure eight, with a wiggling run in the middle.",
+      "japanese": "ダンスは8の字の形をしていて、真ん中を左右に震えながら進みます。",
+      "additionalInfoEn": "Scientists call this movement the waggle dance.",
+      "additionalInfoJa": "科学者はこの動きを「尻振りダンス」と呼びます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "shaped",
+          "pos": "動詞",
+          "meaningJa": "形をしている"
+        },
+        {
+          "word": "figure eight",
+          "pos": "名詞",
+          "meaningJa": "8の字"
+        },
+        {
+          "word": "wiggling",
+          "pos": "形容詞",
+          "meaningJa": "くねくね震える"
+        },
+        {
+          "word": "middle",
+          "pos": "名詞",
+          "meaningJa": "真ん中"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "shaped like a figure eight",
+        "ja": "8の字の形をした"
+      },
+      "explanationJa": "「be shaped like 〜」で「〜のような形をしている」という意味です。形を表す言い方として覚えておくと便利です。"
+    },
+    {
+      "id": "sent-honeybee-waggle-dance-3",
+      "english": "The angle of that run shows the direction, using the sun as a compass.",
+      "japanese": "そのまっすぐな部分の角度が、太陽を方位磁針のように使って花の方向を教えます。",
+      "additionalInfoEn": "On the honeycomb, straight up means toward the sun.",
+      "additionalInfoJa": "巣板の上では、「真上」が太陽の方向を意味します。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "angle",
+          "pos": "名詞",
+          "meaningJa": "角度"
+        },
+        {
+          "word": "shows",
+          "pos": "動詞",
+          "meaningJa": "示す、教える"
+        },
+        {
+          "word": "direction",
+          "pos": "名詞",
+          "meaningJa": "方向"
+        },
+        {
+          "word": "compass",
+          "pos": "名詞",
+          "meaningJa": "方位磁針"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "using the sun as a compass",
+        "ja": "太陽を方位磁針として使う"
+      },
+      "explanationJa": "「using 〜」は分詞構文で、「〜を使って」という意味を添えます。「as」は「〜として」です。"
+    },
+    {
+      "id": "sent-honeybee-waggle-dance-4",
+      "english": "The longer she wiggles, the farther away the food is.",
+      "japanese": "ミツバチが長く震えるほど、食べ物はより遠くにあることになります。",
+      "additionalInfoEn": "Roughly, one extra second of wiggling means about one more kilometer.",
+      "additionalInfoJa": "おおよそ、震える時間が1秒増えるごとに約1キロ遠くなると言われています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "longer",
+          "pos": "形容詞",
+          "meaningJa": "より長い"
+        },
+        {
+          "word": "wiggles",
+          "pos": "動詞",
+          "meaningJa": "くねくね動く"
+        },
+        {
+          "word": "farther",
+          "pos": "副詞",
+          "meaningJa": "さらに遠く"
+        },
+        {
+          "word": "food",
+          "pos": "名詞",
+          "meaningJa": "食べ物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "farther away",
+        "ja": "さらに遠く"
+      },
+      "explanationJa": "「The + 比較級, the + 比較級」で「〜すればするほど〜」という意味になります。長さと距離が結びつく、英語らしい言い方です。"
+    },
+    {
+      "id": "sent-honeybee-waggle-dance-5",
+      "english": "Other bees follow the dance, pick up the flowers' scent, and fly to the right place.",
+      "japanese": "他のハチたちはダンスを追い、花のにおいを感じ取って、正しい場所へ飛んでいきます。",
+      "additionalInfoEn": "A scientist named Karl von Frisch decoded the dance and won a Nobel Prize in 1973.",
+      "additionalInfoJa": "このダンスを解明したカール・フォン・フリッシュは、1973年にノーベル賞を受賞しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "follow",
+          "pos": "動詞",
+          "meaningJa": "追う、ついていく"
+        },
+        {
+          "word": "pick up",
+          "pos": "動詞句",
+          "meaningJa": "（においなどを）感じ取る"
+        },
+        {
+          "word": "scent",
+          "pos": "名詞",
+          "meaningJa": "におい"
+        },
+        {
+          "word": "place",
+          "pos": "名詞",
+          "meaningJa": "場所"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "pick up the scent",
+        "ja": "においを感じ取る"
+      },
+      "explanationJa": "「pick up」には「持ち上げる」のほか「（においや音を）感じ取る」という意味があります。3つの動作を and でつなぐと、流れが伝わりやすくなります。"
+    }
+  ]
+}
