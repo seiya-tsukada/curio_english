@@ -48,13 +48,13 @@ class SentenceCheck(BaseModel):
         description="ok = every claim is supported by a reliable source and the Japanese matches; "
         "doubtful = unsupported, disputed, exaggerated or outdated; wrong = contradicted by sources"
     )
-    issue: str = Field(description='What is wrong or doubtful, in Japanese. "" when ok.')
+    issue: str = Field(description='What is wrong or doubtful, written in Japanese. Empty string "" when ok.')
     sources: list[str] = Field(description="URLs of the pages that support or contradict the claims")
 
 
 class Verification(BaseModel):
     sentences: list[SentenceCheck]
-    summary: str = Field(description="One or two sentences in Japanese on the topic as a whole")
+    summary: str = Field(description="One or two sentences on the topic as a whole, written in Japanese")
 
 
 VERDICT_LABELS = {"ok": "✅ OK", "doubtful": "⚠️ 要確認", "wrong": "❌ 誤り"}
@@ -87,6 +87,8 @@ Check the topic "{topic['titleEn']}" ({topic['titleJa']}) sentence by sentence. 
 1. Check every factual claim in the English sentence and its extra info against the web search results and reliable sources (encyclopedias, official sites, academic or major news sources). Numbers, dates, names and records must match.
 2. For quotes, check that the person really said it (misattributed and invented quotes are common).
 3. Check that the Japanese says the same thing as the English.
+
+Write "issue" and "summary" in Japanese (日本語で書くこと). Leave "issue" as an empty string for "ok" sentences.
 
 Mark a sentence "ok" only if all of this holds and you can cite at least one source URL. Use "doubtful" for claims you cannot confirm, popular myths, disputed or exaggerated claims, and anything that may be outdated; use "wrong" when sources contradict it. Return exactly {len(topic['sentences'])} entries, one per sentence, in order.
 
@@ -123,7 +125,7 @@ def verify(topic: dict, provider: str | None, model: str | None) -> tuple[bool, 
         [
             "### 自動の事実確認",
             "",
-            f"**判定: {'✅ 問題なし（自動でマージします）' if passed else '⚠️ 要確認（人の確認が必要です）'}**",
+            f"**判定: {'✅ 問題なし' if passed else '⚠️ 要確認（人の確認が必要です）'}**",
             "",
             f"{result.summary}",
             "",
