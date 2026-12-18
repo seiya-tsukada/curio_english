@@ -1,9 +1,8 @@
 /**
  * POST /api/feedback — forwards in-app feedback to Slack via an Incoming Webhook.
- * GET  /api/feedback — { available } so the app can show "準備中" until it is set up.
  *
- * Env: SLACK_WEBHOOK_URL (Vercel project settings). Without it GET reports
- * available: false and POST answers 503.
+ * Env: SLACK_WEBHOOK_URL (Vercel project settings, required). Without it POST
+ * answers 503 and the app tells the user sending is unavailable.
  *
  * The webhook URL must never reach the browser, which is why this hop exists.
  *
@@ -180,15 +179,6 @@ function json(status, body) {
     status,
     headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' },
   });
-}
-
-/**
- * GET /api/feedback — tells the app whether sending is switched on, so the
- * buttons can show "準備中" until SLACK_WEBHOOK_URL is set. Never reveals the URL.
- * @returns {Response}
- */
-export function GET() {
-  return json(200, { available: Boolean(process.env.SLACK_WEBHOOK_URL) });
 }
 
 /**

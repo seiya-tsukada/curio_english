@@ -7,12 +7,10 @@ import {
   type FormEvent,
   type ReactNode,
 } from 'react';
-import { CheckCircle2, Construction, Flag, MessageSquare, Send, X } from 'lucide-react';
+import { CheckCircle2, Flag, MessageSquare, Send, X } from 'lucide-react';
 import {
-  fetchFeedbackAvailable,
   MESSAGE_MAX_LENGTH,
   sendFeedback,
-  type FeedbackAvailability,
   type FeedbackContext,
   type FeedbackKind,
   type FeedbackResult,
@@ -248,84 +246,25 @@ function ModalShell({ onClose, titleId, title, children }: ModalShellProps) {
   );
 }
 
-/** Shown instead of the form while sending is not switched on (no SLACK_WEBHOOK_URL). */
-function UnderConstructionDialog({ onClose }: { onClose: () => void }) {
-  const titleId = useId();
-  return (
-    <ModalShell onClose={onClose} titleId={titleId} title="ただいま準備中です">
-      <div className="mt-4 space-y-5">
-        <div className="flex items-start gap-3 p-4 rounded-2xl bg-amber-50 border border-amber-200 text-amber-900">
-          <Construction className="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true" />
-          <p className="text-sm leading-relaxed">
-            ご意見・誤りの報告フォームは、現在準備を進めています。公開まで、もうしばらくお待ちください。
-          </p>
-        </div>
-        <button
-          type="button"
-          onClick={onClose}
-          className="w-full min-h-[44px] rounded-xl bg-[#13284B] text-white text-sm font-semibold hover:bg-[#1E3A6A] cursor-pointer"
-        >
-          閉じる
-        </button>
-      </div>
-    </ModalShell>
-  );
-}
-
-function useFeedbackAvailability(): FeedbackAvailability {
-  const [availability, setAvailability] = useState<FeedbackAvailability>('checking');
-  useEffect(() => {
-    let active = true;
-    fetchFeedbackAvailable().then((available) => {
-      if (active) setAvailability(available ? 'available' : 'unavailable');
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
-  return availability;
-}
-
-interface LauncherTriggerProps {
-  availability: FeedbackAvailability;
-  onClick: () => void;
-}
-
 /**
- * Wires a trigger to the right dialog: the form when sending is available,
- * the "準備中" notice otherwise. Triggers render themselves as disabled until
- * availability is confirmed.
+ * A trigger plus the feedback form it opens. SLACK_WEBHOOK_URL is expected to
+ * be set in production; if it is missing, sending fails with a message.
  */
 function FeedbackLauncher({
   context,
   renderTrigger,
 }: {
   context?: FeedbackContext;
-  renderTrigger: (props: LauncherTriggerProps) => ReactNode;
+  renderTrigger: (onClick: () => void) => ReactNode;
 }) {
-  const availability = useFeedbackAvailability();
-  const [open, setOpen] = useState<'none' | 'form' | 'notice'>('none');
-  const close = useCallback(() => setOpen('none'), []);
-
-  const handleClick = () => {
-    if (availability === 'checking') return;
-    setOpen(availability === 'available' ? 'form' : 'notice');
-  };
+  const [open, setOpen] = useState(false);
+  const close = useCallback(() => setOpen(false), []);
 
   return (
     <>
-      {renderTrigger({ availability, onClick: handleClick })}
-      <FeedbackDialog open={open === 'form'} onClose={close} context={context} />
-      {open === 'notice' && <UnderConstructionDialog onClose={close} />}
+      {renderTrigger(() => setOpen(true))}
+      <FeedbackDialog open={open} onClose={close} context={context} />
     </>
-  );
-}
-
-function ComingSoonBadge() {
-  return (
-    <span className="ml-1 px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-bold leading-none">
-      準備中
-    </span>
   );
 }
 
@@ -333,25 +272,16 @@ function ComingSoonBadge() {
 export function FeedbackButton() {
   return (
     <FeedbackLauncher
-      renderTrigger={({ availability, onClick }) => {
-        const ready = availability === 'available';
-        return (
-          <button
-            type="button"
-            onClick={onClick}
-            aria-disabled={!ready}
-            className={`min-h-[40px] px-4 py-2 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5 whitespace-nowrap ${
-              ready
-                ? 'bg-[#13284B] text-white hover:bg-[#1E3A6A] cursor-pointer'
-                : 'bg-slate-100 border border-slate-200 text-slate-400 cursor-not-allowed'
-            }`}
-          >
-            <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" />
-            <span>ご意見を送る</span>
-            {availability === 'unavailable' && <ComingSoonBadge />}
-          </button>
-        );
-      }}
+      renderTrigger={(onClick) => (
+        <button
+          type="button"
+          onClick={onClick}
+          className="min-h-[40px] px-4 py-2 rounded-xl text-xs font-semibold inline-flex items-center justify-center gap-1.5 whitespace-nowrap bg-[#13284B] text-white hover:bg-[#1E3A6A] cursor-pointer"
+        >
+          <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" />
+          <span>ご意見を送る</span>
+        </button>
+      )}
     />
   );
 }
@@ -361,25 +291,16 @@ export function ReportErrorLink({ context }: { context: FeedbackContext }) {
   return (
     <FeedbackLauncher
       context={context}
-      renderTrigger={({ availability, onClick }) => {
-        const ready = availability === 'available';
-        return (
-          <button
-            type="button"
-            onClick={onClick}
-            aria-disabled={!ready}
-            className={`inline-flex items-center gap-1.5 min-h-[36px] px-1 text-xs font-medium ${
-              ready
-                ? 'text-slate-500 hover:text-[#13284B] underline-offset-2 hover:underline cursor-pointer'
-                : 'text-slate-400 cursor-not-allowed'
-            }`}
-          >
-            <Flag className="w-3.5 h-3.5" aria-hidden="true" />
-            この文の誤りを報告
-            {availability === 'unavailable' && <ComingSoonBadge />}
-          </button>
-        );
-      }}
+      renderTrigger={(onClick) => (
+        <button
+          type="button"
+          onClick={onClick}
+          className="inline-flex items-center gap-1.5 min-h-[36px] px-1 text-xs font-medium text-slate-500 hover:text-[#13284B] underline-offset-2 hover:underline cursor-pointer"
+        >
+          <Flag className="w-3.5 h-3.5" aria-hidden="true" />
+          この文の誤りを報告
+        </button>
+      )}
     />
   );
 }
