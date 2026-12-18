@@ -1,9 +1,9 @@
 import { useMemo, useRef, useState } from 'react';
 import { ArrowRight, Check, ChevronDown, ChevronUp, Settings } from 'lucide-react';
-import type { LearningState, SentenceItem, VocabularyItem } from '../types/curio';
+import type { LearningState, SentenceItem, Topic, VocabularyItem } from '../types/curio';
 import { CATEGORY_MAP, TOPICS, getSentencesByTopic } from '../data';
-import { buildFeed, groupFeedByDate, splitDailyPicks } from '../utils/feed';
-import { getTodayKey } from '../utils/storage';
+import { NEW_ARRIVAL_DAYS, arrangeFeed, groupFeedByDate } from '../utils/feed';
+import { getDifficultyLabel, getTodayKey } from '../utils/storage';
 import { CategoryImage } from './CategoryImage';
 import { KnowledgeCard } from './KnowledgeCard';
 
@@ -35,15 +35,14 @@ export function DiscoveryFeed({
   const pickRefs = useRef<(HTMLDivElement | null)[]>([]);
   const todayKey = getTodayKey();
 
-  const feed = useMemo(
-    () => buildFeed(TOPICS, state.preferences),
-    [state.preferences]
+  const readSet = useMemo(() => new Set(state.viewedTopicIds), [state.viewedTopicIds]);
+  const { newArrivals, picks, past } = useMemo(
+    () => arrangeFeed(TOPICS, state.preferences, readSet, todayKey),
+    [state.preferences, readSet, todayKey]
   );
-  const { picks, past } = splitDailyPicks(feed);
-  const readSet = new Set(state.viewedTopicIds);
   const savedSet = new Set(state.savedSentenceIds);
   const savedWords = state.savedVocab.map((v) => v.word);
-  const unreadPicks = picks.filter((t) => !readSet.has(t.id)).length;
+  const unreadCount = [...newArrivals, ...picks].filter((t) => !readSet.has(t.id)).length;
   const pastGroups = groupFeedByDate(past.slice(0, pastCount), todayKey);
   const followed = state.preferences.interestedCategories
     .map((id) => CATEGORY_MAP[id])
@@ -65,7 +64,33 @@ export function DiscoveryFeed({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
         <div className="lg:col-span-8 space-y-5">
-          {feed.length === 0 ? (
+          {/* New arrivals: every recent article, whatever the follow and difficulty settings */}
+          {newArrivals.length > 0 && (
+            <section aria-labelledby="new-arrivals-heading" className="space-y-2">
+              <div>
+                <h2 id="new-arrivals-heading" className="text-sm font-bold text-[#13284B]">
+                  新着
+                </h2>
+                <p className="text-xs text-slate-500 mt-0.5">
+                  直近{NEW_ARRIVAL_DAYS}日に届いた記事です。フォローや難しさの設定に関係なく表示します。
+                </p>
+              </div>
+              <ul className="bg-white rounded-3xl border border-slate-200/80 overflow-hidden">
+                {newArrivals.map((topic) => (
+                  <TopicRow
+                    key={topic.id}
+                    topic={topic}
+                    isRead={readSet.has(topic.id)}
+                    showNewBadge
+                    showLevel
+                    onOpenTopic={onOpenTopic}
+                  />
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {picks.length === 0 && past.length === 0 ? (
             <div className="bg-white rounded-3xl border border-slate-200/80 p-8 text-center">
               <p className="text-sm font-medium text-[#13284B]">
                 フォロー中のトピックに、今の難しさで読める記事がありません
@@ -80,7 +105,7 @@ export function DiscoveryFeed({
             </div>
           ) : (
             <>
-              {/* Today's picks */}
+              {/* Today's picks from the personalised feed, unread first */}
               <h2 className="text-sm font-bold text-[#13284B]">
                 今日の{picks.length}本
               </h2>
@@ -99,7 +124,6 @@ export function DiscoveryFeed({
                       topic={topic}
                       isSaved={savedSet.has(lead.id)}
                       isRead={readSet.has(topic.id)}
-                      isNew={!readSet.has(topic.id)}
                       savedWords={savedWords}
                       onToggleSaveSentence={onToggleSaveSentence}
                       onToggleSaveWord={onToggleSaveWord}
@@ -121,7 +145,7 @@ export function DiscoveryFeed({
               })}
 
               {/* A clear stopping point once today's picks are read */}
-              {unreadPicks === 0 && (
+              {unreadCount === 0 && (
                 <div className="rounded-3xl bg-[#E9F5DF] px-5 py-4 flex items-center gap-3 text-[#1D3B2A]">
                   <span className="w-9 h-9 rounded-full bg-white/70 flex items-center justify-center shrink-0">
                     <Check className="w-4 h-4" aria-hidden="true" />
@@ -160,58 +184,14 @@ export function DiscoveryFeed({
                             {group.label}
                           </h3>
                           <ul>
-                            {group.topics.map((topic) => {
-                              const isRead = readSet.has(topic.id);
-                              // Older articles count as 新着 only if published today.
-                              const isNew = !isRead && group.label === '今日';
-                              const category = CATEGORY_MAP[topic.categoryId];
-                              return (
-                                <li key={topic.id} className="border-t border-slate-100">
-                                  <button
-                                    type="button"
-                                    onClick={() => onOpenTopic(topic.id, 1)}
-                                    className="w-full px-4 sm:px-5 py-3 text-left flex items-center gap-3 hover:bg-slate-50 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#13284B]"
-                                  >
-                                    <CategoryImage
-                                      categoryId={topic.categoryId}
-                                      topicId={topic.id}
-                                      alt=""
-                                      className={`w-14 h-14 rounded-xl shrink-0 ${isRead ? 'opacity-50' : ''}`}
-                                    />
-                                    <span className="min-w-0 flex-1">
-                                      <span className="flex items-center gap-1.5 text-[11px] text-slate-500">
-                                        {isRead ? (
-                                          <span className="rounded-full bg-[#E9F5DF] px-2 py-0.5 font-semibold text-emerald-800">
-                                            既読
-                                          </span>
-                                        ) : isNew ? (
-                                          <span className="rounded-full bg-[#EEF4FF] px-2 py-0.5 font-semibold text-[#3B66D4]">
-                                            新着
-                                          </span>
-                                        ) : null}
-                                        <span>
-                                          {category?.nameJa} · {topic.estimatedMinutes}分
-                                        </span>
-                                      </span>
-                                      <span
-                                        className={`block text-sm font-semibold mt-0.5 leading-snug truncate ${
-                                          isRead ? 'text-slate-400' : 'text-[#13284B]'
-                                        }`}
-                                      >
-                                        {topic.titleEn}
-                                      </span>
-                                      <span
-                                        className={`block text-xs mt-0.5 truncate ${
-                                          isRead ? 'text-slate-400' : 'text-slate-600'
-                                        }`}
-                                      >
-                                        {topic.titleJa}
-                                      </span>
-                                    </span>
-                                  </button>
-                                </li>
-                              );
-                            })}
+                            {group.topics.map((topic) => (
+                              <TopicRow
+                                key={topic.id}
+                                topic={topic}
+                                isRead={readSet.has(topic.id)}
+                                onOpenTopic={onOpenTopic}
+                              />
+                            ))}
                           </ul>
                         </section>
                       ))}
@@ -279,5 +259,64 @@ export function DiscoveryFeed({
         </aside>
       </div>
     </div>
+  );
+}
+
+interface TopicRowProps {
+  topic: Topic;
+  isRead: boolean;
+  /** Marks unread rows as 新着. */
+  showNewBadge?: boolean;
+  /** Shows the article's difficulty, for lists not filtered by the setting. */
+  showLevel?: boolean;
+  onOpenTopic: (topicId: string, startOrder?: number) => void;
+}
+
+function TopicRow({ topic, isRead, showNewBadge = false, showLevel = false, onOpenTopic }: TopicRowProps) {
+  const category = CATEGORY_MAP[topic.categoryId];
+  return (
+    <li className="border-t border-slate-100 first:border-t-0">
+      <button
+        type="button"
+        onClick={() => onOpenTopic(topic.id, 1)}
+        className="w-full px-4 sm:px-5 py-3 text-left flex items-center gap-3 hover:bg-slate-50 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#13284B]"
+      >
+        <CategoryImage
+          categoryId={topic.categoryId}
+          topicId={topic.id}
+          alt=""
+          className={`w-14 h-14 rounded-xl shrink-0 ${isRead ? 'opacity-50' : ''}`}
+        />
+        <span className="min-w-0 flex-1">
+          <span className="flex items-center gap-1.5 text-[11px] text-slate-500">
+            {isRead ? (
+              <span className="rounded-full bg-[#E9F5DF] px-2 py-0.5 font-semibold text-emerald-800">
+                既読
+              </span>
+            ) : showNewBadge ? (
+              <span className="rounded-full bg-[#EEF4FF] px-2 py-0.5 font-semibold text-[#3B66D4]">
+                新着
+              </span>
+            ) : null}
+            <span>
+              {category?.nameJa}
+              {showLevel && ` · ${getDifficultyLabel(topic.difficulty).ja}`} · {topic.estimatedMinutes}分
+            </span>
+          </span>
+          <span
+            className={`block text-sm font-semibold mt-0.5 leading-snug truncate ${
+              isRead ? 'text-slate-400' : 'text-[#13284B]'
+            }`}
+          >
+            {topic.titleEn}
+          </span>
+          <span
+            className={`block text-xs mt-0.5 truncate ${isRead ? 'text-slate-400' : 'text-slate-600'}`}
+          >
+            {topic.titleJa}
+          </span>
+        </span>
+      </button>
+    </li>
   );
 }

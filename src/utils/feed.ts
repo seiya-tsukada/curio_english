@@ -59,10 +59,55 @@ export function groupFeedByDate(feed: Topic[], todayKey: string): FeedGroup[] {
   return groups;
 }
 
-/** How many of the newest articles are shown as image cards at the top of the feed. */
+/** How many articles are shown as image cards under 今日の読み物. */
 export const DAILY_PICK_COUNT = 3;
 
-/** Splits a newest-first feed into the day's few picks and the older backlog. */
-export function splitDailyPicks<T>(feed: T[], count = DAILY_PICK_COUNT): { picks: T[]; past: T[] } {
-  return { picks: feed.slice(0, count), past: feed.slice(count) };
+/** Articles published within this many days (today included) count as 新着. */
+export const NEW_ARRIVAL_DAYS = 3;
+
+/**
+ * Every article published in the last `days` days, newest first, whatever the
+ * followed topics and difficulty setting: freshly generated articles always
+ * reach the reader, even when they fall outside the personalised feed.
+ */
+export function selectNewArrivals(
+  topics: Topic[],
+  todayKey: string,
+  days = NEW_ARRIVAL_DAYS
+): Topic[] {
+  return topics
+    .filter((t) => daysBetween(t.publishedAt, todayKey) < days)
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.id.localeCompare(b.id));
+}
+
+export interface FeedSections {
+  /** Recent articles from every topic and difficulty. */
+  newArrivals: Topic[];
+  /** A few articles from the personalised feed, unread ones first. */
+  picks: Topic[];
+  /** The rest of the personalised feed, newest first. */
+  past: Topic[];
+}
+
+/**
+ * Lays out the feed page: 新着 on top, then the day's picks from the
+ * personalised feed (unread before read, newest first within each), then the
+ * backlog. An article shown under 新着 is not repeated further down.
+ */
+export function arrangeFeed(
+  topics: Topic[],
+  preferences: UserPreferences,
+  readTopicIds: ReadonlySet<string>,
+  todayKey: string,
+  pickCount = DAILY_PICK_COUNT
+): FeedSections {
+  const newArrivals = selectNewArrivals(topics, todayKey);
+  const shown = new Set(newArrivals.map((t) => t.id));
+  const rest = buildFeed(topics, preferences).filter((t) => !shown.has(t.id));
+  // Stable sort keeps newest-first order within the unread and read halves.
+  const picks = [...rest]
+    .sort((a, b) => Number(readTopicIds.has(a.id)) - Number(readTopicIds.has(b.id)))
+    .slice(0, pickCount);
+  const picked = new Set(picks.map((t) => t.id));
+  return { newArrivals, picks, past: rest.filter((t) => !picked.has(t.id)) };
 }

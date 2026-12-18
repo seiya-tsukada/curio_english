@@ -12,7 +12,7 @@ export const STORAGE_KEY = 'curio_learning_state_v1';
 export const DEFAULT_PREFERENCES: UserPreferences = {
   // Empty means "follow everything" (see buildFeed); reset returns here.
   interestedCategories: [],
-  level: 'beginner',
+  level: 'elementary',
 };
 
 export function createInitialLearningState(): LearningState {
