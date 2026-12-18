@@ -2,7 +2,7 @@ import { test } from 'vitest';
 import assert from 'node:assert/strict';
 import { ALL_SENTENCES, CATEGORIES, SENTENCE_MAP, TOPICS } from './data';
 import { getRelatedSentences } from './utils/recommendation';
-import { buildFeed, groupFeedByDate, splitDailyPicks } from './utils/feed';
+import { arrangeFeed, buildFeed, groupFeedByDate, selectNewArrivals } from './utils/feed';
 import { tokenizeSentenceWithVocab } from './utils/textTokens';
 import { getTopicImage } from './utils/topicImage';
 import { existsSync } from 'node:fs';
@@ -48,7 +48,7 @@ test('following no topics means every topic reaches the feed', () => {
   assert.deepEqual(createInitialLearningState().preferences.interestedCategories, []);
 });
 
-test('feed splits off the daily picks and groups the rest by date', () => {
+test('feed groups articles by date', () => {
   const topic = (id: string, publishedAt: string) => ({ ...TOPICS[0], id, publishedAt });
   const feed = [
     topic('a', '2026-12-01'),
@@ -62,9 +62,68 @@ test('feed splits off the daily picks and groups the rest by date', () => {
     groups.map((g) => [g.label, g.topics.map((t) => t.id)]),
     [['今日', ['a']], ['昨日', ['b']], ['今週', ['c']], ['今月', ['d']], ['それ以前', ['e']]]
   );
-  const { picks, past } = splitDailyPicks(feed, 3);
-  assert.deepEqual(picks.map((t) => t.id), ['a', 'b', 'c']);
-  assert.deepEqual(past.map((t) => t.id), ['d', 'e']);
+});
+
+test('new arrivals cover the last three days whatever the settings', () => {
+  const topic = (id: string, publishedAt: string, difficulty: 'beginner' | 'intermediate') => ({
+    ...TOPICS[0],
+    id,
+    publishedAt,
+    difficulty,
+    categoryId: 'technology' as const,
+  });
+  const topics = [
+    topic('today-hard', '2026-12-18', 'intermediate'),
+    topic('two-days-ago', '2026-12-16', 'beginner'),
+    topic('three-days-ago', '2026-12-15', 'beginner'),
+  ];
+  assert.deepEqual(
+    selectNewArrivals(topics, '2026-12-18').map((t) => t.id),
+    ['today-hard', 'two-days-ago']
+  );
+
+  // Following history at beginner level hides today-hard from the personalised
+  // feed, but it still reaches the reader as a new arrival.
+  const { newArrivals, picks, past } = arrangeFeed(
+    topics,
+    { interestedCategories: ['history'], level: 'beginner' },
+    new Set(),
+    '2026-12-18'
+  );
+  assert.deepEqual(newArrivals.map((t) => t.id), ['today-hard', 'two-days-ago']);
+  assert.deepEqual([...picks, ...past], []);
+});
+
+test('daily picks put unread articles first and skip new arrivals', () => {
+  const topic = (id: string, publishedAt: string) => ({
+    ...TOPICS[0],
+    id,
+    publishedAt,
+    difficulty: 'beginner' as const,
+  });
+  const topics = [
+    topic('new', '2026-12-18'),
+    topic('a', '2026-12-10'),
+    topic('b', '2026-12-09'),
+    topic('c', '2026-12-08'),
+    topic('d', '2026-12-07'),
+    topic('e', '2026-12-06'),
+  ];
+  const { newArrivals, picks, past } = arrangeFeed(
+    topics,
+    { interestedCategories: [], level: 'elementary' },
+    new Set(['a', 'c']),
+    '2026-12-18'
+  );
+  assert.deepEqual(newArrivals.map((t) => t.id), ['new']);
+  assert.deepEqual(picks.map((t) => t.id), ['b', 'd', 'e']);
+  assert.deepEqual(past.map((t) => t.id), ['a', 'c']);
+});
+
+test('new readers start at the elementary level, which shows every difficulty', () => {
+  const preferences = createInitialLearningState().preferences;
+  assert.equal(preferences.level, 'elementary');
+  assert.equal(buildFeed(TOPICS, preferences).length, TOPICS.length);
 });
 
 test('related sentences exclude the current one', () => {
