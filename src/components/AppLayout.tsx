@@ -9,9 +9,9 @@ interface AppLayoutProps {
   children: ReactNode;
 }
 
-const DESKTOP_TABS: { id: MainTab; label: string; labelJa: string }[] = [
-  { id: 'discover', label: 'Feed', labelJa: 'フィード' },
-  { id: 'saved', label: 'Saved', labelJa: '保存' },
+const DESKTOP_TABS: { id: MainTab; label: string }[] = [
+  { id: 'discover', label: 'Feed' },
+  { id: 'saved', label: 'Saved' },
 ];
 
 export function AppLayout({
@@ -52,7 +52,7 @@ export function AppLayout({
                       : 'border-transparent font-medium text-slate-600 hover:text-[#13284B] hover:border-slate-300'
                   }`}
                 >
-                  {tab.label} · {tab.labelJa}
+                  {tab.label}
                 </button>
               );
             })}

@@ -43,7 +43,7 @@ export function SettingsView({
     <div className="max-w-3xl mx-auto space-y-6">
       <div>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#13284B]">
-          Settings · 設定
+          Settings
         </h1>
         <p className="text-sm text-slate-600 mt-1">
           フォローするトピックと英文の難しさを選べます。フィードにすぐ反映されます。
