@@ -49,7 +49,7 @@ export function CategoryGrid({ onOpenTopic }: CategoryGridProps) {
             )}
             <h1 className="text-2xl sm:text-3xl font-bold text-[#13284B]">
               {activeCategoryInfo
-                ? `${activeCategoryInfo.nameEn} · ${activeCategoryInfo.nameJa}`
+                ? activeCategoryInfo.nameEn
                 : 'トピック検索結果'}
             </h1>
             {activeCategoryInfo && (
