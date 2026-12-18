@@ -71,12 +71,13 @@ npm run dev
 
 ## 記事の自動生成と運用
 
-GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/generate-topic.yml)）が毎日 06:00 JST に記事を1件生成し、**PR として提出**します。続けて LLM がウェブ検索で事実確認し、**問題がなければ自動でマージ**します。怪しい点がある記事だけが `needs-review` ラベル付きで PR に残り、人が確認します。
+GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/generate-topic.yml)）が毎日 06:00 JST に**入門・初級・中級の記事を1本ずつ（計3本）**生成し、1本ずつ **PR として提出**します。どの難易度設定の利用者にも毎日新着が届くようにするためです。各記事は LLM がウェブ検索で事実確認し、**問題がなければ自動でマージ**します。怪しい点がある記事だけが `needs-review` ラベル付きで PR に残り、人が確認します。
 
 ```
 毎日 06:00 JST  GitHub Actions
+  → scripts/daily_topics.sh が難易度ごとに以下を繰り返す（入門・初級・中級の3本）
   → scripts/generate_topic.py が LLM でトピックを1件生成（既定は OpenRouter の DeepSeek 最新版）
-  → スキーマ検証・テスト・ビルド（不正ならここで失敗し、PR は作られない）
+  → スキーマ検証（不正ならその記事だけ捨てる）。3本そろったらビルド（失敗したら何も公開しない）
   → scripts/verify_topic.py が事実確認（ウェブ検索あり。結果と出典を PR に記載）
   → ブランチ content/topic-<slug> を作成して PR を提出
   → 確認が通れば自動マージ → Vercel が本番へ自動デプロイ
@@ -106,11 +107,12 @@ GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/gene
 
 ### 生成ルール
 
-- **カテゴリ:** 記事数が最も少ないカテゴリを自動選択（手動実行時は指定可）
-- **難易度:** そのカテゴリで最も少ない難易度を自動選択
+- **本数と難易度:** 1日3本、入門・初級・中級を1本ずつ。手動実行では *difficulty* で1本だけ作ることもできます（試すときに便利です）。1本が失敗しても残りは公開され、実行は最後に「失敗」になって通知が届きます。
+- **カテゴリ:** 記事数が最も少ないカテゴリを1本ごとに選ぶため、同じ日の3本は別々のカテゴリになります（手動実行時は指定可）
+- **難易度（スクリプト単体で使う場合）:** `--difficulty` を省くと、そのカテゴリで最も少ない難易度を選びます
 - **重複回避:** 既存の全トピックのタイトルをプロンプトに渡して重複を避ける
 - **ID・公開日:** スクリプトが `topic-<slug>` / `sent-<slug>-N` と、実行日（JST）の `publishedAt` を付与
-- **事実確認:** [`scripts/verify_topic.py`](scripts/verify_topic.py) が、単語リストの単語が英文に含まれるかを機械的に確かめたうえで、LLM にウェブ検索つきで各文（英文・補足・和訳）を確認させます。5文すべてが「OK」で出典 URL があるときだけ自動マージします。確認自体が失敗した場合も、人の確認に回します。
+- **事実確認:** [`scripts/verify_topic.py`](scripts/verify_topic.py) が、単語リストの単語が英文に含まれるかを機械的に確かめたうえで、LLM にウェブ検索つきで各文（英文・補足・和訳）を確認させます。5文すべてが「OK」のときだけ自動マージします。「要確認」になるのは、確認できない具体的な主張（数値・日付・人名・記録・「世界初」などの表現・名言の発言者）、よく知られた俗説、議論のある・古くなった内容です。教科書レベルの一般常識は、検索結果に明記がなくても OK とします。出典が1件もない場合は、ウェブ検索が効いていないとみなして人の確認に回します。確認自体が失敗した場合も、人の確認に回します。
 - **検証:** 記事の正式なスキーマは [`src/content/schema.ts`](src/content/schema.ts)（Zod）だけです。Python 側は LLM への出力形式（Pydantic）と ID・文数・重複のチェックのみを持ち、生成後にワークフローが `npm test` / `npm run build` でスキーマ検証します。スキーマに項目を足すときは Python の `GeneratedTopic` も合わせて更新してください。
 - **LLM の切り替え:** AI を呼ぶ部分は [`scripts/llm/`](scripts/llm/) に分離しています（下記「LLM プロバイダ」）。
 - **依存関係:** スクリプト先頭の `# /// script` ブロック（PEP 723）に記載しています。`uv run` が自動でインストールするため、`requirements.txt` などは不要です。
@@ -129,14 +131,15 @@ GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/gene
 | 事実確認だけ試す | `uv run scripts/verify_topic.py content/topics/<ファイル>.json`（`OPENROUTER_API_KEY` が必要） |
 | 文体・方針を変える | [`scripts/generate_topic.py`](scripts/generate_topic.py) の `build_prompt` |
 | ローカルで試す | `uv run scripts/generate_topic.py --dry-run`（ファイルを書かずに出力のみ。`--provider openai --model <name>` で切り替え可） |
-| カテゴリ・日付を指定して生成 | `uv run scripts/generate_topic.py --category history --date 2026-12-24` → `npm test` で検証 |
+| 本数・難易度を変える | ワークフローの `DIFFICULTIES`（例: `beginner elementary` で1日2本） |
+| カテゴリ・日付を指定して生成 | `uv run scripts/generate_topic.py --category history --difficulty beginner --date 2026-12-24` → `npm test` で検証 |
 
 ### 注意点
 
 - GitHub の定期実行は数分〜数十分遅れることがあります。また、公開リポジトリは 60 日間アクティビティがないと自動で無効化されます（Actions タブから再有効化できます）。
 - `needs-review` の PR が溜まると、同じ題材が重複して生成される可能性があります（重複チェックはマージ済みの記事だけが対象）。こまめにマージ／クローズしてください。
 - 自動の事実確認は、人の裏取りの代わりにはなりません。LLM が見落とすこともあるため、「この文の誤りを報告」で届いた指摘は早めに直してください。
-- API 利用料は 1 回あたり数円程度が目安です（既定の DeepSeek Flash の場合。生成と確認のトークン代に、OpenRouter のウェブ検索料金が加わります）。
+- API 利用料は 1 本あたり数円、1日十数円程度が目安です（既定の DeepSeek Flash の場合。生成と確認のトークン代に、OpenRouter のウェブ検索料金が加わります）。
 
 ### LLM プロバイダ
 

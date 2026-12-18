@@ -10,7 +10,7 @@
 # ///
 """Generate one new topic with an LLM and write it to content/topics/.
 
-    uv run scripts/generate_topic.py [--category ID] [--date YYYY-MM-DD]
+    uv run scripts/generate_topic.py [--category ID] [--difficulty LEVEL] [--date YYYY-MM-DD]
                                      [--provider NAME] [--model NAME] [--dry-run]
 
 The LLM is chosen by --provider/--model or LLM_PROVIDER/LLM_MODEL (default:
@@ -188,6 +188,9 @@ def write_github_output(values: dict[str, str]) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--category", choices=get_args(CategoryId), help="default: the category with the fewest topics")
+    parser.add_argument(
+        "--difficulty", choices=get_args(Difficulty), help="default: the level with the fewest topics in the category"
+    )
     parser.add_argument("--date", help="publishedAt (YYYY-MM-DD). default: today in JST")
     parser.add_argument("--provider", help="LLM provider (default: $LLM_PROVIDER or openrouter)")
     parser.add_argument("--model", help="model name (default: $LLM_MODEL or the provider's default)")
@@ -196,7 +199,7 @@ def main() -> int:
 
     topics = read_topics()
     category = args.category or least_used(get_args(CategoryId), [t["categoryId"] for t in topics])
-    difficulty = least_used(
+    difficulty = args.difficulty or least_used(
         get_args(Difficulty), [t["difficulty"] for t in topics if t["categoryId"] == category]
     )
     published_at = args.date or datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
@@ -225,6 +228,7 @@ def main() -> int:
             "title_en": topic["titleEn"],
             "title_ja": topic["titleJa"],
             "category": category,
+            "difficulty": difficulty,
             "llm": f"{llm.name}/{llm.model}",
         }
     )
