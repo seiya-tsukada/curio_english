@@ -55,7 +55,7 @@ export function DiscoveryFeed({
       <div className="flex items-end justify-between gap-3">
         <div className="min-w-0">
           <h1 className="text-xl sm:text-3xl font-bold tracking-tight text-[#13284B]">
-            Feed · フィード
+            Feed
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 mt-0.5 sm:mt-1">
             フォロー中のトピックから、毎日少しずつ英語の読み物が届きます。

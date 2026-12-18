@@ -49,7 +49,7 @@ export function CategoryGrid({ onOpenTopic }: CategoryGridProps) {
             )}
             <h1 className="text-2xl sm:text-3xl font-bold text-[#13284B]">
               {activeCategoryInfo
-                ? `${activeCategoryInfo.nameEn} · ${activeCategoryInfo.nameJa}`
+                ? activeCategoryInfo.nameEn
                 : 'トピック検索結果'}
             </h1>
             {activeCategoryInfo && (
@@ -149,7 +149,7 @@ export function CategoryGrid({ onOpenTopic }: CategoryGridProps) {
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
           <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#13284B]">
-            Topics · カテゴリーから探す
+            Topics
           </h1>
           <p className="text-sm text-slate-600 mt-1">
             {CATEGORIES.length}のジャンル・{TOPICS.length}本の知的好奇心ストーリー（全{ALL_SENTENCES.length}文）を収録しています。

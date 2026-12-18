@@ -35,7 +35,7 @@ export function SavedView({
     <div className="max-w-3xl mx-auto space-y-6">
       <div>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#13284B]">
-          Saved · 保存
+          Saved
         </h1>
         <p className="text-sm text-slate-600 mt-1">
           あとで読みたい記事と、気になった単語をまとめています。

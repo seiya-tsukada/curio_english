@@ -6,9 +6,9 @@ interface BottomNavigationProps {
   onSelectTab: (tab: MainTab) => void;
 }
 
-const NAV_ITEMS: { id: MainTab; labelEn: string; labelJa: string; Icon: typeof Newspaper }[] = [
-  { id: 'discover', labelEn: 'Feed', labelJa: 'フィード', Icon: Newspaper },
-  { id: 'saved', labelEn: 'Saved', labelJa: '保存', Icon: Bookmark },
+const NAV_ITEMS: { id: MainTab; label: string; Icon: typeof Newspaper }[] = [
+  { id: 'discover', label: 'Feed', Icon: Newspaper },
+  { id: 'saved', label: 'Saved', Icon: Bookmark },
 ];
 
 export function BottomNavigation({ activeTab, onSelectTab }: BottomNavigationProps) {
@@ -18,7 +18,7 @@ export function BottomNavigation({ activeTab, onSelectTab }: BottomNavigationPro
       className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/80"
     >
       <div className="grid grid-cols-2 h-16 items-center max-w-lg mx-auto">
-        {NAV_ITEMS.map(({ id, labelEn, labelJa, Icon }) => {
+        {NAV_ITEMS.map(({ id, label, Icon }) => {
           const active = activeTab === id;
           return (
             <button
@@ -35,9 +35,8 @@ export function BottomNavigation({ activeTab, onSelectTab }: BottomNavigationPro
                 aria-hidden="true"
               />
               <span className={`text-[10px] leading-tight whitespace-nowrap ${active ? 'font-semibold' : 'font-medium'}`}>
-                {labelJa}
+                {label}
               </span>
-              <span className="sr-only">{labelEn}</span>
             </button>
           );
         })}
