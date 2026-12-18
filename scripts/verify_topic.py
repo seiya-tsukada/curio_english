@@ -16,8 +16,8 @@ Two kinds of checks:
 - Facts and translation: an LLM with web search checks each sentence (English,
   extra info, and the Japanese translation) and cites the pages it relied on.
 
-The topic passes only if every check passes and every sentence is backed by at
-least one source. The result is written as Markdown (for the pull request) and,
+The topic passes only if every check passes (sentences that are common
+knowledge pass without a source) and at least one source was cited. The result is written as Markdown (for the pull request) and,
 on GitHub Actions, as the `verdict` output: `pass` or `review`.
 
 The LLM is VERIFY_PROVIDER/VERIFY_MODEL, falling back to LLM_PROVIDER/LLM_MODEL
@@ -45,10 +45,14 @@ Verdict = Literal["ok", "doubtful", "wrong"]
 class SentenceCheck(BaseModel):
     sentence: int = Field(description="1-based sentence number")
     verdict: Verdict = Field(
-        description="ok = every claim is supported by a reliable source and the Japanese matches; "
-        "doubtful = unsupported, disputed, exaggerated or outdated; wrong = contradicted by sources"
+        description="ok = supported by sources or standard textbook knowledge, nothing contradicts it, "
+        "and the Japanese matches; doubtful = a specific claim that cannot be confirmed, a myth, disputed or "
+        "outdated; wrong = contradicted by sources"
     )
-    issue: str = Field(description='What is wrong or doubtful, written in Japanese. Empty string "" when ok.')
+    issue: str = Field(
+        description='Written in Japanese. For doubtful/wrong: what is wrong or doubtful. '
+        'For ok: "" or a short note on a minor point that does not need fixing.'
+    )
     sources: list[str] = Field(description="URLs of the pages that support or contradict the claims")
 
 
@@ -80,17 +84,21 @@ def build_prompt(topic: dict) -> str:
 - Extra info (Japanese): {s['additionalInfoJa']}"""
         for index, s in enumerate(topic["sentences"], start=1)
     )
-    return f"""You are a strict fact-checker for Curio, an English reading app for Japanese learners.
-Readers trust every sentence, so anything that is not clearly supported must be flagged.
+    return f"""You are a careful fact-checker for Curio, an English reading app for Japanese learners.
+Your job is to catch real errors, not to demand a citation for every everyday detail.
 
 Check the topic "{topic['titleEn']}" ({topic['titleJa']}) sentence by sentence. For each sentence:
 1. Check every factual claim in the English sentence and its extra info against the web search results and reliable sources (encyclopedias, official sites, academic or major news sources). Numbers, dates, names and records must match.
 2. For quotes, check that the person really said it (misattributed and invented quotes are common).
 3. Check that the Japanese says the same thing as the English.
 
-Write "issue" and "summary" in Japanese (日本語で書くこと). Leave "issue" as an empty string for "ok" sentences.
+Write "issue" and "summary" in Japanese (日本語で書くこと).
 
-Mark a sentence "ok" only if all of this holds and you can cite at least one source URL. Use "doubtful" for claims you cannot confirm, popular myths, disputed or exaggerated claims, and anything that may be outdated; use "wrong" when sources contradict it. Return exactly {len(topic['sentences'])} entries, one per sentence, in order.
+How to judge:
+- "ok": the sentence is supported by the sources, OR it is standard, widely accepted knowledge (what a textbook or encyclopedia would say) and nothing in the sources contradicts it. A detail that is not spelled out in the search results is still "ok" when it is common knowledge (for example, that a charging coil is made of copper wire, or that some energy is lost as heat). You may add a short note in "issue" for a minor point.
+- "doubtful": only for a SPECIFIC claim you cannot confirm and that is not common knowledge (numbers, dates, names, records, "first/largest/only" claims, who said a quote), for popular myths, and for disputed or outdated claims.
+- "wrong": sources contradict it, or the Japanese says something different from the English.
+Cite the URLs you relied on whenever you have them; a common-knowledge sentence may have none. Return exactly {len(topic['sentences'])} entries, one per sentence, in order.
 
 {sentences}"""
 
@@ -113,11 +121,12 @@ def verify(topic: dict, provider: str | None, model: str | None) -> tuple[bool, 
             continue
         if check.verdict != "ok":
             problems.append(f"文{index}: {check.issue or VERDICT_LABELS[check.verdict]}")
-        elif not check.sources:
-            problems.append(f"文{index}: 出典がありません")
         sources = " ".join(f"[{n}]({url})" for n, url in enumerate(check.sources, start=1))
         issue = check.issue.replace("|", "\\|").replace("\n", " ")
         rows.append(f"| {index} | {VERDICT_LABELS[check.verdict]} | {sentence['english']} | {issue} | {sources} |")
+
+    if not any(check.sources for check in result.sentences):
+        problems.append("どの文にも出典がありません（ウェブ検索の結果を使えていない可能性があります）")
 
     passed = not problems
     used = f"{llm.name}/{llm.model}"

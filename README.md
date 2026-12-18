@@ -112,7 +112,7 @@ GitHub Actions（[`.github/workflows/generate-topic.yml`](.github/workflows/gene
 - **難易度（スクリプト単体で使う場合）:** `--difficulty` を省くと、そのカテゴリで最も少ない難易度を選びます
 - **重複回避:** 既存の全トピックのタイトルをプロンプトに渡して重複を避ける
 - **ID・公開日:** スクリプトが `topic-<slug>` / `sent-<slug>-N` と、実行日（JST）の `publishedAt` を付与
-- **事実確認:** [`scripts/verify_topic.py`](scripts/verify_topic.py) が、単語リストの単語が英文に含まれるかを機械的に確かめたうえで、LLM にウェブ検索つきで各文（英文・補足・和訳）を確認させます。5文すべてが「OK」で出典 URL があるときだけ自動マージします。確認自体が失敗した場合も、人の確認に回します。
+- **事実確認:** [`scripts/verify_topic.py`](scripts/verify_topic.py) が、単語リストの単語が英文に含まれるかを機械的に確かめたうえで、LLM にウェブ検索つきで各文（英文・補足・和訳）を確認させます。5文すべてが「OK」のときだけ自動マージします。「要確認」になるのは、確認できない具体的な主張（数値・日付・人名・記録・「世界初」などの表現・名言の発言者）、よく知られた俗説、議論のある・古くなった内容です。教科書レベルの一般常識は、検索結果に明記がなくても OK とします。出典が1件もない場合は、ウェブ検索が効いていないとみなして人の確認に回します。確認自体が失敗した場合も、人の確認に回します。
 - **検証:** 記事の正式なスキーマは [`src/content/schema.ts`](src/content/schema.ts)（Zod）だけです。Python 側は LLM への出力形式（Pydantic）と ID・文数・重複のチェックのみを持ち、生成後にワークフローが `npm test` / `npm run build` でスキーマ検証します。スキーマに項目を足すときは Python の `GeneratedTopic` も合わせて更新してください。
 - **LLM の切り替え:** AI を呼ぶ部分は [`scripts/llm/`](scripts/llm/) に分離しています（下記「LLM プロバイダ」）。
 - **依存関係:** スクリプト先頭の `# /// script` ブロック（PEP 723）に記載しています。`uv run` が自動でインストールするため、`requirements.txt` などは不要です。
