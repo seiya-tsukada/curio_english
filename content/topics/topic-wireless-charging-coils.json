@@ -1,0 +1,187 @@
+{
+  "id": "topic-wireless-charging-coils",
+  "categoryId": "technology",
+  "titleEn": "How a Charging Pad Works Without a Cable",
+  "titleJa": "充電パッドがケーブルなしで充電できる理由",
+  "subtitleJa": "ケーブルなしで電力を届ける、コイルと磁界のしくみ。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-18",
+  "sentences": [
+    {
+      "id": "sent-wireless-charging-coils-1",
+      "english": "Many phones today can charge up without plugging in a cable.",
+      "japanese": "今のスマホの多くは、ケーブルを差し込まなくても充電できます。",
+      "additionalInfoEn": "This feature is commonly known as wireless charging.",
+      "additionalInfoJa": "この機能は一般に「ワイヤレス充電」と呼ばれています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "plugging",
+          "pos": "動詞",
+          "meaningJa": "差し込むこと"
+        },
+        {
+          "word": "cable",
+          "pos": "名詞",
+          "meaningJa": "ケーブル、電線"
+        },
+        {
+          "word": "phones",
+          "pos": "名詞",
+          "meaningJa": "電話機、スマホ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "plugging in a cable",
+        "ja": "ケーブルを差し込む"
+      },
+      "explanationJa": "「without + 動名詞」で「〜せずに」という意味になります。ここでは without plugging in a cable で「ケーブルを差し込むことなく」です。"
+    },
+    {
+      "id": "sent-wireless-charging-coils-2",
+      "english": "Inside the charging pad sits a flat coil of copper wire.",
+      "japanese": "充電パッドの中には、銅線を平らに巻いたコイルが入っています。",
+      "additionalInfoEn": "The pad and the phone must sit very close together for this to work.",
+      "additionalInfoJa": "この仕組みが働くには、パッドとスマホがごく近い距離にある必要があります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "coil",
+          "pos": "名詞",
+          "meaningJa": "コイル、渦巻き"
+        },
+        {
+          "word": "copper",
+          "pos": "名詞",
+          "meaningJa": "銅"
+        },
+        {
+          "word": "flat",
+          "pos": "形容詞",
+          "meaningJa": "平らな"
+        },
+        {
+          "word": "wire",
+          "pos": "名詞",
+          "meaningJa": "針金、電線"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a flat coil of copper wire",
+        "ja": "平らに巻かれた銅線のコイル"
+      },
+      "explanationJa": "「Inside the 〜 sits ...」は場所を先に言い、主語を後ろに置く倒置の形で、「〜の中には…がある」と説明するときによく使われます。"
+    },
+    {
+      "id": "sent-wireless-charging-coils-3",
+      "english": "When electricity flows through that coil, it creates a magnetic field around it.",
+      "japanese": "コイルに電気が流れると、そのまわりに磁界が生まれます。",
+      "additionalInfoEn": "The field only appears while the pad is connected to power.",
+      "additionalInfoJa": "磁界は、パッドに電気が通っている間だけ発生します。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "electricity",
+          "pos": "名詞",
+          "meaningJa": "電気"
+        },
+        {
+          "word": "flows",
+          "pos": "動詞",
+          "meaningJa": "流れる"
+        },
+        {
+          "word": "magnetic",
+          "pos": "形容詞",
+          "meaningJa": "磁気の、磁石の"
+        },
+        {
+          "word": "field",
+          "pos": "名詞",
+          "meaningJa": "場（磁界など）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "flows through",
+        "ja": "〜を通って流れる"
+      },
+      "explanationJa": "「When + 現在形, 〜」は「〜すると、そのとき…」と条件やタイミングを表します。that coil は直前の coil を指しています。"
+    },
+    {
+      "id": "sent-wireless-charging-coils-4",
+      "english": "A second coil inside the phone catches this field and turns it back into power.",
+      "japanese": "スマホの中にあるもう一つのコイルがその磁界を受け取り、再び電力に変えます。",
+      "additionalInfoEn": "The two coils have to line up fairly well, or the charging gets weak.",
+      "additionalInfoJa": "2つのコイルがある程度きちんと重なっていないと、充電は弱くなってしまいます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "second",
+          "pos": "形容詞",
+          "meaningJa": "2番目の、もう一つの"
+        },
+        {
+          "word": "catches",
+          "pos": "動詞",
+          "meaningJa": "受け取る、つかまえる"
+        },
+        {
+          "word": "turns",
+          "pos": "動詞",
+          "meaningJa": "変える"
+        },
+        {
+          "word": "power",
+          "pos": "名詞",
+          "meaningJa": "電力"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "turns it back into",
+        "ja": "それを再び〜に変える"
+      },
+      "explanationJa": "「turn A into B」で「AをBに変える」、間に back を入れると「元の形に戻す」というニュアンスが出ます。"
+    },
+    {
+      "id": "sent-wireless-charging-coils-5",
+      "english": "Some of the energy is lost as heat, so wireless charging is usually slower.",
+      "japanese": "エネルギーの一部は熱として失われるので、ワイヤレス充電はたいてい遅いのです。",
+      "additionalInfoEn": "On the other hand, no metal plug is needed, which keeps the phone's port clean.",
+      "additionalInfoJa": "その一方で金属のプラグが不要なので、スマホの差し込み口をきれいに保てます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "energy",
+          "pos": "名詞",
+          "meaningJa": "エネルギー"
+        },
+        {
+          "word": "heat",
+          "pos": "名詞",
+          "meaningJa": "熱"
+        },
+        {
+          "word": "usually",
+          "pos": "副詞",
+          "meaningJa": "たいてい、普段は"
+        },
+        {
+          "word": "slower",
+          "pos": "形容詞",
+          "meaningJa": "より遅い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is lost as heat",
+        "ja": "熱として失われる"
+      },
+      "explanationJa": "「Some of the 〜 is ...」で「〜の一部は…です」。so の後ろには、その結果として起きることが続きます。"
+    }
+  ]
+}
