@@ -1,0 +1,192 @@
+{
+  "id": "topic-sobremesa-table-talk",
+  "categoryId": "world-culture",
+  "titleEn": "Sobremesa: Staying at the Table",
+  "titleJa": "スペインの食後に続く長いおしゃべり",
+  "subtitleJa": "食事が終わってからも、食卓を囲んで過ごす大切な時間。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-20",
+  "sentences": [
+    {
+      "id": "sent-sobremesa-table-talk-1",
+      "english": "In Spain and many Latin American countries, meals often end with a long talk.",
+      "japanese": "スペインや多くのラテンアメリカ諸国では、食事は長いおしゃべりで終わることがよくあります。",
+      "additionalInfoEn": "The meal is often a social event, not just a time to eat.",
+      "additionalInfoJa": "食事は単に食べる時間ではなく、人とつながる場でもあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "countries",
+          "pos": "名詞",
+          "meaningJa": "国々"
+        },
+        {
+          "word": "meals",
+          "pos": "名詞",
+          "meaningJa": "食事"
+        },
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "long",
+          "pos": "形容詞",
+          "meaningJa": "長い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "end with",
+        "ja": "〜で終わる"
+      },
+      "explanationJa": "「end with 〜」で「〜で終わる」。終わりに何があるかを with の後ろに置きます。"
+    },
+    {
+      "id": "sent-sobremesa-table-talk-2",
+      "english": "This custom is called \"sobremesa,\" and it means staying after the food is gone.",
+      "japanese": "この習慣は「ソブレメサ」と呼ばれ、食べ物がなくなった後も食卓にとどまることを意味します。",
+      "additionalInfoEn": "The word comes from Spanish words meaning \"over\" and \"table\".",
+      "additionalInfoJa": "この言葉は、スペイン語で「上に」と「食卓」を意味する語からできています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "custom",
+          "pos": "名詞",
+          "meaningJa": "習慣"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "呼ばれる"
+        },
+        {
+          "word": "means",
+          "pos": "動詞",
+          "meaningJa": "意味する"
+        },
+        {
+          "word": "staying",
+          "pos": "動詞",
+          "meaningJa": "とどまること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is called",
+        "ja": "〜と呼ばれる"
+      },
+      "explanationJa": "「be called＋名前」で「〜と呼ばれる」。物や習慣の名前を説明するときの基本表現です。"
+    },
+    {
+      "id": "sent-sobremesa-table-talk-3",
+      "english": "People do not hurry to leave the table when they finish eating.",
+      "japanese": "人々は食事を終えても、急いで席を立とうとはしません。",
+      "additionalInfoEn": "Coffee or a small dessert often arrives after the main meal.",
+      "additionalInfoJa": "メインの料理の後には、コーヒーや小さなデザートが出ることがよくあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "hurry",
+          "pos": "動詞",
+          "meaningJa": "急ぐ"
+        },
+        {
+          "word": "leave",
+          "pos": "動詞",
+          "meaningJa": "離れる、出る"
+        },
+        {
+          "word": "table",
+          "pos": "名詞",
+          "meaningJa": "食卓"
+        },
+        {
+          "word": "finish",
+          "pos": "動詞",
+          "meaningJa": "終える"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "hurry to leave",
+        "ja": "急いで立ち去る"
+      },
+      "explanationJa": "「hurry to＋動詞」で「急いで〜する」。否定文では「〜しようと焦らない」という意味になります。"
+    },
+    {
+      "id": "sent-sobremesa-table-talk-4",
+      "english": "The conversation can be about family, sports, or small things from daily life.",
+      "japanese": "会話の話題は、家族やスポーツ、日常生活のちょっとしたことなどです。",
+      "additionalInfoEn": "In many homes, the plates are cleared away while the talk continues.",
+      "additionalInfoJa": "多くの家庭では、おしゃべりが続く間にお皿が片づけられます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "conversation",
+          "pos": "名詞",
+          "meaningJa": "会話"
+        },
+        {
+          "word": "family",
+          "pos": "名詞",
+          "meaningJa": "家族"
+        },
+        {
+          "word": "sports",
+          "pos": "名詞",
+          "meaningJa": "スポーツ"
+        },
+        {
+          "word": "daily",
+          "pos": "形容詞",
+          "meaningJa": "毎日の、日常の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "be about",
+        "ja": "〜についてである"
+      },
+      "explanationJa": "「be about 〜」で「〜についての内容である」。会話や本、映画の話題を説明できます。"
+    },
+    {
+      "id": "sent-sobremesa-table-talk-5",
+      "english": "For many people, this unhurried time together feels like the true end of the meal.",
+      "japanese": "多くの人にとって、こののんびりと一緒に過ごす時間こそ、食事の本当の終わりに感じられます。",
+      "additionalInfoEn": "That is why a lunch with friends can easily turn into a long afternoon.",
+      "additionalInfoJa": "そのため、友達との昼食がそのまま長い午後になることもあります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "unhurried",
+          "pos": "形容詞",
+          "meaningJa": "急がない、のんびりした"
+        },
+        {
+          "word": "together",
+          "pos": "副詞",
+          "meaningJa": "一緒に"
+        },
+        {
+          "word": "feels",
+          "pos": "動詞",
+          "meaningJa": "感じられる"
+        },
+        {
+          "word": "true",
+          "pos": "形容詞",
+          "meaningJa": "本当の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "feels like",
+        "ja": "〜のように感じられる"
+      },
+      "explanationJa": "「feel like 〜」で「〜のように感じる」。主語が三人称単数なら feels like になります。"
+    }
+  ]
+}
