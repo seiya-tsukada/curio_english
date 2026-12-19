@@ -1,0 +1,167 @@
+{
+  "id": "topic-how-a-coffeehouse-became-lloyds-of-london",
+  "categoryId": "business-economy",
+  "titleEn": "How a Coffeehouse Became Lloyd's of London",
+  "titleJa": "保険市場ロイズは喫茶店から生まれた",
+  "subtitleJa": "船の危険を分け合うために集まった人々が、やがて有名な保険市場を作りました。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-20",
+  "sentences": [
+    {
+      "id": "sent-how-a-coffeehouse-became-lloyds-of-london-1",
+      "english": "In the 1680s, a London coffeehouse became a meeting point for merchants and shipowners.",
+      "japanese": "1680年代、ロンドンのある喫茶店が、商人や船主たちの集まる場所になりました。",
+      "additionalInfoEn": "Edward Lloyd ran the coffeehouse, which stood near London's busy river docks.",
+      "additionalInfoJa": "この店はエドワード・ロイドが経営し、テムズ川沿いの忙しい波止場の近くにありました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "coffeehouse",
+          "pos": "名詞",
+          "meaningJa": "喫茶店"
+        },
+        {
+          "word": "merchants",
+          "pos": "名詞",
+          "meaningJa": "商人たち"
+        },
+        {
+          "word": "shipowners",
+          "pos": "名詞",
+          "meaningJa": "船主たち"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "became a meeting point for",
+        "ja": "〜が集まる場所になった"
+      },
+      "explanationJa": "「become a meeting point for 〜」は「〜にとって集いの場になる」という表現です。meeting point は「待ち合わせ場所」だけでなく、自然に人が集まる場所にも使えます。"
+    },
+    {
+      "id": "sent-how-a-coffeehouse-became-lloyds-of-london-2",
+      "english": "They gathered there to hear shipping news and talk about dangerous sea voyages.",
+      "japanese": "彼らはそこに集まり、船の情報を聞いたり、危険な航海について話したりしました。",
+      "additionalInfoEn": "Reliable news about weather and missing ships was especially valuable.",
+      "additionalInfoJa": "天気や行方不明の船についての確かな情報は、とりわけ貴重でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "gathered",
+          "pos": "動詞",
+          "meaningJa": "集まった"
+        },
+        {
+          "word": "dangerous",
+          "pos": "形容詞",
+          "meaningJa": "危険な"
+        },
+        {
+          "word": "voyages",
+          "pos": "名詞",
+          "meaningJa": "航海"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "talk about",
+        "ja": "〜について話す"
+      },
+      "explanationJa": "「to hear 〜 and talk about 〜」のように、to の後ろに動詞を2つ続けることができます。talk about は「〜について話す」という基本表現です。"
+    },
+    {
+      "id": "sent-how-a-coffeehouse-became-lloyds-of-london-3",
+      "english": "Some customers agreed to share the cost if a ship or cargo was lost.",
+      "japanese": "何人かのお客は、船や積み荷が失われたときに費用を分け合うことに同意しました。",
+      "additionalInfoEn": "In this way, many people shared the risk of a single sea voyage.",
+      "additionalInfoJa": "こうして多くの人が、一度の航海にかかる危険を分け合ったのです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 23,
+      "vocabulary": [
+        {
+          "word": "customers",
+          "pos": "名詞",
+          "meaningJa": "客"
+        },
+        {
+          "word": "agreed",
+          "pos": "動詞",
+          "meaningJa": "同意した"
+        },
+        {
+          "word": "cargo",
+          "pos": "名詞",
+          "meaningJa": "積み荷"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "agreed to share the cost",
+        "ja": "費用を分け合うことに同意した"
+      },
+      "explanationJa": "「agree to + 動詞の原形」で「〜することに同意する」という意味です。「share the cost」は「費用を分担する」という便利な言い方です。"
+    },
+    {
+      "id": "sent-how-a-coffeehouse-became-lloyds-of-london-4",
+      "english": "They signed their names under the ship's details and became known as underwriters.",
+      "japanese": "彼らは船の詳細の下に自分の名前を書き、やがて保険引受人と呼ばれるようになりました。",
+      "additionalInfoEn": "Usually each person took only a small part of the whole risk.",
+      "additionalInfoJa": "ふつう、一人ひとりは全体のリスクのごく一部だけを引き受けました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "signed",
+          "pos": "動詞",
+          "meaningJa": "署名した"
+        },
+        {
+          "word": "details",
+          "pos": "名詞",
+          "meaningJa": "詳細"
+        },
+        {
+          "word": "underwriters",
+          "pos": "名詞",
+          "meaningJa": "保険引受人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "signed their names under",
+        "ja": "〜の下に名前を書いた"
+      },
+      "explanationJa": "underwriter は under（下に）と write（書く）からできた言葉で、リスクを書いた文の下に署名したことが語源とされています。"
+    },
+    {
+      "id": "sent-how-a-coffeehouse-became-lloyds-of-london-5",
+      "english": "The coffeehouse's insurance trade grew into Lloyd's of London, a famous insurance marketplace.",
+      "japanese": "喫茶店で始まった保険の取引は、有名な保険市場ロイズ・オブ・ロンドンへと成長しました。",
+      "additionalInfoEn": "Lloyd's is not one insurance company but a market where many insurers take part.",
+      "additionalInfoJa": "ロイズは一つの保険会社ではなく、多くの保険業者が参加する市場です。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "insurance",
+          "pos": "名詞",
+          "meaningJa": "保険"
+        },
+        {
+          "word": "trade",
+          "pos": "名詞",
+          "meaningJa": "取引、業界"
+        },
+        {
+          "word": "marketplace",
+          "pos": "名詞",
+          "meaningJa": "市場"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "grew into",
+        "ja": "〜へと成長した"
+      },
+      "explanationJa": "「grow into 〜」は「成長して〜になる」という表現です。ここでは grow の過去形 grew が使われています。"
+    }
+  ]
+}
