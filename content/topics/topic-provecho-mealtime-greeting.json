@@ -1,0 +1,167 @@
+{
+  "id": "topic-provecho-mealtime-greeting",
+  "categoryId": "world-culture",
+  "titleEn": "Provecho: A Word for People Who Are Eating",
+  "titleJa": "メキシコで食事中の人に「プロベチョ」と声をかける習慣",
+  "subtitleJa": "食卓のそばを通りかかったら、ひと声かける。メキシコの小さなやさしさ。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-19",
+  "sentences": [
+    {
+      "id": "sent-provecho-mealtime-greeting-1",
+      "english": "In Mexico, people say \"provecho\" when they walk past someone who is eating.",
+      "japanese": "メキシコでは、誰かが食事をしているそばを通りかかったときに「プロベチョ」と言います。",
+      "additionalInfoEn": "It is also used when you enter a room and find someone at a table.",
+      "additionalInfoJa": "部屋に入ったときに誰かが食卓についている場合にも使われます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Mexico",
+          "pos": "名詞",
+          "meaningJa": "メキシコ"
+        },
+        {
+          "word": "walk",
+          "pos": "動詞",
+          "meaningJa": "歩く"
+        },
+        {
+          "word": "past",
+          "pos": "前置詞",
+          "meaningJa": "〜を通り過ぎて"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "walk past",
+        "ja": "そばを通り過ぎる"
+      },
+      "explanationJa": "「walk past someone」で「誰かのそばを通り過ぎる」。後ろの「who is eating」が、その「誰か」を説明しています。"
+    },
+    {
+      "id": "sent-provecho-mealtime-greeting-2",
+      "english": "The word comes from a Spanish phrase that means \"enjoy your meal.\"",
+      "japanese": "この言葉は、「食事を楽しんで」という意味のスペイン語の表現から来ています。",
+      "additionalInfoEn": "It is related to the Spanish verb aprovechar, which means to make good use of something.",
+      "additionalInfoJa": "「アプロベチャール（〜を活用する）」というスペイン語の動詞と関係があります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "word",
+          "pos": "名詞",
+          "meaningJa": "言葉"
+        },
+        {
+          "word": "phrase",
+          "pos": "名詞",
+          "meaningJa": "表現、フレーズ"
+        },
+        {
+          "word": "means",
+          "pos": "動詞",
+          "meaningJa": "意味する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from",
+        "ja": "〜に由来する"
+      },
+      "explanationJa": "「that means 〜」は「〜という意味の」。名詞のあとに置いて、言葉の意味を後ろから説明します。"
+    },
+    {
+      "id": "sent-provecho-mealtime-greeting-3",
+      "english": "You can hear it in restaurants, at home, and in offices.",
+      "japanese": "レストランでも、家庭でも、オフィスでもこの言葉を聞くことができます。",
+      "additionalInfoEn": "In Spain, people more often say \"que aproveche\" instead.",
+      "additionalInfoJa": "スペインでは「ケ・アプロベチェ」と言うことのほうが多いです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "hear",
+          "pos": "動詞",
+          "meaningJa": "聞こえる、耳にする"
+        },
+        {
+          "word": "restaurants",
+          "pos": "名詞",
+          "meaningJa": "レストラン"
+        },
+        {
+          "word": "offices",
+          "pos": "名詞",
+          "meaningJa": "オフィス、事務所"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in restaurants, at home, and in offices",
+        "ja": "レストランでも家でもオフィスでも"
+      },
+      "explanationJa": "場所を並べるときは、in と at を使い分けます。「家では」は決まった形の「at home」です。"
+    },
+    {
+      "id": "sent-provecho-mealtime-greeting-4",
+      "english": "Even strangers say it to each other when they pass by.",
+      "japanese": "見知らぬ人同士でも、通りかかったときにこの言葉をかけ合います。",
+      "additionalInfoEn": "Many visitors learn this word on their first day in the country.",
+      "additionalInfoJa": "旅行者の多くは、その国での初日にこの言葉を覚えるそうです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "strangers",
+          "pos": "名詞",
+          "meaningJa": "見知らぬ人々"
+        },
+        {
+          "word": "say",
+          "pos": "動詞",
+          "meaningJa": "言う"
+        },
+        {
+          "word": "pass",
+          "pos": "動詞",
+          "meaningJa": "通り過ぎる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "each other",
+        "ja": "お互い"
+      },
+      "explanationJa": "「say it to each other」で「お互いにそれを言う」。each other は動詞の後ろに置く決まった言い方です。"
+    },
+    {
+      "id": "sent-provecho-mealtime-greeting-5",
+      "english": "If someone says it to you, you can simply answer \"gracias.\"",
+      "japanese": "誰かにそう言われたら、ただ「グラシアス（ありがとう）」と答えれば大丈夫です。",
+      "additionalInfoEn": "In many other Spanish-speaking countries, the longer form \"buen provecho\" is common.",
+      "additionalInfoJa": "他のスペイン語圏の国では、長い形の「ブエン・プロベチョ」がよく使われます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "someone",
+          "pos": "代名詞",
+          "meaningJa": "誰か"
+        },
+        {
+          "word": "simply",
+          "pos": "副詞",
+          "meaningJa": "ただ、単純に"
+        },
+        {
+          "word": "answer",
+          "pos": "動詞",
+          "meaningJa": "答える"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "If someone says it to you",
+        "ja": "誰かにそう言われたら"
+      },
+      "explanationJa": "「If 〜, you can ...」で「もし〜なら、…できます」。やわらかい提案やアドバイスの形としてよく使います。"
+    }
+  ]
+}
