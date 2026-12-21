@@ -1,0 +1,167 @@
+{
+  "id": "topic-sobremesa-after-meal",
+  "categoryId": "world-culture",
+  "titleEn": "Sobremesa: The Spanish Habit of Staying at the Table",
+  "titleJa": "ソブレメサ：食べ終わっても席を立たないスペインの習慣",
+  "subtitleJa": "食事が終わってからが本番。テーブルの上で生まれる、ゆっくりした会話の時間。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-21",
+  "sentences": [
+    {
+      "id": "sent-sobremesa-after-meal-1",
+      "english": "In Spain, many families stay at the table long after the meal ends.",
+      "japanese": "スペインでは、多くの家族が食事が終わってからもずっとテーブルに座っています。",
+      "additionalInfoEn": "Lunch is often the biggest meal of the day there, so people take their time.",
+      "additionalInfoJa": "スペインでは昼食が一日で一番大きな食事であることが多く、みんなゆっくり食べます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "families",
+          "pos": "名詞",
+          "meaningJa": "家族"
+        },
+        {
+          "word": "stay",
+          "pos": "動詞",
+          "meaningJa": "とどまる"
+        },
+        {
+          "word": "meal",
+          "pos": "名詞",
+          "meaningJa": "食事"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stay at the table",
+        "ja": "テーブルに座ったままでいる"
+      },
+      "explanationJa": "「stay at the table」で「テーブルに座ったままでいる」。at は「〜のそばに」という感覚の前置詞です。"
+    },
+    {
+      "id": "sent-sobremesa-after-meal-2",
+      "english": "There is a special Spanish word for this relaxed time: la sobremesa.",
+      "japanese": "このくつろいだ時間には、スペイン語で特別な言葉があります。「ラ・ソブレメサ」です。",
+      "additionalInfoEn": "It is made from \"sobre\" (over) and \"mesa\" (table).",
+      "additionalInfoJa": "「ソブレ（〜の上に）」と「メサ（テーブル）」を組み合わせた言葉です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "special",
+          "pos": "形容詞",
+          "meaningJa": "特別な"
+        },
+        {
+          "word": "word",
+          "pos": "名詞",
+          "meaningJa": "言葉"
+        },
+        {
+          "word": "relaxed",
+          "pos": "形容詞",
+          "meaningJa": "くつろいだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a special word for",
+        "ja": "〜を表す特別な言葉"
+      },
+      "explanationJa": "「a word for 〜」で「〜を表す言葉」。for は「〜に対応する」という意味で、名前を説明するときによく使います。"
+    },
+    {
+      "id": "sent-sobremesa-after-meal-3",
+      "english": "The word means \"over the table,\" and it is really about talking.",
+      "japanese": "この言葉は「テーブルの上で」という意味で、本当に大切なのはおしゃべりです。",
+      "additionalInfoEn": "A sobremesa can sometimes last longer than the meal itself.",
+      "additionalInfoJa": "ソブレメサは、食事そのものより長く続くこともあります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "means",
+          "pos": "動詞",
+          "meaningJa": "意味する"
+        },
+        {
+          "word": "really",
+          "pos": "副詞",
+          "meaningJa": "本当に"
+        },
+        {
+          "word": "talking",
+          "pos": "名詞",
+          "meaningJa": "話すこと"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "it is really about",
+        "ja": "本当に大切なのは〜だ"
+      },
+      "explanationJa": "「be about 〜」は「〜が主題だ、本当に大切なのは〜だ」。話題や物事の本質を説明するときの形です。"
+    },
+    {
+      "id": "sent-sobremesa-after-meal-4",
+      "english": "Restaurants usually do not rush to bring the bill, so nobody feels hurried.",
+      "japanese": "レストランはたいてい急いで会計を持ってこないので、せかされていると感じる人はいません。",
+      "additionalInfoEn": "Leaving right after eating can seem a little impolite to your hosts.",
+      "additionalInfoJa": "食べ終わってすぐに帰るのは、招いてくれた人に少し失礼に見えることがあります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "rush",
+          "pos": "動詞",
+          "meaningJa": "急ぐ"
+        },
+        {
+          "word": "bill",
+          "pos": "名詞",
+          "meaningJa": "勘定書、会計"
+        },
+        {
+          "word": "hurried",
+          "pos": "形容詞",
+          "meaningJa": "せかされた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "do not rush to",
+        "ja": "急いで〜しない"
+      },
+      "explanationJa": "「rush to do」で「急いで〜する」。do not を付けると「わざわざ急いで〜しない」という意味になります。"
+    },
+    {
+      "id": "sent-sobremesa-after-meal-5",
+      "english": "In neighboring Portugal, the same word usually means dessert instead.",
+      "japanese": "しかし隣のポルトガルでは、同じつづりの言葉がたいてい「デザート」を意味します。",
+      "additionalInfoEn": "So in Portugal, sobremesa is the sweet dish served after the main course.",
+      "additionalInfoJa": "ポルトガルでは、ソブレメサはメイン料理の後に出る甘いお皿のことです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "neighboring",
+          "pos": "形容詞",
+          "meaningJa": "隣接した"
+        },
+        {
+          "word": "usually",
+          "pos": "副詞",
+          "meaningJa": "たいてい"
+        },
+        {
+          "word": "dessert",
+          "pos": "名詞",
+          "meaningJa": "デザート"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "usually means",
+        "ja": "たいてい〜という意味だ"
+      },
+      "explanationJa": "文末の「instead」は「その代わりに」。前の文と違うことを、やわらかく対比して示す言葉です。"
+    }
+  ]
+}
