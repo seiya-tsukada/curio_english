@@ -1,0 +1,167 @@
+{
+  "id": "topic-how-velcro-was-born",
+  "categoryId": "history",
+  "titleEn": "How Velcro Was Born on a Dog Walk",
+  "titleJa": "マジックテープは犬の散歩から生まれた",
+  "subtitleJa": "山を歩いた技師が、くっつく草の実からヒントを得た話。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-21",
+  "sentences": [
+    {
+      "id": "sent-how-velcro-was-born-1",
+      "english": "In 1941, a Swiss engineer went for a walk with his dog.",
+      "japanese": "1941年、スイスの技師が犬と一緒に散歩に出かけました。",
+      "additionalInfoEn": "The engineer was George de Mestral, and he walked in the mountains near his home.",
+      "additionalInfoJa": "その技師はジョルジュ・ド・メストラルで、家の近くの山を歩いていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Swiss",
+          "pos": "形容詞",
+          "meaningJa": "スイスの"
+        },
+        {
+          "word": "engineer",
+          "pos": "名詞",
+          "meaningJa": "技師、技術者"
+        },
+        {
+          "word": "walk",
+          "pos": "名詞",
+          "meaningJa": "散歩"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "went for a walk",
+        "ja": "散歩に行った"
+      },
+      "explanationJa": "「go for a + 名詞」で「〜しに行く」。「went for a walk」は「散歩に行った」という決まった言い方です。"
+    },
+    {
+      "id": "sent-how-velcro-was-born-2",
+      "english": "Small seed balls stuck to his dog's fur and his own coat.",
+      "japanese": "小さな草の実が、犬の毛や自分の上着にくっつきました。",
+      "additionalInfoEn": "They were burrs from burdock plants, which grow in many parts of the world.",
+      "additionalInfoJa": "それは、世界各地に生えるゴボウの実でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "seed",
+          "pos": "名詞",
+          "meaningJa": "種、実"
+        },
+        {
+          "word": "fur",
+          "pos": "名詞",
+          "meaningJa": "毛、毛皮"
+        },
+        {
+          "word": "coat",
+          "pos": "名詞",
+          "meaningJa": "上着、コート"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stuck to",
+        "ja": "〜にくっついた"
+      },
+      "explanationJa": "「stuck」は stick の過去形です。「stuck to 〜」で「〜にくっついた」という意味になります。"
+    },
+    {
+      "id": "sent-how-velcro-was-born-3",
+      "english": "He looked closely and saw tiny hooks on the seeds.",
+      "japanese": "彼がよく見ると、草の実には小さなかぎがついていました。",
+      "additionalInfoEn": "Each hook was only about one millimeter long.",
+      "additionalInfoJa": "かぎの長さは、1つあたり1ミリほどしかありませんでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "closely",
+          "pos": "副詞",
+          "meaningJa": "注意深く、よく"
+        },
+        {
+          "word": "tiny",
+          "pos": "形容詞",
+          "meaningJa": "とても小さい"
+        },
+        {
+          "word": "hooks",
+          "pos": "名詞",
+          "meaningJa": "かぎ、フック"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "looked closely",
+        "ja": "よく見た"
+      },
+      "explanationJa": "形容詞 close に -ly をつけると「注意深く」という副詞になります。「look closely」で「よく見る」です。"
+    },
+    {
+      "id": "sent-how-velcro-was-born-4",
+      "english": "He copied this idea to make a new kind of fastener.",
+      "japanese": "彼はその仕組みをまねて、新しい種類の留め具を作ろうとしました。",
+      "additionalInfoEn": "It took him almost ten years to find the right material, nylon.",
+      "additionalInfoJa": "ぴったりの素材であるナイロンを見つけるまで、ほぼ10年かかりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "copied",
+          "pos": "動詞",
+          "meaningJa": "まねた、写した"
+        },
+        {
+          "word": "idea",
+          "pos": "名詞",
+          "meaningJa": "考え、アイデア"
+        },
+        {
+          "word": "fastener",
+          "pos": "名詞",
+          "meaningJa": "留め具"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a new kind of",
+        "ja": "新しい種類の"
+      },
+      "explanationJa": "「to make」は「つくるために」。動詞のあとに置いて、目的を表すことができます。"
+    },
+    {
+      "id": "sent-how-velcro-was-born-5",
+      "english": "He named it Velcro, and today we use it on shoes and bags.",
+      "japanese": "彼はそれを「ヴェルクロ」と名づけ、今では靴やかばんに使われています。",
+      "additionalInfoEn": "The name comes from the French words \"velours\" (velvet) and \"crochet\" (hook).",
+      "additionalInfoJa": "名前は、フランス語の「velours（ビロード）」と「crochet（かぎ）」を組み合わせたものです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "名づけた"
+        },
+        {
+          "word": "shoes",
+          "pos": "名詞",
+          "meaningJa": "靴"
+        },
+        {
+          "word": "bags",
+          "pos": "名詞",
+          "meaningJa": "かばん"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "use it on",
+        "ja": "〜にそれを使う"
+      },
+      "explanationJa": "「name」は名詞だけでなく「名づける」という動詞にもなります。「named it Velcro」で「それをヴェルクロと名づけた」です。"
+    }
+  ]
+}
