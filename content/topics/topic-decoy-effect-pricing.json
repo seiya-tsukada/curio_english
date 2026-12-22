@@ -1,0 +1,182 @@
+{
+  "id": "topic-decoy-effect-pricing",
+  "categoryId": "business-economy",
+  "titleEn": "The Decoy Effect: Why a Bad Deal Sells",
+  "titleJa": "おとり効果——損に見える選択肢が買い方を変える",
+  "subtitleJa": "誰も選ばない選択肢が、実は人の買い方を変えている。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-22",
+  "sentences": [
+    {
+      "id": "sent-decoy-effect-pricing-1",
+      "english": "In a famous experiment, a magazine offered customers three ways to subscribe.",
+      "japanese": "有名な実験で、ある雑誌は読者に3通りの購読方法を用意しました。",
+      "additionalInfoEn": "The choices were web only, print only, and both for the same price.",
+      "additionalInfoJa": "選択肢は「ウェブのみ」「紙のみ」「両方」で、紙のみと両方の値段は同じでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "experiment",
+          "pos": "名詞",
+          "meaningJa": "実験"
+        },
+        {
+          "word": "magazine",
+          "pos": "名詞",
+          "meaningJa": "雑誌"
+        },
+        {
+          "word": "offered",
+          "pos": "動詞",
+          "meaningJa": "提供した"
+        },
+        {
+          "word": "subscribe",
+          "pos": "動詞",
+          "meaningJa": "定期購読する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "three ways to subscribe",
+        "ja": "購読する3つの方法"
+      },
+      "explanationJa": "「offer + 人 + 物」で「人に物を提供する」という形です。「way to + 動詞の原形」は「〜する方法」を表します。"
+    },
+    {
+      "id": "sent-decoy-effect-pricing-2",
+      "english": "The print-only plan cost exactly the same as the combined print and web plan.",
+      "japanese": "紙のみのプランは、紙とウェブがセットのプランとまったく同じ値段でした。",
+      "additionalInfoEn": "Oddly, the print-only plan gave customers less for their money.",
+      "additionalInfoJa": "不思議なことに、紙のみのプランは同じ金額で得られるものが少ないのでした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "plan",
+          "pos": "名詞",
+          "meaningJa": "プラン、料金体系"
+        },
+        {
+          "word": "exactly",
+          "pos": "副詞",
+          "meaningJa": "ちょうど、まったく"
+        },
+        {
+          "word": "combined",
+          "pos": "形容詞",
+          "meaningJa": "組み合わせた、セットの"
+        },
+        {
+          "word": "cost",
+          "pos": "動詞",
+          "meaningJa": "〜の値段がする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "cost exactly the same as",
+        "ja": "〜とまったく同じ値段がする"
+      },
+      "explanationJa": "「cost」は「（物が）〜の値段がする」という意味の動詞です。「the same as 〜」で「〜と同じ」と比べます。"
+    },
+    {
+      "id": "sent-decoy-effect-pricing-3",
+      "english": "Almost nobody chose the print-only plan, so it looked completely useless.",
+      "japanese": "ほとんど誰も紙のみのプランを選ばず、一見まったく無意味に見えました。",
+      "additionalInfoEn": "An economist then removed that choice and tested the same buyers again.",
+      "additionalInfoJa": "そこで経済学者はその選択肢を消し、同じ買い手たちにもう一度試しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "chose",
+          "pos": "動詞",
+          "meaningJa": "選んだ"
+        },
+        {
+          "word": "useless",
+          "pos": "形容詞",
+          "meaningJa": "役に立たない、無意味な"
+        },
+        {
+          "word": "plan",
+          "pos": "名詞",
+          "meaningJa": "プラン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Almost nobody chose",
+        "ja": "ほとんど誰も選ばなかった"
+      },
+      "explanationJa": "「almost nobody」は「ほとんど誰も〜ない」という意味です。「useless」は「use（使う）」に「-less（〜がない）」がついた形容詞です。"
+    },
+    {
+      "id": "sent-decoy-effect-pricing-4",
+      "english": "Without that useless choice, most people switched to the cheaper web-only plan.",
+      "japanese": "その無意味な選択肢がなくなると、ほとんどの人がもっと安いウェブのみのプランに変えました。",
+      "additionalInfoEn": "The extra option had made the combined plan look like a bargain.",
+      "additionalInfoJa": "その余分な選択肢が、セットのプランを特価品のように見せていたのです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "switched",
+          "pos": "動詞",
+          "meaningJa": "切り替えた、乗り換えた"
+        },
+        {
+          "word": "cheaper",
+          "pos": "形容詞",
+          "meaningJa": "より安い"
+        },
+        {
+          "word": "choice",
+          "pos": "名詞",
+          "meaningJa": "選択肢"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "most people switched to",
+        "ja": "ほとんどの人が〜に切り替えた"
+      },
+      "explanationJa": "「switch to 〜」で「〜に切り替える」という意味です。「cheaper」は「cheap」の比較級で「より安い」を表します。"
+    },
+    {
+      "id": "sent-decoy-effect-pricing-5",
+      "english": "Marketers call this trick the decoy effect and use it in menus and shops.",
+      "japanese": "マーケターはこの仕掛けを「おとり効果」と呼び、メニューや店で使っています。",
+      "additionalInfoEn": "A small or expensive option can make the middle one seem just right.",
+      "additionalInfoJa": "小さすぎる選択肢や高すぎる選択肢があると、真ん中の選択肢がちょうどよく見えます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Marketers",
+          "pos": "名詞",
+          "meaningJa": "マーケター、販売の専門家"
+        },
+        {
+          "word": "trick",
+          "pos": "名詞",
+          "meaningJa": "仕掛け、策略"
+        },
+        {
+          "word": "effect",
+          "pos": "名詞",
+          "meaningJa": "効果"
+        },
+        {
+          "word": "menus",
+          "pos": "名詞",
+          "meaningJa": "メニュー"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "call this trick the decoy effect",
+        "ja": "この仕掛けを「おとり効果」と呼ぶ"
+      },
+      "explanationJa": "「call + A + B」で「AをBと呼ぶ」という形です。「decoy」は「おとり」を意味する名詞です。"
+    }
+  ]
+}
