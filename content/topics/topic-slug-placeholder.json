@@ -1,0 +1,182 @@
+{
+  "id": "topic-slug-placeholder",
+  "categoryId": "world-culture",
+  "titleEn": "Danish Babies Nap Outside in Strollers",
+  "titleJa": "デンマークの赤ちゃんは外のベビーカーで眠る",
+  "subtitleJa": "カフェの外で眠る赤ちゃんと、深い信頼の文化。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-22",
+  "sentences": [
+    {
+      "id": "sent-slug-placeholder-1",
+      "english": "In Denmark, you may see baby strollers parked outside a café.",
+      "japanese": "デンマークでは、カフェの外にベビーカーが置かれているのを見かけることがあります。",
+      "additionalInfoEn": "You can see this in both warm and cold months.",
+      "additionalInfoJa": "暖かい季節も寒い季節も、よく見られる光景です。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "strollers",
+          "pos": "名詞",
+          "meaningJa": "ベビーカー"
+        },
+        {
+          "word": "parked",
+          "pos": "動詞",
+          "meaningJa": "駐められた"
+        },
+        {
+          "word": "outside",
+          "pos": "副詞",
+          "meaningJa": "外に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "parked outside",
+        "ja": "外に駐められた"
+      },
+      "explanationJa": "「you may see ...」で「…を見かけることがある」。日常で目にしたことをやわらかく伝える表現です。"
+    },
+    {
+      "id": "sent-slug-placeholder-2",
+      "english": "A baby sleeps in the stroller while the parents sit nearby.",
+      "japanese": "赤ちゃんはベビーカーの中で眠り、両親はすぐ近くに座っています。",
+      "additionalInfoEn": "The strollers are often parked right by the café window.",
+      "additionalInfoJa": "ベビーカーはカフェの窓のすぐそばに置かれることがよくあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "sleeps",
+          "pos": "動詞",
+          "meaningJa": "眠る"
+        },
+        {
+          "word": "stroller",
+          "pos": "名詞",
+          "meaningJa": "ベビーカー"
+        },
+        {
+          "word": "nearby",
+          "pos": "副詞",
+          "meaningJa": "近くに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "sit nearby",
+        "ja": "近くに座る"
+      },
+      "explanationJa": "「while」は「〜している間に」。同時に起きている2つの場面をつなげます。"
+    },
+    {
+      "id": "sent-slug-placeholder-3",
+      "english": "It sounds cold, but the baby wears warm clothes under a thick blanket.",
+      "japanese": "寒く聞こえますが、赤ちゃんは暖かい服を着て、厚い毛布の下にいます。",
+      "additionalInfoEn": "A cover can protect the baby from wind and rain.",
+      "additionalInfoJa": "カバーが風や雨から赤ちゃんを守ることもあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 19,
+      "vocabulary": [
+        {
+          "word": "sounds",
+          "pos": "動詞",
+          "meaningJa": "聞こえる"
+        },
+        {
+          "word": "wears",
+          "pos": "動詞",
+          "meaningJa": "着ている"
+        },
+        {
+          "word": "warm",
+          "pos": "形容詞",
+          "meaningJa": "暖かい"
+        },
+        {
+          "word": "blanket",
+          "pos": "名詞",
+          "meaningJa": "毛布"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wears warm clothes",
+        "ja": "暖かい服を着ている"
+      },
+      "explanationJa": "「It sounds cold」は「寒く聞こえる」。見た感じの印象を「sounds」で表せます。"
+    },
+    {
+      "id": "sent-slug-placeholder-4",
+      "english": "Many Danish parents believe that fresh, cold air helps babies sleep well.",
+      "japanese": "多くのデンマークの親は、冷たい新鮮な空気が赤ちゃんのよく眠る助けになると信じています。",
+      "additionalInfoEn": "Danish day-care centers also let babies sleep outside in strollers.",
+      "additionalInfoJa": "デンマークの保育園でも、赤ちゃんをベビーカーで外に寝かせることがあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 19,
+      "vocabulary": [
+        {
+          "word": "believe",
+          "pos": "動詞",
+          "meaningJa": "信じる"
+        },
+        {
+          "word": "fresh",
+          "pos": "形容詞",
+          "meaningJa": "新鮮な"
+        },
+        {
+          "word": "cold",
+          "pos": "形容詞",
+          "meaningJa": "冷たい"
+        },
+        {
+          "word": "air",
+          "pos": "名詞",
+          "meaningJa": "空気"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "helps babies sleep well",
+        "ja": "赤ちゃんがよく眠るのを助ける"
+      },
+      "explanationJa": "「believe that ...」で「…と信じている」。「help A do」は「Aが〜するのを助ける」です。"
+    },
+    {
+      "id": "sent-slug-placeholder-5",
+      "english": "This custom is common in Denmark, where people trust their neighbors.",
+      "japanese": "この習慣はデンマークでよく見られ、そこでは人々が隣人を信頼しています。",
+      "additionalInfoEn": "Denmark has a low crime rate and high levels of social trust.",
+      "additionalInfoJa": "デンマークは犯罪率が低く、社会の信頼度も高い国です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "custom",
+          "pos": "名詞",
+          "meaningJa": "習慣"
+        },
+        {
+          "word": "common",
+          "pos": "形容詞",
+          "meaningJa": "一般的な"
+        },
+        {
+          "word": "trust",
+          "pos": "動詞",
+          "meaningJa": "信頼する"
+        },
+        {
+          "word": "neighbors",
+          "pos": "名詞",
+          "meaningJa": "隣人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "trust their neighbors",
+        "ja": "隣人を信頼する"
+      },
+      "explanationJa": "「where」は「Denmark」を説明する関係副詞で「そこでは」。国や場所の補足説明に使えます。"
+    }
+  ]
+}
