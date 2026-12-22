@@ -1,0 +1,167 @@
+{
+  "id": "topic-hello-on-the-phone",
+  "categoryId": "history",
+  "titleEn": "Why We Answer the Phone With \"Hello\"",
+  "titleJa": "電話の第一声が「ハロー」になった理由",
+  "subtitleJa": "発明されたばかりの電話で、人々はどう話し始めればいいか分かりませんでした。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-22",
+  "sentences": [
+    {
+      "id": "sent-hello-on-the-phone-1",
+      "english": "When the telephone was invented in 1876, nobody knew how to start a call.",
+      "japanese": "1876年に電話が発明されたとき、どうやって通話を始めればいいか誰も知りませんでした。",
+      "additionalInfoEn": "The very first phone call was made by Bell to his assistant, Mr. Watson.",
+      "additionalInfoJa": "記録に残る最初の電話は、ベルが助手のワトソン氏にかけたものでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "telephone",
+          "pos": "名詞",
+          "meaningJa": "電話"
+        },
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明された"
+        },
+        {
+          "word": "nobody",
+          "pos": "代名詞",
+          "meaningJa": "誰も〜ない"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "nobody knew how to",
+        "ja": "どう〜すればいいか誰も知らなかった"
+      },
+      "explanationJa": "「how to + 動詞の原形」で「〜のしかた」。「nobody knew how to ...」で「どうすればいいか誰も知らなかった」となります。"
+    },
+    {
+      "id": "sent-hello-on-the-phone-2",
+      "english": "Bell himself liked to answer the phone by saying \"Ahoy!\"",
+      "japanese": "ベル本人は、電話に出るときに「アホイ！」と言うのが好きでした。",
+      "additionalInfoEn": "It is a very old greeting that sailors use at sea.",
+      "additionalInfoJa": "「アホイ」は、船乗りたちが海で使うとても古いあいさつです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "himself",
+          "pos": "代名詞",
+          "meaningJa": "彼自身"
+        },
+        {
+          "word": "answer",
+          "pos": "動詞",
+          "meaningJa": "（電話に）出る"
+        },
+        {
+          "word": "phone",
+          "pos": "名詞",
+          "meaningJa": "電話"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "answer the phone",
+        "ja": "電話に出る"
+      },
+      "explanationJa": "「himself」は名前のすぐ後に置くと「〜本人は」と強調できます。「answer」は「答える」だけでなく「電話に出る」の意味でも使います。"
+    },
+    {
+      "id": "sent-hello-on-the-phone-3",
+      "english": "Another inventor, Thomas Edison, thought a different word would work better.",
+      "japanese": "もう一人の発明家トーマス・エジソンは、別の言葉のほうがうまくいくと考えました。",
+      "additionalInfoEn": "In 1877 he wrote a letter saying that \"hello!\" could be heard from far away.",
+      "additionalInfoJa": "1877年、エジソンは「ハロー！」なら遠くからでも聞こえるという手紙を書きました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "inventor",
+          "pos": "名詞",
+          "meaningJa": "発明家"
+        },
+        {
+          "word": "different",
+          "pos": "形容詞",
+          "meaningJa": "別の、違う"
+        },
+        {
+          "word": "better",
+          "pos": "副詞",
+          "meaningJa": "よりよく"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "would work better",
+        "ja": "よりうまくいくだろう"
+      },
+      "explanationJa": "「work」は「機能する、うまくいく」という意味の動詞です。「would work better」で「よりうまくいくだろう」となります。"
+    },
+    {
+      "id": "sent-hello-on-the-phone-4",
+      "english": "The word \"hello\" was already used to call to someone far away.",
+      "japanese": "「ハロー」という言葉は、遠くにいる人に呼びかけるときにもう使われていました。",
+      "additionalInfoEn": "Long before phones, people shouted it across a street to get a friend's attention.",
+      "additionalInfoJa": "電話よりずっと前から、人々は通りの向こうの友だちに気づいてもらうため、こう叫んでいました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "word",
+          "pos": "名詞",
+          "meaningJa": "言葉、単語"
+        },
+        {
+          "word": "already",
+          "pos": "副詞",
+          "meaningJa": "すでに"
+        },
+        {
+          "word": "away",
+          "pos": "副詞",
+          "meaningJa": "離れて"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "far away",
+        "ja": "遠くに"
+      },
+      "explanationJa": "「already」は「すでに」。過去の文で「was already used」とすると「その時すでに使われていた」という意味になります。"
+    },
+    {
+      "id": "sent-hello-on-the-phone-5",
+      "english": "Soon telephone operators said \"hello\" all day, and the habit spread everywhere.",
+      "japanese": "やがて電話交換手たちが一日中「ハロー」と言うようになり、その習慣はどこまでも広がりました。",
+      "additionalInfoEn": "Women who worked as telephone operators were called \"Hello Girls.\"",
+      "additionalInfoJa": "交換手として働く女性たちは「ハロー・ガールズ」と呼ばれていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "operators",
+          "pos": "名詞",
+          "meaningJa": "交換手、操作する人"
+        },
+        {
+          "word": "habit",
+          "pos": "名詞",
+          "meaningJa": "習慣"
+        },
+        {
+          "word": "spread",
+          "pos": "動詞",
+          "meaningJa": "広がった"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "all day",
+        "ja": "一日中"
+      },
+      "explanationJa": "「spread」は「広がる」。過去形も「spread」と同じ形なので、形が変わらない動詞として覚えておくと便利です。"
+    }
+  ]
+}
