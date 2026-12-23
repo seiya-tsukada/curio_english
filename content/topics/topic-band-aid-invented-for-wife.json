@@ -1,0 +1,187 @@
+{
+  "id": "topic-band-aid-invented-for-wife",
+  "categoryId": "history",
+  "titleEn": "The Band-Aid Was Invented for His Wife",
+  "titleJa": "救急ばんそうこうは妻のために生まれた",
+  "subtitleJa": "1920年、料理中の小さなケガを自分で手当てできるようにした、ひとりの男性の話。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-23",
+  "sentences": [
+    {
+      "id": "sent-band-aid-invented-for-wife-1",
+      "english": "In 1920, a man named Earle Dickson invented a simple bandage for his wife.",
+      "japanese": "1920年、アール・ディクソンという男性が、妻のために簡単なばんそうこうを考え出しました。",
+      "additionalInfoEn": "He worked as a cotton buyer for Johnson & Johnson, a company that made medical supplies.",
+      "additionalInfoJa": "彼は、医療用品を作るジョンソン・エンド・ジョンソンで綿を仕入れる仕事をしていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "man",
+          "pos": "名詞",
+          "meaningJa": "男性"
+        },
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "〜という名前の"
+        },
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明した"
+        },
+        {
+          "word": "bandage",
+          "pos": "名詞",
+          "meaningJa": "ばんそうこう、包帯"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a man named",
+        "ja": "〜という名前の男性"
+      },
+      "explanationJa": "「named」は「〜という名前の」という意味。人や物の後ろに置いて説明します。"
+    },
+    {
+      "id": "sent-band-aid-invented-for-wife-2",
+      "english": "She often hurt her fingers while she was cooking.",
+      "japanese": "彼女は料理をしているとき、よく指をけがしていました。",
+      "additionalInfoEn": "According to company history, small kitchen cuts and burns were common for her.",
+      "additionalInfoJa": "会社の歴史によると、彼女は台所で小さな切り傷ややけどをよくしていたそうです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "hurt",
+          "pos": "動詞",
+          "meaningJa": "けがをさせた、傷つけた"
+        },
+        {
+          "word": "fingers",
+          "pos": "名詞",
+          "meaningJa": "指"
+        },
+        {
+          "word": "cooking",
+          "pos": "動詞",
+          "meaningJa": "料理すること"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "while she was cooking",
+        "ja": "彼女が料理をしている間"
+      },
+      "explanationJa": "「while + 主語 + was -ing」は「〜している間に」。過去の進行中の動作を表します。"
+    },
+    {
+      "id": "sent-band-aid-invented-for-wife-3",
+      "english": "He placed a small piece of gauze on a strip of tape.",
+      "japanese": "彼は、テープの上に小さなガーゼを置きました。",
+      "additionalInfoEn": "He covered the sticky tape with a cloth strip so it was easy to handle.",
+      "additionalInfoJa": "粘着テープの部分は扱いやすいように布で覆いました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "placed",
+          "pos": "動詞",
+          "meaningJa": "置いた"
+        },
+        {
+          "word": "piece",
+          "pos": "名詞",
+          "meaningJa": "一片"
+        },
+        {
+          "word": "gauze",
+          "pos": "名詞",
+          "meaningJa": "ガーゼ"
+        },
+        {
+          "word": "strip",
+          "pos": "名詞",
+          "meaningJa": "細長い切れ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a piece of",
+        "ja": "一片の〜"
+      },
+      "explanationJa": "数えられない名詞は「a piece of 〜」で「〜一片」と数えます。gauze などに使います。"
+    },
+    {
+      "id": "sent-band-aid-invented-for-wife-4",
+      "english": "With his design, she could put the bandage on by herself.",
+      "japanese": "この工夫のおかげで、彼女は自分でばんそうこうを貼れるようになりました。",
+      "additionalInfoEn": "This design meant she did not need another person to help her.",
+      "additionalInfoJa": "この形なら、ほかの人に手伝ってもらう必要がありませんでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "design",
+          "pos": "名詞",
+          "meaningJa": "工夫、設計"
+        },
+        {
+          "word": "put",
+          "pos": "動詞",
+          "meaningJa": "置く、貼る"
+        },
+        {
+          "word": "herself",
+          "pos": "代名詞",
+          "meaningJa": "彼女自身"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "by herself",
+        "ja": "彼女一人で、自分で"
+      },
+      "explanationJa": "「by oneself」は「一人で、自分で」。主語に合わせて myself、yourself、herself などになります。"
+    },
+    {
+      "id": "sent-band-aid-invented-for-wife-5",
+      "english": "Johnson & Johnson started selling his bandage as Band-Aid in 1921.",
+      "japanese": "ジョンソン・エンド・ジョンソンは、1921年に彼のばんそうこうを「バンドエイド」として売り始めました。",
+      "additionalInfoEn": "At first, workers made each Band-Aid by hand.",
+      "additionalInfoJa": "最初は、バンドエイドを1つ1つ手で作っていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "started",
+          "pos": "動詞",
+          "meaningJa": "始めた"
+        },
+        {
+          "word": "selling",
+          "pos": "動詞",
+          "meaningJa": "売ること"
+        },
+        {
+          "word": "bandage",
+          "pos": "名詞",
+          "meaningJa": "ばんそうこう、包帯"
+        },
+        {
+          "word": "Band-Aid",
+          "pos": "名詞",
+          "meaningJa": "バンドエイド（ばんそうこうの商品名）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "started selling",
+        "ja": "売り始めた"
+      },
+      "explanationJa": "「start + -ing」は「〜し始める」。「started selling」で「売り始めた」となります。"
+    }
+  ]
+}
