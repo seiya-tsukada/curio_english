@@ -1,0 +1,192 @@
+{
+  "id": "topic-finland-baby-box",
+  "categoryId": "world-culture",
+  "titleEn": "Finland's Baby Box",
+  "titleJa": "フィンランドの赤ちゃんが箱で眠る理由",
+  "subtitleJa": "段ボールの箱が、赤ちゃんの最初のベッドになるまで。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-23",
+  "sentences": [
+    {
+      "id": "sent-finland-baby-box-1",
+      "english": "In Finland, new parents can receive a special box filled with baby clothes and other items.",
+      "japanese": "フィンランドでは、新しい親は赤ちゃん用の服やその他の物が入った特別な箱を受け取ることができます。",
+      "additionalInfoEn": "The package is given by the government to expectant mothers.",
+      "additionalInfoJa": "この箱は、政府から妊娠中の母親に贈られます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "parents",
+          "pos": "名詞",
+          "meaningJa": "親"
+        },
+        {
+          "word": "receive",
+          "pos": "動詞",
+          "meaningJa": "受け取る"
+        },
+        {
+          "word": "special",
+          "pos": "形容詞",
+          "meaningJa": "特別な"
+        },
+        {
+          "word": "items",
+          "pos": "名詞",
+          "meaningJa": "品物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "can receive",
+        "ja": "受け取ることができる"
+      },
+      "explanationJa": "「can + 動詞の原形」で「〜できる」。許可と可能性の両方を表せる形です。"
+    },
+    {
+      "id": "sent-finland-baby-box-2",
+      "english": "Inside the box, there is a small mattress for the baby to sleep on.",
+      "japanese": "箱の中には、赤ちゃんが寝るための小さなマットレスが入っています。",
+      "additionalInfoEn": "Parents can put the box on the floor and use it as a crib.",
+      "additionalInfoJa": "両親は箱を床に置いて、ベビーベッドとして使うことができます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "mattress",
+          "pos": "名詞",
+          "meaningJa": "マットレス"
+        },
+        {
+          "word": "small",
+          "pos": "形容詞",
+          "meaningJa": "小さな"
+        },
+        {
+          "word": "sleep",
+          "pos": "動詞",
+          "meaningJa": "眠る"
+        },
+        {
+          "word": "box",
+          "pos": "名詞",
+          "meaningJa": "箱"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for the baby to sleep on",
+        "ja": "赤ちゃんが寝るための"
+      },
+      "explanationJa": "「for + 人 + to + 動詞」で「〜が…するための」。寝る場所がマットレスなので、最後に「on」が残ります。"
+    },
+    {
+      "id": "sent-finland-baby-box-3",
+      "english": "The box itself becomes the baby's very first bed.",
+      "japanese": "その箱自体が、赤ちゃんの最初のベッドになります。",
+      "additionalInfoEn": "Many Finnish babies have taken their first naps in this cardboard box.",
+      "additionalInfoJa": "たくさんのフィンランドの赤ちゃんが、この段ボールの箱で初めてのお昼寝をしています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "itself",
+          "pos": "代名詞",
+          "meaningJa": "それ自体"
+        },
+        {
+          "word": "becomes",
+          "pos": "動詞",
+          "meaningJa": "〜になる"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "bed",
+          "pos": "名詞",
+          "meaningJa": "ベッド"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "very first",
+        "ja": "まさに最初の"
+      },
+      "explanationJa": "「very first」で「まさに最初の」。数字や順番を強める「very」の使い方です。"
+    },
+    {
+      "id": "sent-finland-baby-box-4",
+      "english": "The idea began in 1938, when many families in Finland were very poor.",
+      "japanese": "このアイデアは1938年に始まりました。当時、フィンランドの多くの家庭はとても貧しかったのです。",
+      "additionalInfoEn": "At first, the package was only for poor families.",
+      "additionalInfoJa": "最初は、この箱は貧しい家庭のためだけのものでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "idea",
+          "pos": "名詞",
+          "meaningJa": "アイデア"
+        },
+        {
+          "word": "began",
+          "pos": "動詞",
+          "meaningJa": "始まった"
+        },
+        {
+          "word": "families",
+          "pos": "名詞",
+          "meaningJa": "家庭"
+        },
+        {
+          "word": "poor",
+          "pos": "形容詞",
+          "meaningJa": "貧しい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "The idea began in 1938",
+        "ja": "そのアイデアは1938年に始まった"
+      },
+      "explanationJa": "「when」は「〜する時」。ここでは「1938年」という時をあとから説明しています。"
+    },
+    {
+      "id": "sent-finland-baby-box-5",
+      "english": "Today, Finland has one of the lowest rates of baby deaths in the world.",
+      "japanese": "今日、フィンランドの赤ちゃんの死亡率は世界で最も低い水準のひとつです。",
+      "additionalInfoEn": "Many other countries have copied this idea.",
+      "additionalInfoJa": "多くの国がこのアイデアを取り入れています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Today",
+          "pos": "副詞",
+          "meaningJa": "今日では"
+        },
+        {
+          "word": "lowest",
+          "pos": "形容詞",
+          "meaningJa": "最も低い"
+        },
+        {
+          "word": "rates",
+          "pos": "名詞",
+          "meaningJa": "率"
+        },
+        {
+          "word": "deaths",
+          "pos": "名詞",
+          "meaningJa": "死亡"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "one of the lowest",
+        "ja": "最も低いもののひとつ"
+      },
+      "explanationJa": "「one of the + 最上級 + 複数名詞」で「最も〜なもののひとつ」。よく使う形なので覚えておきましょう。"
+    }
+  ]
+}
