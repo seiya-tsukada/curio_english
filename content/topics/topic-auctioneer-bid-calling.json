@@ -1,0 +1,167 @@
+{
+  "id": "topic-auctioneer-bid-calling",
+  "categoryId": "business-economy",
+  "titleEn": "Why Auctioneers Speak So Fast",
+  "titleJa": "競売人はなぜあんなに早口なのか",
+  "subtitleJa": "入札をどんどん進めるための、歌のような「ビッドコーリング」の秘密。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-23",
+  "sentences": [
+    {
+      "id": "sent-auctioneer-bid-calling-1",
+      "english": "An auction is a simple way to sell things: buyers compete by offering higher prices.",
+      "japanese": "オークションは物を売るシンプルな方法で、買い手たちはより高い値段を出して競います。",
+      "additionalInfoEn": "Ancient Romans held auctions to sell goods and property.",
+      "additionalInfoJa": "古代ローマの人々も、品物や財産を売るためにオークションを行っていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "auction",
+          "pos": "名詞",
+          "meaningJa": "競売、オークション"
+        },
+        {
+          "word": "compete",
+          "pos": "動詞",
+          "meaningJa": "競う"
+        },
+        {
+          "word": "prices",
+          "pos": "名詞",
+          "meaningJa": "値段"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a simple way to",
+        "ja": "〜するシンプルな方法"
+      },
+      "explanationJa": "a simple way to + 動詞の原形で「〜するシンプルな方法」。way toの後は動詞の原形になります。"
+    },
+    {
+      "id": "sent-auctioneer-bid-calling-2",
+      "english": "The word \"auction\" comes from a Latin word that means \"to increase.\"",
+      "japanese": "「auction」という言葉は、「増やす」という意味のラテン語に由来します。",
+      "additionalInfoEn": "The Latin verb \"augere\" also gave English the word \"augment,\" meaning to make bigger.",
+      "additionalInfoJa": "ラテン語の動詞「augere」は、英語の「augment（大きくする）」という言葉も生みました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "auction",
+          "pos": "名詞",
+          "meaningJa": "競売、オークション"
+        },
+        {
+          "word": "Latin",
+          "pos": "形容詞",
+          "meaningJa": "ラテン語の"
+        },
+        {
+          "word": "increase",
+          "pos": "動詞",
+          "meaningJa": "増やす"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from",
+        "ja": "〜に由来する"
+      },
+      "explanationJa": "come from 〜は「〜に由来する」。言葉や地名の由来を説明するときの定番です。"
+    },
+    {
+      "id": "sent-auctioneer-bid-calling-3",
+      "english": "Over time, auctioneers invented a fast, musical chant called \"bid calling.\"",
+      "japanese": "やがて競売人たちは、「ビッドコーリング」と呼ばれる速くて音楽のような唱え方を生み出しました。",
+      "additionalInfoEn": "The chant helped an auctioneer sell many items and collect many bids in a short time.",
+      "additionalInfoJa": "その唱え方は、競売人が短い時間に多くの品物を売り、多くの入札を集めるのに役立ちました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "auctioneers",
+          "pos": "名詞",
+          "meaningJa": "競売人"
+        },
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明した、生み出した"
+        },
+        {
+          "word": "chant",
+          "pos": "名詞",
+          "meaningJa": "唱え方、掛け声"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Over time",
+        "ja": "やがて、時間が経つにつれて"
+      },
+      "explanationJa": "over timeは「時間が経つにつれて」。文頭に置くと、変化の流れを自然に説明できます。"
+    },
+    {
+      "id": "sent-auctioneer-bid-calling-4",
+      "english": "The chant mixes numbers with filler words like \"now\" to keep the rhythm.",
+      "japanese": "その唱え方は、数字と「now」のようなつなぎの言葉を混ぜてリズムを保ちます。",
+      "additionalInfoEn": "A typical call repeats the current bid and the next number, such as \"one dollar, now two, now two.\"",
+      "additionalInfoJa": "典型的な掛け声は「1ドル、次は2ドル、2ドル」のように、現在の値と次の値を繰り返します。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "mixes",
+          "pos": "動詞",
+          "meaningJa": "混ぜる"
+        },
+        {
+          "word": "numbers",
+          "pos": "名詞",
+          "meaningJa": "数字"
+        },
+        {
+          "word": "rhythm",
+          "pos": "名詞",
+          "meaningJa": "リズム"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "keep the rhythm",
+        "ja": "リズムを保つ"
+      },
+      "explanationJa": "mix A with Bで「AをBと混ぜる」。keep the rhythmは「リズムを保つ」という意味です。"
+    },
+    {
+      "id": "sent-auctioneer-bid-calling-5",
+      "english": "\"Going once, going twice, sold!\" warns bidders that the bidding is about to close.",
+      "japanese": "「一度、二度、売約！」という掛け声は、入札がまさに終わろうとしていることを入札者に知らせます。",
+      "additionalInfoEn": "At livestock markets, animals are sold one after another, so the auctioneer keeps a rapid chant.",
+      "additionalInfoJa": "家畜市場では動物が次々に売られるため、競売人は速いテンポの掛け声を続けます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "warns",
+          "pos": "動詞",
+          "meaningJa": "知らせる、警告する"
+        },
+        {
+          "word": "bidders",
+          "pos": "名詞",
+          "meaningJa": "入札者"
+        },
+        {
+          "word": "bidding",
+          "pos": "名詞",
+          "meaningJa": "入札"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is about to close",
+        "ja": "まさに終わろうとしている"
+      },
+      "explanationJa": "be about to doは「今まさに〜しようとしている」。終了や締め切りが近いことを伝える表現です。"
+    }
+  ]
+}
