@@ -1,0 +1,192 @@
+{
+  "id": "topic-elevator-safety-brake",
+  "categoryId": "history",
+  "titleEn": "The Elevator That Could Not Fall",
+  "titleJa": "落ちないエレベーターが高層ビルを生んだ",
+  "subtitleJa": "150年ほど前、人々はエレベーターに乗るのを怖がっていました。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-24",
+  "sentences": [
+    {
+      "id": "sent-elevator-safety-brake-1",
+      "english": "In the 1850s, elevators mostly lifted goods in factories, not people.",
+      "japanese": "1850年代、エレベーターは主に工場で荷物を持ち上げるもので、人を乗せるものではありませんでした。",
+      "additionalInfoEn": "The first ones were simple platforms pulled up by ropes or powered by steam.",
+      "additionalInfoJa": "初期のものはロープで引っ張る簡単な台で、蒸気の力を使うものもありました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "elevators",
+          "pos": "名詞",
+          "meaningJa": "エレベーター"
+        },
+        {
+          "word": "mostly",
+          "pos": "副詞",
+          "meaningJa": "主に、ほとんど"
+        },
+        {
+          "word": "lifted",
+          "pos": "動詞",
+          "meaningJa": "持ち上げた、運んだ"
+        },
+        {
+          "word": "goods",
+          "pos": "名詞",
+          "meaningJa": "品物、荷物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "In the 1850s",
+        "ja": "1850年代に"
+      },
+      "explanationJa": "年号の前に「in」を付けると「〜年に」「〜年代に」。複数形の「1850s」で「1850年代」を表します。"
+    },
+    {
+      "id": "sent-elevator-safety-brake-2",
+      "english": "Many people were afraid to ride one because the rope could break.",
+      "japanese": "ロープが切れるかもしれないので、乗るのを怖がる人がたくさんいました。",
+      "additionalInfoEn": "A falling elevator car could hurt or even kill the people inside.",
+      "additionalInfoJa": "エレベーターのかごが落ちれば、中の人がけがをしたり、命を落とすこともありました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "afraid",
+          "pos": "形容詞",
+          "meaningJa": "怖がって"
+        },
+        {
+          "word": "ride",
+          "pos": "動詞",
+          "meaningJa": "乗る"
+        },
+        {
+          "word": "rope",
+          "pos": "名詞",
+          "meaningJa": "ロープ、綱"
+        },
+        {
+          "word": "break",
+          "pos": "動詞",
+          "meaningJa": "切れる、壊れる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "afraid to ride",
+        "ja": "乗るのを怖がって"
+      },
+      "explanationJa": "「be afraid to + 動詞の原形」で「〜するのを恐れる・怖がる」。後ろに「because」を置いて理由をつなげています。"
+    },
+    {
+      "id": "sent-elevator-safety-brake-3",
+      "english": "An American engineer named Elisha Otis invented a special safety brake.",
+      "japanese": "アメリカの技術者イライシャ・オーティスが、特別な安全ブレーキを発明しました。",
+      "additionalInfoEn": "His brake used a strong spring and caught the car if the rope went slack.",
+      "additionalInfoJa": "そのブレーキは強いバネを使い、ロープがゆるむとかごを受け止めました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "engineer",
+          "pos": "名詞",
+          "meaningJa": "技術者、技師"
+        },
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明した"
+        },
+        {
+          "word": "special",
+          "pos": "形容詞",
+          "meaningJa": "特別な"
+        },
+        {
+          "word": "brake",
+          "pos": "名詞",
+          "meaningJa": "ブレーキ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "named Elisha Otis",
+        "ja": "イライシャ・オーティスという名前の"
+      },
+      "explanationJa": "「named 〜」は名前の後ろに置いて「〜という名前の」。日本語の「〜という」と同じように、説明を後ろから付け加えます。"
+    },
+    {
+      "id": "sent-elevator-safety-brake-4",
+      "english": "In 1854, he showed it in public by cutting the rope with a sword.",
+      "japanese": "1854年、彼は人前でロープを刀で切り、その装置を見せました。",
+      "additionalInfoEn": "He stood on a raised platform, and it stopped after falling only a short distance.",
+      "additionalInfoJa": "彼は高く上げた台の上に立ちましたが、台は少し落ちただけで止まりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "showed",
+          "pos": "動詞",
+          "meaningJa": "見せた"
+        },
+        {
+          "word": "public",
+          "pos": "名詞",
+          "meaningJa": "人前（in publicで「人前で」）"
+        },
+        {
+          "word": "cutting",
+          "pos": "動詞",
+          "meaningJa": "切ること"
+        },
+        {
+          "word": "sword",
+          "pos": "名詞",
+          "meaningJa": "刀、剣"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in public",
+        "ja": "人前で"
+      },
+      "explanationJa": "「by + 動詞の-ing形」で「〜することによって」と方法を表します。ここでは「ロープを切ることで」見せた、という意味です。"
+    },
+    {
+      "id": "sent-elevator-safety-brake-5",
+      "english": "Safe elevators like his made tall buildings and skyscrapers possible.",
+      "japanese": "彼のような安全なエレベーターが、高い建物や超高層ビルを可能にしました。",
+      "additionalInfoEn": "Otis started a company that still makes elevators today.",
+      "additionalInfoJa": "オーティスは会社を起こし、その会社は今もエレベーターを作り続けています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Safe",
+          "pos": "形容詞",
+          "meaningJa": "安全な"
+        },
+        {
+          "word": "tall",
+          "pos": "形容詞",
+          "meaningJa": "高い"
+        },
+        {
+          "word": "skyscrapers",
+          "pos": "名詞",
+          "meaningJa": "超高層ビル"
+        },
+        {
+          "word": "possible",
+          "pos": "形容詞",
+          "meaningJa": "可能な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made tall buildings possible",
+        "ja": "高い建物を可能にした"
+      },
+      "explanationJa": "「make + 目的語 + 形容詞」で「〜を…にする・可能にする」。ここでは「建物を可能にした」という形になっています。"
+    }
+  ]
+}
