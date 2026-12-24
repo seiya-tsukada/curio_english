@@ -1,0 +1,192 @@
+{
+  "id": "topic-credit-card-chip",
+  "categoryId": "business-economy",
+  "titleEn": "The Tiny Chip That Protects Your Money",
+  "titleJa": "お金を守る小さなチップ",
+  "subtitleJa": "クレジットカードの中で、小さなコンピューターが不正を防いでいます。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-24",
+  "sentences": [
+    {
+      "id": "sent-credit-card-chip-1",
+      "english": "In 1974, French inventor Roland Moreno patented a smart card with a built-in microchip.",
+      "japanese": "1974年、フランスの発明家ローラン・モレノは、マイクロチップを内蔵したスマートカードの特許を取得しました。",
+      "additionalInfoEn": "The patent described a plastic card carrying an electronic chip that could store information.",
+      "additionalInfoJa": "その特許には、情報を保存できる電子チップを載せたプラスチックカードが記されていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "inventor",
+          "pos": "名詞",
+          "meaningJa": "発明家"
+        },
+        {
+          "word": "patented",
+          "pos": "動詞",
+          "meaningJa": "特許を取得した"
+        },
+        {
+          "word": "built-in",
+          "pos": "形容詞",
+          "meaningJa": "内蔵された"
+        },
+        {
+          "word": "microchip",
+          "pos": "名詞",
+          "meaningJa": "マイクロチップ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "with a built-in microchip",
+        "ja": "マイクロチップを内蔵した"
+      },
+      "explanationJa": "「patent」は名詞では「特許」、動詞では「特許を取る」という意味です。「built-in」は「内蔵された・組み込みの」という形容詞です。"
+    },
+    {
+      "id": "sent-credit-card-chip-2",
+      "english": "He got the idea while thinking about how to put a small computer on a card.",
+      "japanese": "彼は、小さなコンピューターをカードに載せる方法を考えているうちに、そのアイデアを思いつきました。",
+      "additionalInfoEn": "Moreno wanted to create a portable device that could keep personal data safe.",
+      "additionalInfoJa": "モレノは、個人情報を安全に持ち歩ける小型装置を作りたかったのです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "got",
+          "pos": "動詞",
+          "meaningJa": "得た"
+        },
+        {
+          "word": "idea",
+          "pos": "名詞",
+          "meaningJa": "アイデア"
+        },
+        {
+          "word": "small",
+          "pos": "形容詞",
+          "meaningJa": "小さな"
+        },
+        {
+          "word": "computer",
+          "pos": "名詞",
+          "meaningJa": "コンピューター"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "got the idea",
+        "ja": "アイデアを思いついた"
+      },
+      "explanationJa": "「how to + 動詞の原形」で「どう〜すればよいか」という意味になります。「while + -ing」は「〜している間に」を表します。"
+    },
+    {
+      "id": "sent-credit-card-chip-3",
+      "english": "Banks later used the chip to store payment information safely and reduce fraud.",
+      "japanese": "やがて銀行は、支払情報を安全に保存し、不正を減らすためにそのチップを使うようになりました。",
+      "additionalInfoEn": "France later became one of the first countries to use chip cards widely for banking.",
+      "additionalInfoJa": "フランスはその後、銀行でチップカードを早期に広く使った国の一つになりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "used",
+          "pos": "動詞",
+          "meaningJa": "使った"
+        },
+        {
+          "word": "store",
+          "pos": "動詞",
+          "meaningJa": "保存する"
+        },
+        {
+          "word": "payment",
+          "pos": "名詞",
+          "meaningJa": "支払い"
+        },
+        {
+          "word": "fraud",
+          "pos": "名詞",
+          "meaningJa": "不正、詐欺"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "store payment information safely",
+        "ja": "支払情報を安全に保存する"
+      },
+      "explanationJa": "「use + 物 + to do」で「物を使って〜する」という形です。「reduce fraud」は「不正を減らす」というよく使われる組み合わせです。"
+    },
+    {
+      "id": "sent-credit-card-chip-4",
+      "english": "During each payment, the chip creates a unique code that is very hard to copy.",
+      "japanese": "支払いのたびに、チップはコピーがとても難しい固有のコードを作り出します。",
+      "additionalInfoEn": "Unlike a magnetic stripe, the chip can calculate and change the information it holds.",
+      "additionalInfoJa": "磁気ストライプと違い、チップは計算して保存データを書き換えることもできます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "payment",
+          "pos": "名詞",
+          "meaningJa": "支払い"
+        },
+        {
+          "word": "creates",
+          "pos": "動詞",
+          "meaningJa": "作り出す"
+        },
+        {
+          "word": "unique",
+          "pos": "形容詞",
+          "meaningJa": "固有の、唯一の"
+        },
+        {
+          "word": "copy",
+          "pos": "動詞",
+          "meaningJa": "コピーする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a unique code",
+        "ja": "固有のコード"
+      },
+      "explanationJa": "「each + 単数名詞」は「〜ごとに」という意味で、動詞も単数形になります。「hard to copy」は「コピーするのが難しい」です。"
+    },
+    {
+      "id": "sent-credit-card-chip-5",
+      "english": "Today, similar chips protect credit cards, passports, and even mobile phone SIM cards.",
+      "japanese": "今日では、同様のチップがクレジットカードやパスポート、さらには携帯電話のSIMカードまで守っています。",
+      "additionalInfoEn": "Contactless cards combine this chip with a tiny antenna for radio communication.",
+      "additionalInfoJa": "非接触型カードは、このチップと小さなアンテナを組み合わせて無線通信を行います。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "similar",
+          "pos": "形容詞",
+          "meaningJa": "同様の"
+        },
+        {
+          "word": "protect",
+          "pos": "動詞",
+          "meaningJa": "守る"
+        },
+        {
+          "word": "passports",
+          "pos": "名詞",
+          "meaningJa": "パスポート"
+        },
+        {
+          "word": "even",
+          "pos": "副詞",
+          "meaningJa": "さらに、〜さえ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "similar chips",
+        "ja": "同様のチップ"
+      },
+      "explanationJa": "「similar」は「似ている・同様の」という形容詞です。「even」は、予想外のものを加えるときに「〜さえ」という強調の意味になります。"
+    }
+  ]
+}
