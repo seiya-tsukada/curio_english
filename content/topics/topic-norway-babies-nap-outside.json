@@ -1,0 +1,192 @@
+{
+  "id": "topic-norway-babies-nap-outside",
+  "categoryId": "world-culture",
+  "titleEn": "Why Norwegian Babies Nap Outside in Winter",
+  "titleJa": "ノルウェーの赤ちゃんが冬も外で昼寝する理由",
+  "subtitleJa": "寒い空気の中で眠る、北欧のふつうの光景。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-24",
+  "sentences": [
+    {
+      "id": "sent-norway-babies-nap-outside-1",
+      "english": "In Norway, you may see baby strollers parked outside cafés in winter.",
+      "japanese": "ノルウェーでは冬、カフェの外にベビーカーが止めてあるのを見かけることがあります。",
+      "additionalInfoEn": "Strollers with sleeping babies are a common sight on Norwegian streets.",
+      "additionalInfoJa": "眠っている赤ちゃんを乗せたベビーカーは、ノルウェーの街でよく見る光景です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Norway",
+          "pos": "名詞",
+          "meaningJa": "ノルウェー"
+        },
+        {
+          "word": "strollers",
+          "pos": "名詞",
+          "meaningJa": "ベビーカー"
+        },
+        {
+          "word": "parked",
+          "pos": "動詞",
+          "meaningJa": "止めてある、駐車された"
+        },
+        {
+          "word": "winter",
+          "pos": "名詞",
+          "meaningJa": "冬"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "parked outside",
+        "ja": "外に止めてある"
+      },
+      "explanationJa": "「you may see 〜」は「〜を見かけることがある」。may はここでは「〜することがある」という意味で、よくある光景を表します。"
+    },
+    {
+      "id": "sent-norway-babies-nap-outside-2",
+      "english": "Parents often let their babies sleep outside in the cold air.",
+      "japanese": "親たちは、赤ちゃんを冷たい外の空気の中で寝かせることがよくあります。",
+      "additionalInfoEn": "Many babies nap outside even when the temperature is below freezing.",
+      "additionalInfoJa": "気温が氷点下でも、外で昼寝をする赤ちゃんがたくさんいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Parents",
+          "pos": "名詞",
+          "meaningJa": "親たち"
+        },
+        {
+          "word": "babies",
+          "pos": "名詞",
+          "meaningJa": "赤ちゃんたち"
+        },
+        {
+          "word": "sleep",
+          "pos": "動詞",
+          "meaningJa": "眠る"
+        },
+        {
+          "word": "cold",
+          "pos": "形容詞",
+          "meaningJa": "冷たい、寒い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "let their babies sleep",
+        "ja": "赤ちゃんを寝かせる"
+      },
+      "explanationJa": "「let A do」で「Aに〜させる」。let の後ろは to なしの動詞が続きます。やわらかく「させてあげる」という感じです。"
+    },
+    {
+      "id": "sent-norway-babies-nap-outside-3",
+      "english": "Many Norwegians believe that fresh air helps babies sleep better.",
+      "japanese": "多くのノルウェー人は、新鮮な空気が赤ちゃんの眠りをよくすると信じています。",
+      "additionalInfoEn": "Parents often say their babies sleep longer and deeper outside.",
+      "additionalInfoJa": "親たちはよく「外のほうが長く、ぐっすり眠る」と言います。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Norwegians",
+          "pos": "名詞",
+          "meaningJa": "ノルウェー人"
+        },
+        {
+          "word": "fresh",
+          "pos": "形容詞",
+          "meaningJa": "新鮮な"
+        },
+        {
+          "word": "air",
+          "pos": "名詞",
+          "meaningJa": "空気"
+        },
+        {
+          "word": "helps",
+          "pos": "動詞",
+          "meaningJa": "助ける、〜しやすくする"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "helps babies sleep better",
+        "ja": "赤ちゃんの眠りをよくする"
+      },
+      "explanationJa": "「help A do」で「Aが〜するのを助ける、〜しやすくする」。ここも to なしで動詞が続きます。"
+    },
+    {
+      "id": "sent-norway-babies-nap-outside-4",
+      "english": "Parents stay close and watch the stroller through the café window.",
+      "japanese": "親は近くにいて、カフェの窓からベビーカーを見守ります。",
+      "additionalInfoEn": "Thick sleeping bags and wool hats keep the babies warm.",
+      "additionalInfoJa": "厚手の寝袋とウールの帽子で、赤ちゃんを暖かくしています。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "close",
+          "pos": "副詞",
+          "meaningJa": "近くに"
+        },
+        {
+          "word": "watch",
+          "pos": "動詞",
+          "meaningJa": "見守る、じっと見る"
+        },
+        {
+          "word": "stroller",
+          "pos": "名詞",
+          "meaningJa": "ベビーカー"
+        },
+        {
+          "word": "window",
+          "pos": "名詞",
+          "meaningJa": "窓"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stay close",
+        "ja": "近くにいる、そばを離れない"
+      },
+      "explanationJa": "「stay close」で「近くにいる」。stay は「〜のままでいる」という状態を表す動詞です。"
+    },
+    {
+      "id": "sent-norway-babies-nap-outside-5",
+      "english": "Visitors are often surprised, but for Norwegians this habit is normal.",
+      "japanese": "旅行者はよく驚きますが、ノルウェー人にとってこの習慣はふつうのことです。",
+      "additionalInfoEn": "Kindergartens also leave rows of strollers outside while the children nap.",
+      "additionalInfoJa": "幼稚園でも、子どもたちが昼寝をしている間、ベビーカーが外にずらりと並びます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Visitors",
+          "pos": "名詞",
+          "meaningJa": "訪問者、旅行者"
+        },
+        {
+          "word": "surprised",
+          "pos": "形容詞",
+          "meaningJa": "驚いた"
+        },
+        {
+          "word": "habit",
+          "pos": "名詞",
+          "meaningJa": "習慣"
+        },
+        {
+          "word": "normal",
+          "pos": "形容詞",
+          "meaningJa": "ふつうの、普通の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for Norwegians",
+        "ja": "ノルウェー人にとって"
+      },
+      "explanationJa": "「for A」で「Aにとって」。人の立場から見た意見や感覚を言うときの形です。"
+    }
+  ]
+}
