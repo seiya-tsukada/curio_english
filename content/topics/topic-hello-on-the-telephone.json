@@ -1,0 +1,172 @@
+{
+  "id": "topic-hello-on-the-telephone",
+  "categoryId": "history",
+  "titleEn": "Why We Say \"Hello\" on the Phone",
+  "titleJa": "電話で「Hello」とあいさつするようになった理由",
+  "subtitleJa": "電話の発明から広まった、たったひとつのあいさつ言葉の話。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-25",
+  "sentences": [
+    {
+      "id": "sent-hello-on-the-telephone-1",
+      "english": "When the telephone was new in the 1870s, nobody knew how to answer it.",
+      "japanese": "1870年代、電話がまだ新しいものだった頃、どう答えるべきか誰も知りませんでした。",
+      "additionalInfoEn": "At that time, people used the word \"hello\" only to call out to someone far away.",
+      "additionalInfoJa": "当時、「hello」は遠くにいる人に大声で呼びかけるときだけ使う言葉でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "telephone",
+          "pos": "名詞",
+          "meaningJa": "電話"
+        },
+        {
+          "word": "new",
+          "pos": "形容詞",
+          "meaningJa": "新しい"
+        },
+        {
+          "word": "answer",
+          "pos": "動詞",
+          "meaningJa": "（電話に）出る、答える"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "nobody knew how to",
+        "ja": "誰も〜のしかたを知らなかった"
+      },
+      "explanationJa": "「how to + 動詞の原形」で「どう〜すればよいか」。電話に出ることは「answer the phone」と「answer」を使います。"
+    },
+    {
+      "id": "sent-hello-on-the-telephone-2",
+      "english": "Alexander Graham Bell, the inventor, wanted people to say \"Ahoy!\" on the phone.",
+      "japanese": "発明者のアレクサンダー・グラハム・ベルは、電話では「Ahoy!」と言ってほしいと考えていました。",
+      "additionalInfoEn": "\"Ahoy\" is an old greeting that sailors shout to call another ship.",
+      "additionalInfoJa": "「Ahoy」は、船乗りが別の船に呼びかけるときの古いあいさつ言葉です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "inventor",
+          "pos": "名詞",
+          "meaningJa": "発明者"
+        },
+        {
+          "word": "wanted",
+          "pos": "動詞",
+          "meaningJa": "望んだ"
+        },
+        {
+          "word": "say",
+          "pos": "動詞",
+          "meaningJa": "言う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "on the phone",
+        "ja": "電話で"
+      },
+      "explanationJa": "「want people to + 動詞」で「人に〜してほしい」。名前の直後にカンマで「the inventor」を置くと、「発明者である〜」と説明を添えられます。"
+    },
+    {
+      "id": "sent-hello-on-the-telephone-3",
+      "english": "Thomas Edison preferred \"Hello\" and helped make it the standard greeting.",
+      "japanese": "トーマス・エジソンは「Hello」を好み、それが標準のあいさつになるのを後押ししました。",
+      "additionalInfoEn": "In 1877, Edison suggested \"Hello\" in a letter to a telegraph company.",
+      "additionalInfoJa": "1877年、エジソンは電信会社への手紙の中で「Hello」を提案しました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "preferred",
+          "pos": "動詞",
+          "meaningJa": "好んだ"
+        },
+        {
+          "word": "standard",
+          "pos": "形容詞",
+          "meaningJa": "標準の"
+        },
+        {
+          "word": "greeting",
+          "pos": "名詞",
+          "meaningJa": "あいさつ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the standard greeting",
+        "ja": "標準的なあいさつ"
+      },
+      "explanationJa": "「help + (to) + 動詞の原形」で「〜するのを助ける」。ここでは「make it the standard greeting（それを標準のあいさつにする）」を手伝った、という形です。"
+    },
+    {
+      "id": "sent-hello-on-the-telephone-4",
+      "english": "Telephone operators said \"Hello\" first, so the habit spread across America.",
+      "japanese": "電話交換手が最初に「Hello」と言ったので、その習慣はアメリカ中に広がりました。",
+      "additionalInfoEn": "Operators were mostly young women who connected each call by hand.",
+      "additionalInfoJa": "交換手は主に若い女性で、ひとつひとつの通話を手でつないでいました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "operators",
+          "pos": "名詞",
+          "meaningJa": "交換手"
+        },
+        {
+          "word": "habit",
+          "pos": "名詞",
+          "meaningJa": "習慣"
+        },
+        {
+          "word": "spread",
+          "pos": "動詞",
+          "meaningJa": "広がった"
+        },
+        {
+          "word": "first",
+          "pos": "副詞",
+          "meaningJa": "最初に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "spread across",
+        "ja": "〜じゅうに広がった"
+      },
+      "explanationJa": "「so」は「だから」。前の文が理由、後ろが結果を表します。spread は過去形も同じつづりです。"
+    },
+    {
+      "id": "sent-hello-on-the-telephone-5",
+      "english": "Bell kept saying \"Ahoy,\" but the world chose \"Hello\" instead.",
+      "japanese": "ベルは「Ahoy」と言い続けましたが、世界は代わりに「Hello」を選びました。",
+      "additionalInfoEn": "It is said that Bell answered the phone with \"Ahoy\" for the rest of his life.",
+      "additionalInfoJa": "ベルは生涯を通じて、電話に出るとき「Ahoy」と言ったと伝えられています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "kept",
+          "pos": "動詞",
+          "meaningJa": "続けた"
+        },
+        {
+          "word": "chose",
+          "pos": "動詞",
+          "meaningJa": "選んだ"
+        },
+        {
+          "word": "instead",
+          "pos": "副詞",
+          "meaningJa": "代わりに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "kept saying",
+        "ja": "言い続けた"
+      },
+      "explanationJa": "「keep + 動詞の-ing」で「〜し続ける」。過去の話なので「kept」になります。"
+    }
+  ]
+}
