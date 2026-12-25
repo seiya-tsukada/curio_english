@@ -1,0 +1,167 @@
+{
+  "id": "topic-small-loans-that-changed-banking",
+  "categoryId": "business-economy",
+  "titleEn": "A Bank That Lends to the Poor",
+  "titleJa": "貧しい人にお金を貸す銀行",
+  "subtitleJa": "担保なしの小さな融資が、銀行の常識を変えました。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-25",
+  "sentences": [
+    {
+      "id": "sent-small-loans-that-changed-banking-1",
+      "english": "In 1976, an economist in Bangladesh lent out twenty-seven dollars of his own money.",
+      "japanese": "1976年、バングラデシュのある経済学者は、自分が持っていた27ドルを貸し出しました。",
+      "additionalInfoEn": "He divided it among 42 village basket makers, so each woman could buy the bamboo she needed.",
+      "additionalInfoJa": "彼はそのお金を村の籠職人42人に分け、それぞれが竹を買えるようにしました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "economist",
+          "pos": "名詞",
+          "meaningJa": "経済学者"
+        },
+        {
+          "word": "lent",
+          "pos": "動詞",
+          "meaningJa": "貸した"
+        },
+        {
+          "word": "money",
+          "pos": "名詞",
+          "meaningJa": "お金"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "of his own money",
+        "ja": "自分のお金で"
+      },
+      "explanationJa": "「lend（貸す）」の過去形は「lent」です。「borrow（借りる）」とセットで覚えると使い分けがしやすくなります。"
+    },
+    {
+      "id": "sent-small-loans-that-changed-banking-2",
+      "english": "The bank he created offered tiny loans without asking for collateral.",
+      "japanese": "彼が作った銀行は、担保を求めずにごく少額のお金を貸しました。",
+      "additionalInfoEn": "These small loans helped people start work, like raising cows or selling vegetables.",
+      "additionalInfoJa": "小さな融資は、牛を育てたり野菜を売ったりする仕事を始める助けになりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "created",
+          "pos": "動詞",
+          "meaningJa": "作った"
+        },
+        {
+          "word": "loans",
+          "pos": "名詞",
+          "meaningJa": "融資、ローン"
+        },
+        {
+          "word": "collateral",
+          "pos": "名詞",
+          "meaningJa": "担保"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "without asking for collateral",
+        "ja": "担保を求めずに"
+      },
+      "explanationJa": "「without + 動詞のing形」で「〜せずに」という意味になります。前置詞の後ろなので動詞はing形です。"
+    },
+    {
+      "id": "sent-small-loans-that-changed-banking-3",
+      "english": "Most of its borrowers were women, which was very unusual in banking then.",
+      "japanese": "その借り手のほとんどは女性で、当時の銀行業界ではとても珍しいことでした。",
+      "additionalInfoEn": "Women often had no land to offer as security, so ordinary banks had refused them.",
+      "additionalInfoJa": "女性は担保にする土地を持たないことが多く、普通の銀行に断られていました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "borrowers",
+          "pos": "名詞",
+          "meaningJa": "借り手"
+        },
+        {
+          "word": "unusual",
+          "pos": "形容詞",
+          "meaningJa": "珍しい"
+        },
+        {
+          "word": "banking",
+          "pos": "名詞",
+          "meaningJa": "銀行業"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "which was very unusual",
+        "ja": "それはとても珍しかった"
+      },
+      "explanationJa": "カンマのあとの「which」は、前の文全体を受けて「〜ということは」と説明を加える働きです。"
+    },
+    {
+      "id": "sent-small-loans-that-changed-banking-4",
+      "english": "Borrowers met in small groups, so members could help each other repay on time.",
+      "japanese": "借り手は少人数のグループで集まり、メンバー同士で助け合って期日どおりに返済しました。",
+      "additionalInfoEn": "Because they had no property to pledge, trust between neighbors became the real safety net.",
+      "additionalInfoJa": "差し出す財産がなかったため、隣人どうしの信頼が本当の安全網になりました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "groups",
+          "pos": "名詞",
+          "meaningJa": "グループ"
+        },
+        {
+          "word": "members",
+          "pos": "名詞",
+          "meaningJa": "メンバー"
+        },
+        {
+          "word": "repay",
+          "pos": "動詞",
+          "meaningJa": "返済する"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "help each other",
+        "ja": "お互いに助け合う"
+      },
+      "explanationJa": "「each other」は「お互いに」。「help each other」「know each other」のように動詞の後ろに置きます。"
+    },
+    {
+      "id": "sent-small-loans-that-changed-banking-5",
+      "english": "In 2006, Yunus and his bank won the Nobel Peace Prize for this idea.",
+      "japanese": "2006年、ユヌス氏と彼の銀行は、この試みでノーベル平和賞を受賞しました。",
+      "additionalInfoEn": "Today, similar small-loan programs are used in many countries around the world.",
+      "additionalInfoJa": "今日では、同じような少額融資の仕組みが世界中の多くの国で使われています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "won",
+          "pos": "動詞",
+          "meaningJa": "受賞した"
+        },
+        {
+          "word": "prize",
+          "pos": "名詞",
+          "meaningJa": "賞"
+        },
+        {
+          "word": "idea",
+          "pos": "名詞",
+          "meaningJa": "考え、アイデア"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "won the Nobel Peace Prize",
+        "ja": "ノーベル平和賞を受賞した"
+      },
+      "explanationJa": "「prize for 〜」で「〜が理由で得た賞」という意味になります。winの過去形はwonです。"
+    }
+  ]
+}
