@@ -1,0 +1,167 @@
+{
+  "id": "topic-thai-wai-greeting",
+  "categoryId": "world-culture",
+  "titleEn": "The Wai: Thailand's Hands-Together Greeting",
+  "titleJa": "タイの「ワイ」—手を合わせるあいさつ",
+  "subtitleJa": "手の高さで伝わる、敬意の大きさ。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-25",
+  "sentences": [
+    {
+      "id": "sent-thai-wai-greeting-1",
+      "english": "In Thailand, people greet each other with a gesture called the wai.",
+      "japanese": "タイでは、人々は「ワイ」と呼ばれるしぐさであいさつをします。",
+      "additionalInfoEn": "The same gesture is also used when saying goodbye.",
+      "additionalInfoJa": "別れのあいさつのときにも、同じしぐさを使います。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Thailand",
+          "pos": "名詞",
+          "meaningJa": "タイ"
+        },
+        {
+          "word": "greet",
+          "pos": "動詞",
+          "meaningJa": "あいさつする"
+        },
+        {
+          "word": "gesture",
+          "pos": "名詞",
+          "meaningJa": "しぐさ、身ぶり"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "greet each other",
+        "ja": "互いにあいさつする"
+      },
+      "explanationJa": "「called 〜」は「〜と呼ばれる」という意味です。「a gesture called the wai」で「ワイと呼ばれるしぐさ」になります。"
+    },
+    {
+      "id": "sent-thai-wai-greeting-2",
+      "english": "You press your palms together and bow your head slightly.",
+      "japanese": "両手のひらを合わせて、頭を少し下げます。",
+      "additionalInfoEn": "Your elbows stay close to your body during the greeting.",
+      "additionalInfoJa": "あいさつの間、ひじは体の近くに保ちます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "press",
+          "pos": "動詞",
+          "meaningJa": "押しつける、合わせる"
+        },
+        {
+          "word": "palms",
+          "pos": "名詞",
+          "meaningJa": "手のひら"
+        },
+        {
+          "word": "slightly",
+          "pos": "副詞",
+          "meaningJa": "少し、わずかに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "bow your head",
+        "ja": "頭を下げる"
+      },
+      "explanationJa": "「and」で2つの動作をそのままつなげます。「slightly」のような副詞は、動詞の後ろに置くと自然です。"
+    },
+    {
+      "id": "sent-thai-wai-greeting-3",
+      "english": "The higher you hold your hands, the more respect you show.",
+      "japanese": "手を高く上げるほど、より多くの敬意を表します。",
+      "additionalInfoEn": "For elders and monks, people raise their hands up to the face.",
+      "additionalInfoJa": "年上の人や僧侶に対しては、手を顔の高さまで上げます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "higher",
+          "pos": "副詞",
+          "meaningJa": "より高く"
+        },
+        {
+          "word": "hold",
+          "pos": "動詞",
+          "meaningJa": "保つ、持つ"
+        },
+        {
+          "word": "respect",
+          "pos": "名詞",
+          "meaningJa": "敬意"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "show respect",
+        "ja": "敬意を示す"
+      },
+      "explanationJa": "「The + 比較級 …, the + 比較級 …」で「〜すればするほど…」。ここでは「高く上げるほど、敬意が大きくなる」という関係を表します。"
+    },
+    {
+      "id": "sent-thai-wai-greeting-4",
+      "english": "Usually, the younger person makes the wai first.",
+      "japanese": "ふつうは、年下の人が先にワイをします。",
+      "additionalInfoEn": "The older person answers with a gentle wai of their own.",
+      "additionalInfoJa": "年上の人は、やわらかなワイで返します。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Usually",
+          "pos": "副詞",
+          "meaningJa": "ふつうは、たいてい"
+        },
+        {
+          "word": "younger",
+          "pos": "形容詞",
+          "meaningJa": "年下の"
+        },
+        {
+          "word": "first",
+          "pos": "副詞",
+          "meaningJa": "先に、最初に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the younger person",
+        "ja": "年下の人"
+      },
+      "explanationJa": "「Usually,」を文の頭に置くと、文全体をやわらかく包む感じになります。「first」は「先に」という副詞です。"
+    },
+    {
+      "id": "sent-thai-wai-greeting-5",
+      "english": "People also use the wai to thank someone or to say sorry.",
+      "japanese": "人々は、感謝を伝えたり謝ったりするときにもワイをします。",
+      "additionalInfoEn": "With close friends, a smile or a wave is often enough.",
+      "additionalInfoJa": "親しい友人同士では、笑顔や手を振るだけで十分なことも多いです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "also",
+          "pos": "副詞",
+          "meaningJa": "また、〜も"
+        },
+        {
+          "word": "thank",
+          "pos": "動詞",
+          "meaningJa": "感謝する"
+        },
+        {
+          "word": "sorry",
+          "pos": "形容詞",
+          "meaningJa": "すまなく思う"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "say sorry",
+        "ja": "謝る、ごめんなさいと言う"
+      },
+      "explanationJa": "「to thank someone or to say sorry」のように to 不定詞を or で並べると、「〜したり…したりするために」という意味になります。"
+    }
+  ]
+}
