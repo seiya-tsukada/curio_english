@@ -1,0 +1,177 @@
+{
+  "id": "topic-robot-word-origin",
+  "categoryId": "history",
+  "titleEn": "The Word \"Robot\" Came From a Play",
+  "titleJa": "「ロボット」という言葉は戯曲から生まれた",
+  "subtitleJa": "1920年、チェコの芝居が世界に生んだ言葉。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-26",
+  "sentences": [
+    {
+      "id": "sent-robot-word-origin-1",
+      "english": "The word \"robot\" first appeared in a Czech play in 1920.",
+      "japanese": "「ロボット」という言葉は、1920年にチェコの戯曲に初めて登場しました。",
+      "additionalInfoEn": "The play was called R.U.R., short for \"Rossum's Universal Robots.\"",
+      "additionalInfoJa": "その戯曲の題名は『R.U.R.』で、「ロッサム万能ロボット商会」の略でした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "word",
+          "pos": "名詞",
+          "meaningJa": "言葉、単語"
+        },
+        {
+          "word": "appeared",
+          "pos": "動詞",
+          "meaningJa": "現れた"
+        },
+        {
+          "word": "Czech",
+          "pos": "形容詞",
+          "meaningJa": "チェコの"
+        },
+        {
+          "word": "play",
+          "pos": "名詞",
+          "meaningJa": "戯曲、芝居"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "first appeared",
+        "ja": "初めて登場した"
+      },
+      "explanationJa": "「first + 過去形」で「初めて〜した」。「appear」は「登場する、現れる」という意味です。"
+    },
+    {
+      "id": "sent-robot-word-origin-2",
+      "english": "The play showed artificial people that did hard work for humans.",
+      "japanese": "その戯曲では、人間のためにきつい仕事をする人造人間が描かれました。",
+      "additionalInfoEn": "In the play, they looked just like people and worked in factories.",
+      "additionalInfoJa": "劇の中で彼らは人間そっくりで、工場で働いていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "showed",
+          "pos": "動詞",
+          "meaningJa": "描いた、見せた"
+        },
+        {
+          "word": "artificial",
+          "pos": "形容詞",
+          "meaningJa": "人工の"
+        },
+        {
+          "word": "humans",
+          "pos": "名詞",
+          "meaningJa": "人間"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "artificial people",
+        "ja": "人造人間"
+      },
+      "explanationJa": "「that did 〜」は関係代名詞で、前の「artificial people」を後ろから説明しています。"
+    },
+    {
+      "id": "sent-robot-word-origin-3",
+      "english": "The writer's brother suggested the name from a Czech word meaning forced labor.",
+      "japanese": "作者の兄が、チェコ語で「強制労働」を意味する言葉から名づけることを提案しました。",
+      "additionalInfoEn": "Karel had first wanted to call them \"labori,\" from the Latin word for work.",
+      "additionalInfoJa": "作者カレル自身は、ラテン語の「労働」から「ラボリ」と名づけたかったそうです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "brother",
+          "pos": "名詞",
+          "meaningJa": "兄（弟）"
+        },
+        {
+          "word": "suggested",
+          "pos": "動詞",
+          "meaningJa": "提案した"
+        },
+        {
+          "word": "forced",
+          "pos": "形容詞",
+          "meaningJa": "強制された"
+        },
+        {
+          "word": "labor",
+          "pos": "名詞",
+          "meaningJa": "労働"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a word meaning 〜",
+        "ja": "〜という意味の言葉"
+      },
+      "explanationJa": "「a word meaning 〜」で「〜という意味の言葉」。meaning は動詞 mean の -ing 形で、前の名詞を説明します。"
+    },
+    {
+      "id": "sent-robot-word-origin-4",
+      "english": "In the story, the robots grow more human and finally rebel against their masters.",
+      "japanese": "物語の中で、ロボットたちはだんだん人間らしくなり、ついに主人たちに反乱を起こします。",
+      "additionalInfoEn": "This idea of machines turning on people became common in later stories and films.",
+      "additionalInfoJa": "機械が人間に反乱を起こすというこの設定は、後の物語や映画でおなじみになりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "finally",
+          "pos": "副詞",
+          "meaningJa": "ついに、最後には"
+        },
+        {
+          "word": "rebel",
+          "pos": "動詞",
+          "meaningJa": "反乱を起こす"
+        },
+        {
+          "word": "masters",
+          "pos": "名詞",
+          "meaningJa": "主人たち"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "rebel against",
+        "ja": "〜に反乱を起こす"
+      },
+      "explanationJa": "「rebel against 〜」で「〜に反乱を起こす」。「grow + 形容詞」は「だんだん〜になる」です。"
+    },
+    {
+      "id": "sent-robot-word-origin-5",
+      "english": "Today, the word describes machines that can work by themselves.",
+      "japanese": "今日では、この言葉は自分で働ける機械を表すのに使われています。",
+      "additionalInfoEn": "The play was translated into English soon after, and the new word spread fast.",
+      "additionalInfoJa": "『R.U.R.』はまもなく英語に訳され、新しい言葉はあっという間に広まりました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "describes",
+          "pos": "動詞",
+          "meaningJa": "表す、説明する"
+        },
+        {
+          "word": "machines",
+          "pos": "名詞",
+          "meaningJa": "機械"
+        },
+        {
+          "word": "themselves",
+          "pos": "代名詞",
+          "meaningJa": "彼ら自身"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "by themselves",
+        "ja": "自分たちで"
+      },
+      "explanationJa": "「by themselves」は「彼ら自身で」。「by + 再帰代名詞」で「自分で、独力で」を表します。"
+    }
+  ]
+}
