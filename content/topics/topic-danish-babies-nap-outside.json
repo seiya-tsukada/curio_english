@@ -1,0 +1,167 @@
+{
+  "id": "topic-danish-babies-nap-outside",
+  "categoryId": "world-culture",
+  "titleEn": "Why Danish Babies Nap Outside",
+  "titleJa": "デンマークの赤ちゃんが外で昼寝をする理由",
+  "subtitleJa": "カフェの外に並ぶベビーカーに込められた、北の国の子育て習慣。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-27",
+  "sentences": [
+    {
+      "id": "sent-danish-babies-nap-outside-1",
+      "english": "In Denmark, you often see baby strollers parked outside cafés on the street.",
+      "japanese": "デンマークでは、通りのカフェの外にベビーカーが停めてあるのをよく見かけます。",
+      "additionalInfoEn": "The parents are usually sitting inside, enjoying coffee with friends.",
+      "additionalInfoJa": "親はたいてい店内にいて、友達とコーヒーを楽しんでいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "strollers",
+          "pos": "名詞",
+          "meaningJa": "ベビーカー"
+        },
+        {
+          "word": "parked",
+          "pos": "動詞",
+          "meaningJa": "停めてある、置いてある"
+        },
+        {
+          "word": "street",
+          "pos": "名詞",
+          "meaningJa": "通り"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "parked outside",
+        "ja": "外に停めてある、外に置いてある"
+      },
+      "explanationJa": "「see A parked outside」で「Aが外に停めてあるのが見える」。parkは車だけでなく、ベビーカーや自転車を「置く」ときにも使えます。"
+    },
+    {
+      "id": "sent-danish-babies-nap-outside-2",
+      "english": "Parents park their babies outside to sleep in the fresh air.",
+      "japanese": "親は赤ちゃんを外に置いて、新鮮な空気の中で寝かせます。",
+      "additionalInfoEn": "The stroller keeps the baby warm even on cold days.",
+      "additionalInfoJa": "ベビーカーの中は、寒い日でも赤ちゃんが暖かく過ごせるようになっています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "park",
+          "pos": "動詞",
+          "meaningJa": "置く、停める"
+        },
+        {
+          "word": "fresh",
+          "pos": "形容詞",
+          "meaningJa": "新鮮な"
+        },
+        {
+          "word": "air",
+          "pos": "名詞",
+          "meaningJa": "空気"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "in the fresh air",
+        "ja": "外の新鮮な空気の中で"
+      },
+      "explanationJa": "「to sleep」は「寝かせるために」という目的を表す形です。日本語の「〜するために」にあたります。"
+    },
+    {
+      "id": "sent-danish-babies-nap-outside-3",
+      "english": "This custom is also common in Norway and Sweden.",
+      "japanese": "この習慣は、ノルウェーやスウェーデンでもよく見られます。",
+      "additionalInfoEn": "In those countries, babies often nap outside even below freezing.",
+      "additionalInfoJa": "これらの国では、氷点下の日でも赤ちゃんを外で寝かせることがあります。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "custom",
+          "pos": "名詞",
+          "meaningJa": "習慣、風習"
+        },
+        {
+          "word": "common",
+          "pos": "形容詞",
+          "meaningJa": "よくある、一般的な"
+        },
+        {
+          "word": "also",
+          "pos": "副詞",
+          "meaningJa": "〜も"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is also common in",
+        "ja": "〜でもよく見られる"
+      },
+      "explanationJa": "alsoはbe動詞の後ろに置くのが基本です。「is also common in 〜」で「〜でもよくある」という意味になります。"
+    },
+    {
+      "id": "sent-danish-babies-nap-outside-4",
+      "english": "Parents believe that fresh, cold air helps babies sleep longer and better.",
+      "japanese": "親たちは、新鮮で冷たい空気のほうが赤ちゃんが長くぐっすり眠れると考えています。",
+      "additionalInfoEn": "Some Danish nurses even suggest outdoor naps to new parents.",
+      "additionalInfoJa": "デンマークの看護師の中には、屋外での昼寝を新米の親に勧める人もいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "believe",
+          "pos": "動詞",
+          "meaningJa": "信じる、考えている"
+        },
+        {
+          "word": "helps",
+          "pos": "動詞",
+          "meaningJa": "助ける、〜しやすくする"
+        },
+        {
+          "word": "longer",
+          "pos": "副詞",
+          "meaningJa": "より長く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "sleep longer and better",
+        "ja": "より長く、よりよく眠る"
+      },
+      "explanationJa": "「helps A do」で「Aが〜するのを助ける」。helpの後ろはtoなしの動詞が来る形がよく使われます。"
+    },
+    {
+      "id": "sent-danish-babies-nap-outside-5",
+      "english": "Visitors are often surprised, but crime is very rare in Denmark.",
+      "japanese": "旅行者はよく驚きますが、デンマークは犯罪がとても少ない国です。",
+      "additionalInfoEn": "Parents usually leave the stroller right under the window so they can watch it.",
+      "additionalInfoJa": "親はたいてい、様子を見られるよう窓のすぐ下にベビーカーを置きます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "surprised",
+          "pos": "形容詞",
+          "meaningJa": "驚いた"
+        },
+        {
+          "word": "crime",
+          "pos": "名詞",
+          "meaningJa": "犯罪"
+        },
+        {
+          "word": "rare",
+          "pos": "形容詞",
+          "meaningJa": "珍しい、少ない"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is very rare",
+        "ja": "とても珍しい、ほとんどない"
+      },
+      "explanationJa": "「be surprised」で「驚く」。surpriseは「驚かせる」という動詞なので、人が主語のときは受け身の形になります。"
+    }
+  ]
+}
