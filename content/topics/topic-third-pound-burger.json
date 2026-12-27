@@ -1,0 +1,167 @@
+{
+  "id": "topic-third-pound-burger",
+  "categoryId": "business-economy",
+  "titleEn": "Why the Bigger Burger Lost",
+  "titleJa": "大きいバーガーが負けた理由",
+  "subtitleJa": "1/3ポンドは1/4ポンドより小さい？ 数字の思い込みが売上を変えた話。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-27",
+  "sentences": [
+    {
+      "id": "sent-third-pound-burger-1",
+      "english": "In the 1980s, an American fast-food chain wanted to beat McDonald's famous Quarter Pounder.",
+      "japanese": "1980年代、あるアメリカのファストフードチェーンが、マクドナルドの有名な「クォーターパウンダー」に勝とうとしました。",
+      "additionalInfoEn": "The Quarter Pounder, whose name means a quarter of a pound of beef, became one of McDonald's best-known sandwiches.",
+      "additionalInfoJa": "「4分の1ポンドの牛肉」という意味のその名前は、マクドナルドを代表する商品のひとつになりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "chain",
+          "pos": "名詞",
+          "meaningJa": "チェーン（同一ブランドの店の集まり）"
+        },
+        {
+          "word": "beat",
+          "pos": "動詞",
+          "meaningJa": "打ち負かす、勝つ"
+        },
+        {
+          "word": "famous",
+          "pos": "形容詞",
+          "meaningJa": "有名な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "wanted to beat",
+        "ja": "〜を打ち負かしたかった"
+      },
+      "explanationJa": "「want to + 動詞の原形」で「〜したい」。年代は「the 1980s」のように年号に s をつけて表します。"
+    },
+    {
+      "id": "sent-third-pound-burger-2",
+      "english": "So the company created a bigger burger and called it the Third Pounder.",
+      "japanese": "そこで会社は、もっと大きいバーガーを作り、「サードパウンダー」と名づけました。",
+      "additionalInfoEn": "A third of a pound is about 151 grams of beef, while a quarter pound is only about 113 grams.",
+      "additionalInfoJa": "3分の1ポンドは約151グラム、4分の1ポンドは約113グラムの牛肉にあたります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "company",
+          "pos": "名詞",
+          "meaningJa": "会社"
+        },
+        {
+          "word": "bigger",
+          "pos": "形容詞",
+          "meaningJa": "より大きい"
+        },
+        {
+          "word": "created",
+          "pos": "動詞",
+          "meaningJa": "作り出した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "created a bigger burger",
+        "ja": "もっと大きいバーガーを作った"
+      },
+      "explanationJa": "「call + A + B」で「AをBと呼ぶ」。ここでは called it the Third Pounder となっています。"
+    },
+    {
+      "id": "sent-third-pound-burger-3",
+      "english": "In taste tests, many customers actually preferred the new burger to the rival's.",
+      "japanese": "試食テストでは、多くの客が実はこの新しいバーガーをライバルより好みました。",
+      "additionalInfoEn": "The Third Pounder had more meat, about 5.3 ounces instead of 4 ounces.",
+      "additionalInfoJa": "サードパウンダーは肉が多く、4オンスではなく約5.3オンス入っていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "customers",
+          "pos": "名詞",
+          "meaningJa": "客たち"
+        },
+        {
+          "word": "actually",
+          "pos": "副詞",
+          "meaningJa": "実は、実際には"
+        },
+        {
+          "word": "preferred",
+          "pos": "動詞",
+          "meaningJa": "好んだ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "actually preferred",
+        "ja": "実は〜のほうを好んだ"
+      },
+      "explanationJa": "「prefer A to B」で「BよりAを好む」。to の後ろには名詞や動名詞が来ます。"
+    },
+    {
+      "id": "sent-third-pound-burger-4",
+      "english": "However, sales were disappointing, and the company investigated to find out why.",
+      "japanese": "ところが売れ行きは振るわず、会社はその理由を突き止めようと調べました。",
+      "additionalInfoEn": "Even advertisements that compared the two burgers side by side did not fix the confusion.",
+      "additionalInfoJa": "2つのバーガーを並べて比べる広告を出しても、混乱は解けませんでした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "sales",
+          "pos": "名詞",
+          "meaningJa": "売上、売れ行き"
+        },
+        {
+          "word": "disappointing",
+          "pos": "形容詞",
+          "meaningJa": "期待外れの、がっかりさせる"
+        },
+        {
+          "word": "investigated",
+          "pos": "動詞",
+          "meaningJa": "調査した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "find out why",
+        "ja": "なぜかを突き止める"
+      },
+      "explanationJa": "「however」は文頭で「しかしながら」。前の文とやわらかく逆の内容をつなぎます。"
+    },
+    {
+      "id": "sent-third-pound-burger-5",
+      "english": "Customers believed a third was smaller than a quarter because three is less than four.",
+      "japanese": "客たちは、3は4より小さいのだから、1/3は1/4より小さいと思い込んでいたのです。",
+      "additionalInfoEn": "This famous failure is often used in business classes to show how customers really think.",
+      "additionalInfoJa": "この有名な失敗は、客がどう考えるかを示す例として今もビジネスの授業で使われます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "believed",
+          "pos": "動詞",
+          "meaningJa": "信じた、思い込んだ"
+        },
+        {
+          "word": "quarter",
+          "pos": "名詞",
+          "meaningJa": "4分の1"
+        },
+        {
+          "word": "smaller",
+          "pos": "形容詞",
+          "meaningJa": "より小さい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "smaller than",
+        "ja": "〜より小さい"
+      },
+      "explanationJa": "英語の分数は「a third（3分の1）」「a quarter（4分の1）」のように言います。比較級には than をつけます。"
+    }
+  ]
+}
