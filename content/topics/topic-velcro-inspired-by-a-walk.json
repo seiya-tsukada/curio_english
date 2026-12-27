@@ -1,0 +1,182 @@
+{
+  "id": "topic-velcro-inspired-by-a-walk",
+  "categoryId": "history",
+  "titleEn": "Velcro Was Inspired by a Walk in the Woods",
+  "titleJa": "ベルクロは森の散歩から生まれた",
+  "subtitleJa": "犬の毛にくっついた小さなとげが、新しい留め具のヒントになった話。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-27",
+  "sentences": [
+    {
+      "id": "sent-velcro-inspired-by-a-walk-1",
+      "english": "In 1941, a Swiss engineer named George de Mestral went for a walk in the woods.",
+      "japanese": "1941年、スイスの技師ジョージ・ド・メストラルは森へ散歩に出かけました。",
+      "additionalInfoEn": "It happened during a hunting trip in the Swiss Alps.",
+      "additionalInfoJa": "それは、スイスアルプスで犬と狩りをしていたときのことでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "Swiss",
+          "pos": "形容詞",
+          "meaningJa": "スイスの"
+        },
+        {
+          "word": "engineer",
+          "pos": "名詞",
+          "meaningJa": "技師"
+        },
+        {
+          "word": "went",
+          "pos": "動詞",
+          "meaningJa": "行った"
+        },
+        {
+          "word": "woods",
+          "pos": "名詞",
+          "meaningJa": "森"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "went for a walk",
+        "ja": "散歩に行った"
+      },
+      "explanationJa": "「go for a walk」で「散歩に行く」。過去形なので「went」になっています。"
+    },
+    {
+      "id": "sent-velcro-inspired-by-a-walk-2",
+      "english": "Tiny spiky burrs stuck firmly to his clothes and his dog's fur.",
+      "japanese": "小さなとげのある実（バーズ）が、彼の服と犬の毛にしっかりくっつきました。",
+      "additionalInfoEn": "The burrs came from burdock, a plant with prickly seed heads.",
+      "additionalInfoJa": "バーズは、とげのある実をつけるゴボウの仲間の植物からついたものでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "burrs",
+          "pos": "名詞",
+          "meaningJa": "とげのある実"
+        },
+        {
+          "word": "stuck",
+          "pos": "動詞",
+          "meaningJa": "くっついた"
+        },
+        {
+          "word": "clothes",
+          "pos": "名詞",
+          "meaningJa": "服"
+        },
+        {
+          "word": "fur",
+          "pos": "名詞",
+          "meaningJa": "（動物の）毛"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stuck firmly to",
+        "ja": "しっかりくっついた"
+      },
+      "explanationJa": "「stick to 〜」で「〜にくっつく」。過去形が「stuck」で、「firmly」は「しっかりと」という意味の副詞です。"
+    },
+    {
+      "id": "sent-velcro-inspired-by-a-walk-3",
+      "english": "When he looked closely, he saw many tiny hooks on each burr.",
+      "japanese": "間近で見ると、それぞれの実には小さなフックがたくさんついているのが見えました。",
+      "additionalInfoEn": "He later studied them under a microscope to understand their shape.",
+      "additionalInfoJa": "彼は後に顕微鏡でその形を調べました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "looked",
+          "pos": "動詞",
+          "meaningJa": "見た"
+        },
+        {
+          "word": "closely",
+          "pos": "副詞",
+          "meaningJa": "間近で、注意深く"
+        },
+        {
+          "word": "hooks",
+          "pos": "名詞",
+          "meaningJa": "フック、鉤"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "looked closely",
+        "ja": "よく見た"
+      },
+      "explanationJa": "「look closely」で「よく見る、注意深く見る」。「closely」は動詞「looked」を説明する副詞です。"
+    },
+    {
+      "id": "sent-velcro-inspired-by-a-walk-4",
+      "english": "These tiny hooks caught on small loops in the cloth and fur.",
+      "japanese": "その小さなフックが、布と毛にある小さな輪に引っかかりました。",
+      "additionalInfoEn": "This hook-and-loop action is why burrs are so hard to remove.",
+      "additionalInfoJa": "フックと輪のこの働きのおかげで、バーズはなかなか取れません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "caught",
+          "pos": "動詞",
+          "meaningJa": "引っかかった"
+        },
+        {
+          "word": "loops",
+          "pos": "名詞",
+          "meaningJa": "輪"
+        },
+        {
+          "word": "cloth",
+          "pos": "名詞",
+          "meaningJa": "布"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "caught on",
+        "ja": "引っかかった"
+      },
+      "explanationJa": "ここでの「catch on 〜」は「〜に引っかかる」という意味。過去形が「caught」です。"
+    },
+    {
+      "id": "sent-velcro-inspired-by-a-walk-5",
+      "english": "He copied this clever design to make a new product called Velcro.",
+      "japanese": "彼はこの賢い仕組みをまねして、ベルクロという新しい製品を作りました。",
+      "additionalInfoEn": "The name Velcro comes from the French words for velvet and hook.",
+      "additionalInfoJa": "ベルクロという名前は、フランス語のvelours（ビロード）とcrochet（フック）を組み合わせたものです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "copied",
+          "pos": "動詞",
+          "meaningJa": "まねた"
+        },
+        {
+          "word": "clever",
+          "pos": "形容詞",
+          "meaningJa": "賢い"
+        },
+        {
+          "word": "design",
+          "pos": "名詞",
+          "meaningJa": "仕組み、デザイン"
+        },
+        {
+          "word": "product",
+          "pos": "名詞",
+          "meaningJa": "製品"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a new product called",
+        "ja": "〜という新しい製品"
+      },
+      "explanationJa": "「a product called 〜」で「〜と呼ばれる製品」。「called」は製品を後ろから説明しています。"
+    }
+  ]
+}
