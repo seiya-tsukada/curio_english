@@ -1,0 +1,177 @@
+{
+  "id": "topic-passeggiata",
+  "categoryId": "world-culture",
+  "titleEn": "The Slow Evening Walk in Italy",
+  "titleJa": "イタリアの夕方の散歩「パッセジャータ」",
+  "subtitleJa": "ゆっくり歩いて、人を見て、人に見られる時間。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-28",
+  "sentences": [
+    {
+      "id": "sent-passeggiata-1",
+      "english": "In Italy, many families take a slow walk through town in the evening.",
+      "japanese": "イタリアでは、多くの家族が夕方に町の中をゆっくり散歩します。",
+      "additionalInfoEn": "The passeggiata is especially common in small towns and on Sundays.",
+      "additionalInfoJa": "特に小さな町や日曜日に多く見られます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Italy",
+          "pos": "名詞",
+          "meaningJa": "イタリア"
+        },
+        {
+          "word": "families",
+          "pos": "名詞",
+          "meaningJa": "家族"
+        },
+        {
+          "word": "slow",
+          "pos": "形容詞",
+          "meaningJa": "ゆっくりした"
+        },
+        {
+          "word": "walk",
+          "pos": "名詞",
+          "meaningJa": "散歩"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "take a slow walk",
+        "ja": "ゆっくり散歩する"
+      },
+      "explanationJa": "「take a walk」で「散歩する」。walkの前にslowなどの形容詞を置くと、どんな散歩かを表せます。"
+    },
+    {
+      "id": "sent-passeggiata-2",
+      "english": "This tradition is called la passeggiata, and it is about much more than exercise.",
+      "japanese": "この習慣は「ラ・パッセジャータ」と呼ばれ、単なる運動とはまったく違う意味を持っています。",
+      "additionalInfoEn": "The word comes from an Italian verb meaning 'to walk slowly'.",
+      "additionalInfoJa": "「ゆっくり歩く」という意味のイタリア語の動詞に由来します。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "tradition",
+          "pos": "名詞",
+          "meaningJa": "伝統、習慣"
+        },
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "呼ばれる"
+        },
+        {
+          "word": "exercise",
+          "pos": "名詞",
+          "meaningJa": "運動"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "much more than exercise",
+        "ja": "ただの運動以上のもの"
+      },
+      "explanationJa": "「is called 〜」で「〜と呼ばれている」。be about much more than Aは「Aだけではなく、もっと多くのことに関わる」という意味です。"
+    },
+    {
+      "id": "sent-passeggiata-3",
+      "english": "People dress nicely, greet their neighbors, and stop to talk with friends.",
+      "japanese": "人々はきちんとした服装をして、近所の人にあいさつし、立ち止まって友人と話します。",
+      "additionalInfoEn": "In some towns, the evening walk happens at the same time every day.",
+      "additionalInfoJa": "町によっては、毎日同じ時間にこの夕方の散歩が行われます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "dress",
+          "pos": "動詞",
+          "meaningJa": "服を着る"
+        },
+        {
+          "word": "greet",
+          "pos": "動詞",
+          "meaningJa": "あいさつする"
+        },
+        {
+          "word": "neighbors",
+          "pos": "名詞",
+          "meaningJa": "近所の人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stop to talk",
+        "ja": "立ち止まって話す"
+      },
+      "explanationJa": "「stop to do」で「〜するために立ち止まる」。stop doing（するのをやめる）とは意味が違うので注意しましょう。"
+    },
+    {
+      "id": "sent-passeggiata-4",
+      "english": "Shops stay open late, and the streets fill with families and couples.",
+      "japanese": "お店は遅くまで開いていて、通りは家族連れやカップルでいっぱいになります。",
+      "additionalInfoEn": "Many people also stop for a gelato or a small coffee.",
+      "additionalInfoJa": "ジェラートや小さなコーヒーを楽しむ人も多いです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "Shops",
+          "pos": "名詞",
+          "meaningJa": "お店"
+        },
+        {
+          "word": "stay",
+          "pos": "動詞",
+          "meaningJa": "〜のままでいる"
+        },
+        {
+          "word": "streets",
+          "pos": "名詞",
+          "meaningJa": "通り"
+        },
+        {
+          "word": "couples",
+          "pos": "名詞",
+          "meaningJa": "カップル"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "fill with",
+        "ja": "〜でいっぱいになる"
+      },
+      "explanationJa": "「fill with A」で「Aでいっぱいになる」。主語には通りや部屋など、場所を表す言葉がよく来ます。"
+    },
+    {
+      "id": "sent-passeggiata-5",
+      "english": "The walk is short, but the goal is to see and be seen.",
+      "japanese": "散歩そのものは短いですが、目的は「見ること」と「見られること」にあります。",
+      "additionalInfoEn": "On warm summer nights, the passeggiata can last for hours.",
+      "additionalInfoJa": "暖かい夏の夜には、何時間も続くこともあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "short",
+          "pos": "形容詞",
+          "meaningJa": "短い"
+        },
+        {
+          "word": "goal",
+          "pos": "名詞",
+          "meaningJa": "目的"
+        },
+        {
+          "word": "see",
+          "pos": "動詞",
+          "meaningJa": "見る"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "see and be seen",
+        "ja": "見ること、そして見られること"
+      },
+      "explanationJa": "「be seen」は受身形で「人に見られる」。see and be seenで「見るため、そして人に見られるため」という意味になります。"
+    }
+  ]
+}
