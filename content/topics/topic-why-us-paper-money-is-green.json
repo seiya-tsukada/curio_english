@@ -1,0 +1,187 @@
+{
+  "id": "topic-why-us-paper-money-is-green",
+  "categoryId": "business-economy",
+  "titleEn": "Why U.S. Paper Money Is Green",
+  "titleJa": "アメリカの紙幣が緑色なのはなぜ？",
+  "subtitleJa": "南北戦争の時代に生まれた「グリーンバックス」の物語。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-28",
+  "sentences": [
+    {
+      "id": "sent-why-us-paper-money-is-green-1",
+      "english": "In the United States, most paper money has been green since the 1860s.",
+      "japanese": "アメリカでは、ほとんどの紙幣が1860年代から緑色をしています。",
+      "additionalInfoEn": "During the Civil War, the Union government issued paper notes to help pay for the fighting.",
+      "additionalInfoJa": "南北戦争中、北部の連邦政府は戦費を賄うために紙幣を発行しました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "money",
+          "pos": "名詞",
+          "meaningJa": "お金、紙幣"
+        },
+        {
+          "word": "green",
+          "pos": "形容詞",
+          "meaningJa": "緑色の"
+        },
+        {
+          "word": "since",
+          "pos": "前置詞",
+          "meaningJa": "〜以来"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "since the 1860s",
+        "ja": "1860年代から"
+      },
+      "explanationJa": "「since + 年や時代」は「〜以来ずっと」という意味で、現在完了形（has been）とよく一緒に使われます。"
+    },
+    {
+      "id": "sent-why-us-paper-money-is-green-2",
+      "english": "These notes earned the nickname 'greenbacks' during the American Civil War.",
+      "japanese": "これらの紙幣は南北戦争中に「グリーンバックス」という愛称を得ました。",
+      "additionalInfoEn": "The nickname combined the words 'green' and 'back' because of the green printing on their reverses.",
+      "additionalInfoJa": "この愛称は、裏面に緑色で印刷されていたことから「green（緑）」と「back（裏）」を組み合わせたものです。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "notes",
+          "pos": "名詞",
+          "meaningJa": "紙幣"
+        },
+        {
+          "word": "earned",
+          "pos": "動詞",
+          "meaningJa": "得た"
+        },
+        {
+          "word": "nickname",
+          "pos": "名詞",
+          "meaningJa": "あだ名、愛称"
+        },
+        {
+          "word": "during",
+          "pos": "前置詞",
+          "meaningJa": "〜の間に"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "earned the nickname",
+        "ja": "〜という愛称を得た"
+      },
+      "explanationJa": "「earn」は「努力して得る」という意味ですが、「earn the nickname ...」で「〜というあだ名を得る」という自然な表現になります。"
+    },
+    {
+      "id": "sent-why-us-paper-money-is-green-3",
+      "english": "The green ink was one of several features meant to make counterfeiting harder.",
+      "japanese": "緑色のインクは、偽造をより難しくするための工夫の一つでした。",
+      "additionalInfoEn": "The notes also used fine engravings, which were hard for counterfeiters to copy accurately.",
+      "additionalInfoJa": "紙幣には細かな彫刻も使われ、偽造者が正確に写すのは困難でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "ink",
+          "pos": "名詞",
+          "meaningJa": "インク"
+        },
+        {
+          "word": "features",
+          "pos": "名詞",
+          "meaningJa": "特徴、工夫"
+        },
+        {
+          "word": "counterfeiting",
+          "pos": "名詞",
+          "meaningJa": "偽造"
+        },
+        {
+          "word": "harder",
+          "pos": "形容詞",
+          "meaningJa": "より難しい"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "make ... harder",
+        "ja": "〜をより難しくする"
+      },
+      "explanationJa": "「make + 名詞 + 比較級の形容詞」で「〜をより…にする」という形です。ここでは偽造をより難しくしています。"
+    },
+    {
+      "id": "sent-why-us-paper-money-is-green-4",
+      "english": "Modern U.S. bills still use green ink, but they now have several extra safeguards.",
+      "japanese": "現代のアメリカの紙幣は今も緑色のインクを使っていますが、今ではいくつもの追加の安全対策があります。",
+      "additionalInfoEn": "The redesigned hundred-dollar bill includes a blue security ribbon and a bell that changes color.",
+      "additionalInfoJa": "刷新された100ドル紙幣には、青いセキュリティリボンと、色が変わる鐘の絵があります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "bills",
+          "pos": "名詞",
+          "meaningJa": "紙幣"
+        },
+        {
+          "word": "still",
+          "pos": "副詞",
+          "meaningJa": "今でも"
+        },
+        {
+          "word": "extra",
+          "pos": "形容詞",
+          "meaningJa": "追加の"
+        },
+        {
+          "word": "safeguards",
+          "pos": "名詞",
+          "meaningJa": "安全対策"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "extra safeguards",
+        "ja": "追加の安全対策"
+      },
+      "explanationJa": "「safeguard」は「安全を守る仕組み・安全対策」という意味の名詞です。extraを付けると「追加の安全対策」になります。"
+    },
+    {
+      "id": "sent-why-us-paper-money-is-green-5",
+      "english": "Yet the familiar green color remains a powerful symbol of American money worldwide.",
+      "japanese": "それでも、おなじみの緑色は世界中でアメリカの紙幣を表す強い象徴であり続けています。",
+      "additionalInfoEn": "The U.S. dollar has long played a major role in global trade and finance.",
+      "additionalInfoJa": "アメリカドルは長い間、世界の貿易と金融で大きな役割を果たしてきました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "familiar",
+          "pos": "形容詞",
+          "meaningJa": "おなじみの、よく知られた"
+        },
+        {
+          "word": "remains",
+          "pos": "動詞",
+          "meaningJa": "〜のままでいる"
+        },
+        {
+          "word": "powerful",
+          "pos": "形容詞",
+          "meaningJa": "強い、力のある"
+        },
+        {
+          "word": "symbol",
+          "pos": "名詞",
+          "meaningJa": "象徴"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "remains a powerful symbol of",
+        "ja": "〜の強い象徴であり続ける"
+      },
+      "explanationJa": "「remain + 名詞／形容詞」で「〜のままでいる、〜であり続ける」という意味になります。symbol of 〜で「〜の象徴」です。"
+    }
+  ]
+}
