@@ -1,0 +1,182 @@
+{
+  "id": "topic-velcro-walk-with-dog",
+  "categoryId": "history",
+  "titleEn": "A Walk With a Dog Gave Us Velcro",
+  "titleJa": "ヴェルクロは犬の散歩から生まれた",
+  "subtitleJa": "服にくっついた小さな種から、便利な道具が生まれた話。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-28",
+  "sentences": [
+    {
+      "id": "sent-velcro-walk-with-dog-1",
+      "english": "In 1941, a Swiss engineer went for a walk with his dog.",
+      "japanese": "1941年、スイスの技師が犬と一緒に散歩に出かけました。",
+      "additionalInfoEn": "The plant seeds that stuck to him came from burdock, a very common plant.",
+      "additionalInfoJa": "彼にくっついた種は、どこにでもあるゴボウの仲間の植物のものでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "engineer",
+          "pos": "名詞",
+          "meaningJa": "技師、技術者"
+        },
+        {
+          "word": "walk",
+          "pos": "名詞",
+          "meaningJa": "散歩"
+        },
+        {
+          "word": "dog",
+          "pos": "名詞",
+          "meaningJa": "犬"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "went for a walk",
+        "ja": "散歩に出かけた"
+      },
+      "explanationJa": "「go for a walk」で「散歩に行く」。for の後ろには「a walk」のように名詞が来ます。"
+    },
+    {
+      "id": "sent-velcro-walk-with-dog-2",
+      "english": "Small seeds from plants stuck to his clothes and his dog's fur.",
+      "japanese": "植物の小さな種が、彼の服と犬の毛にぴたりとくっつきました。",
+      "additionalInfoEn": "They were very hard to pull off, and this made him curious.",
+      "additionalInfoJa": "なかなか取れないその種を見て、彼は不思議に思いました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "seeds",
+          "pos": "名詞",
+          "meaningJa": "種（複数形）"
+        },
+        {
+          "word": "stuck",
+          "pos": "動詞",
+          "meaningJa": "くっついた（stickの過去形）"
+        },
+        {
+          "word": "clothes",
+          "pos": "名詞",
+          "meaningJa": "服、衣服"
+        },
+        {
+          "word": "fur",
+          "pos": "名詞",
+          "meaningJa": "（動物の）毛"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "stuck to",
+        "ja": "〜にくっついた"
+      },
+      "explanationJa": "「stick to 〜」で「〜にくっつく」。過去形は「stuck」になります。"
+    },
+    {
+      "id": "sent-velcro-walk-with-dog-3",
+      "english": "He put one under a microscope and saw hundreds of tiny hooks.",
+      "japanese": "彼はそのひとつを顕微鏡でのぞき、何百もの小さな「かぎ」を見つけました。",
+      "additionalInfoEn": "Those hooks caught on soft loops in cloth and in animal fur.",
+      "additionalInfoJa": "その小さなかぎが、布や動物の毛の柔らかい輪っかに引っかかっていたのです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "microscope",
+          "pos": "名詞",
+          "meaningJa": "顕微鏡"
+        },
+        {
+          "word": "hundreds",
+          "pos": "名詞",
+          "meaningJa": "何百もの"
+        },
+        {
+          "word": "tiny",
+          "pos": "形容詞",
+          "meaningJa": "とても小さな"
+        },
+        {
+          "word": "hooks",
+          "pos": "名詞",
+          "meaningJa": "かぎ、フック"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "under a microscope",
+        "ja": "顕微鏡でのぞいて"
+      },
+      "explanationJa": "「put A under B」で「AをBの下に置く」。ここでは「顕微鏡の下に置く」という意味です。"
+    },
+    {
+      "id": "sent-velcro-walk-with-dog-4",
+      "english": "He worked for almost eight years to make cloth with hooks and loops.",
+      "japanese": "彼は、かぎと輪をもつ布を作るために、ほぼ8年もの時間をかけました。",
+      "additionalInfoEn": "Making the tiny hooks the same size with machines was the hardest part.",
+      "additionalInfoJa": "小さなかぎを機械で同じ大きさにそろえるのが、いちばん大変な作業でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "worked",
+          "pos": "動詞",
+          "meaningJa": "働いた、取り組んだ"
+        },
+        {
+          "word": "almost",
+          "pos": "副詞",
+          "meaningJa": "ほぼ、ほとんど"
+        },
+        {
+          "word": "cloth",
+          "pos": "名詞",
+          "meaningJa": "布"
+        },
+        {
+          "word": "loops",
+          "pos": "名詞",
+          "meaningJa": "輪、輪っか"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for almost eight years",
+        "ja": "ほぼ8年の間"
+      },
+      "explanationJa": "「for 〜」は期間を表します。「almost」は「もう少しで〜」という意味の副詞です。"
+    },
+    {
+      "id": "sent-velcro-walk-with-dog-5",
+      "english": "He called his new invention Velcro, using French words for \"velvet\" and \"hook\".",
+      "japanese": "彼はフランス語の「ビロード」と「かぎ」を使って、その新しい発明をヴェルクロと名づけました。",
+      "additionalInfoEn": "In the 1960s, NASA used Velcro inside spacecraft, and it became famous.",
+      "additionalInfoJa": "1960年代にNASAが宇宙船の中で使ったことで、一気に有名になりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "called",
+          "pos": "動詞",
+          "meaningJa": "呼んだ、名づけた"
+        },
+        {
+          "word": "invention",
+          "pos": "名詞",
+          "meaningJa": "発明（品）"
+        },
+        {
+          "word": "words",
+          "pos": "名詞",
+          "meaningJa": "言葉、単語"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "using French words for",
+        "ja": "〜というフランス語を使って"
+      },
+      "explanationJa": "「call A B」で「AをBと呼ぶ」。call の後ろに、名づけた名前をそのまま続けます。"
+    }
+  ]
+}
