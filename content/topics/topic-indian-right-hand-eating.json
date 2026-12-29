@@ -1,0 +1,192 @@
+{
+  "id": "topic-indian-right-hand-eating",
+  "categoryId": "world-culture",
+  "titleEn": "Why Many Indians Eat With Their Right Hand",
+  "titleJa": "インドで右手で食べる習慣の理由",
+  "subtitleJa": "手で食べることに込められた、清潔とマナーの知恵。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-29",
+  "sentences": [
+    {
+      "id": "sent-indian-right-hand-eating-1",
+      "english": "In India, many people eat their meals with their fingers instead of forks.",
+      "japanese": "インドでは、多くの人がフォークではなく指で食事をします。",
+      "additionalInfoEn": "Spoons are used for soup and for serving food, but many dishes are eaten by hand.",
+      "additionalInfoJa": "スプーンはスープや取り分けに使いますが、多くの料理は手で食べます。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 16,
+      "vocabulary": [
+        {
+          "word": "India",
+          "pos": "名詞",
+          "meaningJa": "インド"
+        },
+        {
+          "word": "meals",
+          "pos": "名詞",
+          "meaningJa": "食事"
+        },
+        {
+          "word": "fingers",
+          "pos": "名詞",
+          "meaningJa": "指"
+        },
+        {
+          "word": "forks",
+          "pos": "名詞",
+          "meaningJa": "フォーク"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "instead of",
+        "ja": "〜の代わりに"
+      },
+      "explanationJa": "「instead of A」で「Aではなく」。道具や方法を比べるときに使える形です。"
+    },
+    {
+      "id": "sent-indian-right-hand-eating-2",
+      "english": "People almost always use only their right hand to pick up food.",
+      "japanese": "食べ物を取るときは、ほとんど必ず右手だけを使います。",
+      "additionalInfoEn": "The left hand is thought of as unclean, because it is used for washing the body.",
+      "additionalInfoJa": "左手は体を洗うための手なので、汚れた手と考えられています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "almost",
+          "pos": "副詞",
+          "meaningJa": "ほとんど"
+        },
+        {
+          "word": "right",
+          "pos": "形容詞",
+          "meaningJa": "右の"
+        },
+        {
+          "word": "hand",
+          "pos": "名詞",
+          "meaningJa": "手"
+        },
+        {
+          "word": "pick",
+          "pos": "動詞",
+          "meaningJa": "取る"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "pick up food",
+        "ja": "食べ物を取る"
+      },
+      "explanationJa": "「almost always」で「ほとんどいつも」。頻度を少しやわらげる言い方です。"
+    },
+    {
+      "id": "sent-indian-right-hand-eating-3",
+      "english": "Because of this, everyone washes their hands carefully before they start eating.",
+      "japanese": "そのため、食べ始める前にみんなが丁寧に手を洗います。",
+      "additionalInfoEn": "In some Indian restaurants, a small bowl of warm water is brought at the end of the meal.",
+      "additionalInfoJa": "インドのレストランでは、食事の終わりに温かい水の入った小さな器が出てくることがあります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "everyone",
+          "pos": "代名詞",
+          "meaningJa": "みんな"
+        },
+        {
+          "word": "washes",
+          "pos": "動詞",
+          "meaningJa": "洗う"
+        },
+        {
+          "word": "carefully",
+          "pos": "副詞",
+          "meaningJa": "丁寧に"
+        },
+        {
+          "word": "hands",
+          "pos": "名詞",
+          "meaningJa": "手"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "before they start eating",
+        "ja": "食べ始める前に"
+      },
+      "explanationJa": "「before + 主語 + 動詞」で「〜する前に」。文をそのまま後ろに置けるのがポイントです。"
+    },
+    {
+      "id": "sent-indian-right-hand-eating-4",
+      "english": "Eating with your fingers also tells you how hot the food is.",
+      "japanese": "指で食べると、料理がどれくらい熱いかもわかります。",
+      "additionalInfoEn": "You mix rice and curry together with your fingers, so every bite has both.",
+      "additionalInfoJa": "ご飯とカレーを指で混ぜるので、どのひと口にも両方が入ります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "fingers",
+          "pos": "名詞",
+          "meaningJa": "指"
+        },
+        {
+          "word": "also",
+          "pos": "副詞",
+          "meaningJa": "〜もまた"
+        },
+        {
+          "word": "tells",
+          "pos": "動詞",
+          "meaningJa": "教える、わからせる"
+        },
+        {
+          "word": "hot",
+          "pos": "形容詞",
+          "meaningJa": "熱い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "how hot the food is",
+        "ja": "料理がどれくらい熱いか"
+      },
+      "explanationJa": "「how + 形容詞 + 主語 + 動詞」で「どれくらい〜か」。温度や大きさを表すときに使います。"
+    },
+    {
+      "id": "sent-indian-right-hand-eating-5",
+      "english": "In South India, a big meal is often served on a fresh banana leaf.",
+      "japanese": "南インドでは、大きな食事が新しいバナナの葉の上に盛られることがよくあります。",
+      "additionalInfoEn": "The leaf is used only once, but it breaks down naturally in a few days.",
+      "additionalInfoJa": "葉は一度きりしか使われませんが、数日で自然に土に還ります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "meal",
+          "pos": "名詞",
+          "meaningJa": "食事"
+        },
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "served",
+          "pos": "動詞",
+          "meaningJa": "出される、盛られる"
+        },
+        {
+          "word": "fresh",
+          "pos": "形容詞",
+          "meaningJa": "新しい、新鮮な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "is often served on",
+        "ja": "よく〜の上に盛られる"
+      },
+      "explanationJa": "「be served on 〜」で「〜の上に出される」。料理の盛り付けを説明する受け身の形です。"
+    }
+  ]
+}
