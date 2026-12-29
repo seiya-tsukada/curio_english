@@ -1,0 +1,192 @@
+{
+  "id": "topic-business-economy",
+  "categoryId": "business-economy",
+  "titleEn": "The Cash Register That Couldn't Be Fooled",
+  "titleJa": "現金レジは「不正直な店員」への対策から生まれた",
+  "subtitleJa": "蒸気船の回転計にヒントを得た、売上を記録する機械の物語。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-29",
+  "sentences": [
+    {
+      "id": "sent-business-economy-1",
+      "english": "In 1879, a saloon owner in Ohio was losing money to dishonest clerks.",
+      "japanese": "1879年、オハイオ州のある酒場の店主は、不正直な店員によってお金を失っていました。",
+      "additionalInfoEn": "James Ritty ran a saloon in Dayton, Ohio, where cash was easy for employees to pocket.",
+      "additionalInfoJa": "ジェームズ・リティはオハイオ州デイトンで酒場を営み、従業員が現金を簡単に懐に入れられる状況でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "saloon",
+          "pos": "名詞",
+          "meaningJa": "酒場"
+        },
+        {
+          "word": "owner",
+          "pos": "名詞",
+          "meaningJa": "店主"
+        },
+        {
+          "word": "dishonest",
+          "pos": "形容詞",
+          "meaningJa": "不正直な"
+        },
+        {
+          "word": "clerks",
+          "pos": "名詞",
+          "meaningJa": "店員たち"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was losing money to",
+        "ja": "〜のせいでお金を失っていた"
+      },
+      "explanationJa": "過去進行形の「was losing」は、その時点で繰り返し続いていた損失を表します。「lose money to 〜」で「〜のせいでお金を失う」です。"
+    },
+    {
+      "id": "sent-business-economy-2",
+      "english": "On a steamship trip, he noticed a device that counted the propeller's turns.",
+      "japanese": "蒸気船で旅をしたとき、彼はプロペラの回転数を数える装置に気づきました。",
+      "additionalInfoEn": "The machine on the ship was used to measure the distance the vessel traveled.",
+      "additionalInfoJa": "船にあったその装置は、船が進んだ距離を測るために使われていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "steamship",
+          "pos": "名詞",
+          "meaningJa": "蒸気船"
+        },
+        {
+          "word": "noticed",
+          "pos": "動詞",
+          "meaningJa": "気づいた"
+        },
+        {
+          "word": "device",
+          "pos": "名詞",
+          "meaningJa": "装置"
+        },
+        {
+          "word": "counted",
+          "pos": "動詞",
+          "meaningJa": "数えた"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "noticed a device that",
+        "ja": "〜という装置に気づいた"
+      },
+      "explanationJa": "関係代名詞の「that」が「a device」を説明し、その装置が何をするものかを後ろから伝えています。"
+    },
+    {
+      "id": "sent-business-economy-3",
+      "english": "That simple counter inspired him to build a machine that recorded every sale.",
+      "japanese": "その単純な計数器にヒントを得て、彼はすべての売上を記録する機械を作りました。",
+      "additionalInfoEn": "His design is often called the first practical mechanical cash register.",
+      "additionalInfoJa": "彼の設計は、実用的な機械式キャッシュレジスターの最初期のものとしてよく知られています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "simple",
+          "pos": "形容詞",
+          "meaningJa": "単純な"
+        },
+        {
+          "word": "counter",
+          "pos": "名詞",
+          "meaningJa": "計数器"
+        },
+        {
+          "word": "inspired",
+          "pos": "動詞",
+          "meaningJa": "ひらめきを与えた"
+        },
+        {
+          "word": "recorded",
+          "pos": "動詞",
+          "meaningJa": "記録した"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "inspired him to build",
+        "ja": "彼に〜を作るきっかけを与えた"
+      },
+      "explanationJa": "「inspire + 人 + to do」は「人に〜する気持ちを起こさせる、きっかけを与える」という便利な形です。"
+    },
+    {
+      "id": "sent-business-economy-4",
+      "english": "He named his invention the \"Incorruptible Cashier\" because it made every transaction harder to hide.",
+      "japanese": "彼は、すべての取引を隠しにくくするこの発明を「Incorruptible Cashier（不正をしない会計係）」と名付けました。",
+      "additionalInfoEn": "The machine's records gave owners proof of sales without relying on a clerk's honesty.",
+      "additionalInfoJa": "機械が残す記録によって、店主は店員の正直さに頼らず売上を確認できました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "named",
+          "pos": "動詞",
+          "meaningJa": "名付けた"
+        },
+        {
+          "word": "invention",
+          "pos": "名詞",
+          "meaningJa": "発明"
+        },
+        {
+          "word": "transaction",
+          "pos": "名詞",
+          "meaningJa": "取引"
+        },
+        {
+          "word": "hide",
+          "pos": "動詞",
+          "meaningJa": "隠す"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "made every transaction harder to hide",
+        "ja": "すべての取引を隠しにくくした"
+      },
+      "explanationJa": "「make + 目的語 + 形容詞」で「〜を…にする」という意味です。「harder to hide」は「隠すのがより難しい」となります。"
+    },
+    {
+      "id": "sent-business-economy-5",
+      "english": "A businessman named John Patterson later bought the rights and built NCR into a global company.",
+      "japanese": "実業家ジョン・パターソンは後にその権利を買い取り、NCRを世界的な企業へと育てました。",
+      "additionalInfoEn": "NCR, short for National Cash Register, helped make cash registers common in shops around the world.",
+      "additionalInfoJa": "NCRは「National Cash Register」の略で、キャッシュレジスターを世界中の店に広める役割を果たしました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 21,
+      "vocabulary": [
+        {
+          "word": "businessman",
+          "pos": "名詞",
+          "meaningJa": "実業家"
+        },
+        {
+          "word": "bought",
+          "pos": "動詞",
+          "meaningJa": "買った"
+        },
+        {
+          "word": "rights",
+          "pos": "名詞",
+          "meaningJa": "権利"
+        },
+        {
+          "word": "global",
+          "pos": "形容詞",
+          "meaningJa": "世界的な"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "built NCR into a global company",
+        "ja": "NCRを世界的な企業に育てた"
+      },
+      "explanationJa": "「build A into B」は「AをBへと育て上げる」という意味で、会社やサービスについてよく使われる表現です。"
+    }
+  ]
+}
