@@ -1,0 +1,172 @@
+{
+  "id": "topic-spanish-two-family-names",
+  "categoryId": "world-culture",
+  "titleEn": "Why Spanish Names Have Two Family Names",
+  "titleJa": "スペイン人の姓が2つある理由",
+  "subtitleJa": "父と母から1つずつ受け継ぐ、スペインの名前の習慣。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-30",
+  "sentences": [
+    {
+      "id": "sent-spanish-two-family-names-1",
+      "english": "In Spain, most people have two family names instead of just one.",
+      "japanese": "スペインでは、ほとんどの人が1つではなく2つの姓を持っています。",
+      "additionalInfoEn": "People in Spain normally keep their family names after marriage.",
+      "additionalInfoJa": "スペインでは、結婚しても自分の姓を変えないのが一般的です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Spain",
+          "pos": "名詞",
+          "meaningJa": "スペイン"
+        },
+        {
+          "word": "people",
+          "pos": "名詞",
+          "meaningJa": "人々"
+        },
+        {
+          "word": "instead",
+          "pos": "副詞",
+          "meaningJa": "代わりに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "instead of just one",
+        "ja": "ただ1つではなく"
+      },
+      "explanationJa": "「instead of 〜」で「〜の代わりに、〜ではなく」。数字や名詞の前に置いて、選択や比較を表します。"
+    },
+    {
+      "id": "sent-spanish-two-family-names-2",
+      "english": "Traditionally, the first family name comes from the father and the second from the mother.",
+      "japanese": "伝統的には、最初の姓は父親から、2つ目は母親から来ています。",
+      "additionalInfoEn": "In official documents, both family names are usually written in full.",
+      "additionalInfoJa": "公文書には、たいてい2つの姓が省略せずに書かれます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "Traditionally",
+          "pos": "副詞",
+          "meaningJa": "伝統的に"
+        },
+        {
+          "word": "comes",
+          "pos": "動詞",
+          "meaningJa": "来る、由来する"
+        },
+        {
+          "word": "mother",
+          "pos": "名詞",
+          "meaningJa": "母親"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "comes from",
+        "ja": "〜から来る、〜に由来する"
+      },
+      "explanationJa": "「come from 〜」で「〜に由来する、〜から来る」。名前や言葉の由来を説明するときの基本表現です。"
+    },
+    {
+      "id": "sent-spanish-two-family-names-3",
+      "english": "A child receives the first family name of each parent.",
+      "japanese": "子どもは、両親それぞれの最初の姓を受け継ぎます。",
+      "additionalInfoEn": "In many Spanish-speaking countries, children follow a similar rule.",
+      "additionalInfoJa": "スペイン語圏の多くの国でも、子どもは似たルールで姓を受け継ぎます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "child",
+          "pos": "名詞",
+          "meaningJa": "子ども"
+        },
+        {
+          "word": "receives",
+          "pos": "動詞",
+          "meaningJa": "受け取る、受け継ぐ"
+        },
+        {
+          "word": "parent",
+          "pos": "名詞",
+          "meaningJa": "親"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "of each parent",
+        "ja": "両親それぞれの"
+      },
+      "explanationJa": "「each + 単数名詞」で「それぞれの〜」。ここでは「of each parent」で「両親それぞれの」という意味になります。"
+    },
+    {
+      "id": "sent-spanish-two-family-names-4",
+      "english": "As a result, the second family name of each parent is usually not passed down.",
+      "japanese": "その結果、両親それぞれの2つ目の姓は、通常子どもには受け継がれません。",
+      "additionalInfoEn": "Spanish parents can choose which family name comes first for their child.",
+      "additionalInfoJa": "スペインでは、両親が子どもの姓の順番を選ぶことができます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "result",
+          "pos": "名詞",
+          "meaningJa": "結果"
+        },
+        {
+          "word": "usually",
+          "pos": "副詞",
+          "meaningJa": "通常は"
+        },
+        {
+          "word": "passed",
+          "pos": "動詞",
+          "meaningJa": "受け継がれた、渡された"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "As a result",
+        "ja": "その結果"
+      },
+      "explanationJa": "「As a result」で「その結果」。前の文の結果や影響を説明するとき、文頭に置く便利な表現です。"
+    },
+    {
+      "id": "sent-spanish-two-family-names-5",
+      "english": "In everyday life, however, people usually introduce themselves using only their first family name.",
+      "japanese": "ただし日常生活では、最初の姓だけを使って自己紹介するのが普通です。",
+      "additionalInfoEn": "Full names with both family names appear on passports and other official documents.",
+      "additionalInfoJa": "パスポートなどの公文書には、2つの姓を含む正式な名前が載ります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "everyday",
+          "pos": "形容詞",
+          "meaningJa": "日常の"
+        },
+        {
+          "word": "however",
+          "pos": "副詞",
+          "meaningJa": "しかしながら"
+        },
+        {
+          "word": "introduce",
+          "pos": "動詞",
+          "meaningJa": "紹介する"
+        },
+        {
+          "word": "only",
+          "pos": "副詞",
+          "meaningJa": "ただ〜だけ"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "introduce themselves",
+        "ja": "自己紹介する"
+      },
+      "explanationJa": "「introduce oneself」で「自己紹介する」。主語に合わせて myself, yourself, themselves などに変わります。"
+    }
+  ]
+}
