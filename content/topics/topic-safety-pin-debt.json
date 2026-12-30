@@ -1,0 +1,177 @@
+{
+  "id": "topic-safety-pin-debt",
+  "categoryId": "history",
+  "titleEn": "The Safety Pin Was Invented to Pay a Debt",
+  "titleJa": "安全ピンは借金を返すために生まれた",
+  "subtitleJa": "たった15ドルの借金から生まれた、小さな発明の話。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-30",
+  "sentences": [
+    {
+      "id": "sent-safety-pin-debt-1",
+      "english": "The safety pin was invented by an American named Walter Hunt in 1849.",
+      "japanese": "安全ピンは1849年、ウォルター・ハントというアメリカ人によって発明されました。",
+      "additionalInfoEn": "He was a mechanic and inventor who lived in New York City.",
+      "additionalInfoJa": "彼はニューヨークに住む機械工で、発明家でもありました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "invented",
+          "pos": "動詞",
+          "meaningJa": "発明された"
+        },
+        {
+          "word": "American",
+          "pos": "名詞",
+          "meaningJa": "アメリカ人"
+        },
+        {
+          "word": "safety pin",
+          "pos": "名詞",
+          "meaningJa": "安全ピン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was invented by",
+        "ja": "〜によって発明された"
+      },
+      "explanationJa": "「was invented by 〜」は受け身の形で「〜によって発明された」。歴史の説明でよく使う型です。"
+    },
+    {
+      "id": "sent-safety-pin-debt-2",
+      "english": "He owed a friend fifteen dollars and needed to pay it back quickly.",
+      "japanese": "彼は友人に15ドルを借りていて、それをすぐに返さなければなりませんでした。",
+      "additionalInfoEn": "Back then, fifteen dollars was a large amount of money for a working man.",
+      "additionalInfoJa": "当時、15ドルは働く人にとって大金でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "owed",
+          "pos": "動詞",
+          "meaningJa": "借りていた"
+        },
+        {
+          "word": "friend",
+          "pos": "名詞",
+          "meaningJa": "友人"
+        },
+        {
+          "word": "quickly",
+          "pos": "副詞",
+          "meaningJa": "すぐに"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "pay it back",
+        "ja": "返済する"
+      },
+      "explanationJa": "「owe + 人 + 金額」で「人に金額を借りている」。過去形は「owed」になります。"
+    },
+    {
+      "id": "sent-safety-pin-debt-3",
+      "english": "So he bent a piece of wire into a pin with a spring and a clasp.",
+      "japanese": "そこで彼は針金を曲げ、ばねと留め金のあるピンを作りました。",
+      "additionalInfoEn": "He finished this first safety pin in about three hours.",
+      "additionalInfoJa": "彼はこの最初の安全ピンを約3時間で作り上げました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "bent",
+          "pos": "動詞",
+          "meaningJa": "曲げた（bendの過去形）"
+        },
+        {
+          "word": "wire",
+          "pos": "名詞",
+          "meaningJa": "針金"
+        },
+        {
+          "word": "spring",
+          "pos": "名詞",
+          "meaningJa": "ばね"
+        },
+        {
+          "word": "clasp",
+          "pos": "名詞",
+          "meaningJa": "留め金"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a piece of",
+        "ja": "1本の〜"
+      },
+      "explanationJa": "「a piece of 〜」は「1本の〜、1つの〜」。数えにくいものの単位を表す言い方です。"
+    },
+    {
+      "id": "sent-safety-pin-debt-4",
+      "english": "He sold the rights to his design for four hundred dollars.",
+      "japanese": "彼はその設計の権利を400ドルで売りました。",
+      "additionalInfoEn": "That was more than twenty times the fifteen dollars he owed.",
+      "additionalInfoJa": "それは借りていた15ドルの20倍以上のお金でした。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "sold",
+          "pos": "動詞",
+          "meaningJa": "売った"
+        },
+        {
+          "word": "rights",
+          "pos": "名詞",
+          "meaningJa": "権利"
+        },
+        {
+          "word": "design",
+          "pos": "名詞",
+          "meaningJa": "設計、デザイン"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the rights to",
+        "ja": "〜の権利"
+      },
+      "explanationJa": "「the rights to 〜」で「〜の権利」。right はここでは「権利」という意味です。"
+    },
+    {
+      "id": "sent-safety-pin-debt-5",
+      "english": "Even today, people still use this simple design for diapers, badges, and torn clothes.",
+      "japanese": "今でも人々はこのシンプルな形を、おむつやバッジ、破れた服のために使っています。",
+      "additionalInfoEn": "In the 1970s, British punk bands wore safety pins as jewelry.",
+      "additionalInfoJa": "1970年代には、イギリスのパンクバンドが安全ピンを飾りとして身につけました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "simple",
+          "pos": "形容詞",
+          "meaningJa": "シンプルな"
+        },
+        {
+          "word": "diapers",
+          "pos": "名詞",
+          "meaningJa": "おむつ"
+        },
+        {
+          "word": "torn",
+          "pos": "形容詞",
+          "meaningJa": "破れた"
+        },
+        {
+          "word": "clothes",
+          "pos": "名詞",
+          "meaningJa": "服"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Even today",
+        "ja": "今でも"
+      },
+      "explanationJa": "「Even today」は「今でも」。昔の話を今の状況につなげる便利な表現です。"
+    }
+  ]
+}
