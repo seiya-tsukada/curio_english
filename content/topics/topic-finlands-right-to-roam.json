@@ -1,0 +1,187 @@
+{
+  "id": "topic-finlands-right-to-roam",
+  "categoryId": "world-culture",
+  "titleEn": "The Right to Roam in Finland",
+  "titleJa": "フィンランドで誰でも森を自由に歩ける権利",
+  "subtitleJa": "土地は持ち主のものでも、森はみんなのもの。北の国のやさしいルール。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-31",
+  "sentences": [
+    {
+      "id": "sent-finlands-right-to-roam-1",
+      "english": "In Finland, anyone can walk freely in the forest, even on private land.",
+      "japanese": "フィンランドでは、個人の土地であっても、誰でも森の中を自由に歩くことができます。",
+      "additionalInfoEn": "In Finnish, this right is called \"jokamiehenoikeus,\" which means \"everyman's right.\"",
+      "additionalInfoJa": "フィンランド語では「ヨカミエヘノイケウス」と呼ばれ、「誰もが持つ権利」という意味です。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "anyone",
+          "pos": "代名詞",
+          "meaningJa": "誰でも"
+        },
+        {
+          "word": "freely",
+          "pos": "副詞",
+          "meaningJa": "自由に"
+        },
+        {
+          "word": "forest",
+          "pos": "名詞",
+          "meaningJa": "森"
+        },
+        {
+          "word": "private",
+          "pos": "形容詞",
+          "meaningJa": "個人の、私有の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "even on private land",
+        "ja": "個人の土地であっても"
+      },
+      "explanationJa": "「even on 〜」で「〜でさえ、〜であっても」。意外な条件を付け加えるときに使います。"
+    },
+    {
+      "id": "sent-finlands-right-to-roam-2",
+      "english": "You may also pick wild berries and mushrooms for your own use.",
+      "japanese": "野生のベリーやキノコも、自分のために摘むことができます。",
+      "additionalInfoEn": "In autumn, many families fill their freezers with berries picked in the woods.",
+      "additionalInfoJa": "秋には、森で摘んだベリーで冷凍庫がいっぱいになる家庭も多いです。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "pick",
+          "pos": "動詞",
+          "meaningJa": "摘む"
+        },
+        {
+          "word": "wild",
+          "pos": "形容詞",
+          "meaningJa": "野生の"
+        },
+        {
+          "word": "berries",
+          "pos": "名詞",
+          "meaningJa": "ベリー、木の実"
+        },
+        {
+          "word": "own",
+          "pos": "形容詞",
+          "meaningJa": "自分自身の"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "for your own use",
+        "ja": "自分のために"
+      },
+      "explanationJa": "「may」は「〜してもよい」という許可の言い方です。ルールをやわらかく説明するときによく使われます。"
+    },
+    {
+      "id": "sent-finlands-right-to-roam-3",
+      "english": "You can even camp for one night, as long as you are careful.",
+      "japanese": "注意していれば、1泊だけキャンプもできます。",
+      "additionalInfoEn": "You should camp away from houses and take all your trash home.",
+      "additionalInfoJa": "家から離れた場所を選び、ゴミはすべて持ち帰るようにしましょう。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "even",
+          "pos": "副詞",
+          "meaningJa": "〜さえも"
+        },
+        {
+          "word": "camp",
+          "pos": "動詞",
+          "meaningJa": "キャンプする"
+        },
+        {
+          "word": "careful",
+          "pos": "形容詞",
+          "meaningJa": "注意深い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "as long as",
+        "ja": "〜する限り、〜であれば"
+      },
+      "explanationJa": "「as long as 〜」は「〜という条件を守るなら」。条件つきの許可を表す便利な形です。"
+    },
+    {
+      "id": "sent-finlands-right-to-roam-4",
+      "english": "However, this right does not allow cutting trees or lighting fires.",
+      "japanese": "ただし、この権利で木を切ったり火をおこしたりすることはできません。",
+      "additionalInfoEn": "Lighting a fire needs the landowner's permission, so most people use official campfire spots.",
+      "additionalInfoJa": "火をおこすには土地の持ち主の許可が必要なので、多くの人は決められたたき火場を使います。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "allow",
+          "pos": "動詞",
+          "meaningJa": "許す"
+        },
+        {
+          "word": "cutting",
+          "pos": "動詞",
+          "meaningJa": "切ること"
+        },
+        {
+          "word": "trees",
+          "pos": "名詞",
+          "meaningJa": "木々"
+        },
+        {
+          "word": "fires",
+          "pos": "名詞",
+          "meaningJa": "火"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "does not allow",
+        "ja": "〜を許さない"
+      },
+      "explanationJa": "「allow 〜ing」で「〜することを許す」。動詞の後ろに -ing が来る形に注目しましょう。"
+    },
+    {
+      "id": "sent-finlands-right-to-roam-5",
+      "english": "Thanks to this right, nature feels like a shared home for everyone.",
+      "japanese": "この権利のおかげで、自然はみんなで分け合う家のように感じられます。",
+      "additionalInfoEn": "About three quarters of Finland is covered by forest, more than almost any other country in Europe.",
+      "additionalInfoJa": "フィンランドの国土の約4分の3は森で、ヨーロッパでもっとも森の多い国のひとつです。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "nature",
+          "pos": "名詞",
+          "meaningJa": "自然"
+        },
+        {
+          "word": "feels",
+          "pos": "動詞",
+          "meaningJa": "感じられる"
+        },
+        {
+          "word": "shared",
+          "pos": "形容詞",
+          "meaningJa": "分け合う、共有の"
+        },
+        {
+          "word": "everyone",
+          "pos": "代名詞",
+          "meaningJa": "みんな"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Thanks to this right",
+        "ja": "この権利のおかげで"
+      },
+      "explanationJa": "「thanks to 〜」で「〜のおかげで」。理由を前向きに伝えたいときに使います。"
+    }
+  ]
+}
