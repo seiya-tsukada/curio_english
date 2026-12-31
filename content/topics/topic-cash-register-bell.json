@@ -1,0 +1,192 @@
+{
+  "id": "topic-cash-register-bell",
+  "categoryId": "business-economy",
+  "titleEn": "The Bell That Kept the Cash Honest",
+  "titleJa": "レジのベルがお店の不正を止めた",
+  "subtitleJa": "現金レジは、店員の不正を防ぐために生まれた機械でした。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-31",
+  "sentences": [
+    {
+      "id": "sent-cash-register-bell-1",
+      "english": "In the 1870s, a saloon owner in Ohio kept losing money to dishonest clerks.",
+      "japanese": "1870年代、オハイオ州のある酒場の店主は、ずるい店員たちにいつもお金を失っていました。",
+      "additionalInfoEn": "James Ritty ran a bar in Dayton, Ohio, and suspected his staff were quietly pocketing the cash.",
+      "additionalInfoJa": "ジェームズ・リッティはオハイオ州デイトンで酒場を営み、店員がこっそり売上金を懐に入れていると疑っていました。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 22,
+      "vocabulary": [
+        {
+          "word": "saloon",
+          "pos": "名詞",
+          "meaningJa": "酒場、バー"
+        },
+        {
+          "word": "owner",
+          "pos": "名詞",
+          "meaningJa": "所有者、店主"
+        },
+        {
+          "word": "dishonest",
+          "pos": "形容詞",
+          "meaningJa": "不正直な、ずるい"
+        },
+        {
+          "word": "clerks",
+          "pos": "名詞",
+          "meaningJa": "店員、事務員（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "kept losing money",
+        "ja": "お金を失い続けた"
+      },
+      "explanationJa": "「keep + 動詞の-ing」で「〜し続ける」という意味になります。過去の話なので「kept」になります。"
+    },
+    {
+      "id": "sent-cash-register-bell-2",
+      "english": "He wanted a machine that recorded every sale the moment it happened.",
+      "japanese": "彼が欲しかったのは、売上が起きたその瞬間に記録する機械でした。",
+      "additionalInfoEn": "A clear record of each sale would show exactly how much money should be in the drawer.",
+      "additionalInfoJa": "売上を1件ずつ記録できれば、引き出しにいくらあるべきかが正確にわかります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "machine",
+          "pos": "名詞",
+          "meaningJa": "機械"
+        },
+        {
+          "word": "recorded",
+          "pos": "動詞",
+          "meaningJa": "記録した"
+        },
+        {
+          "word": "sale",
+          "pos": "名詞",
+          "meaningJa": "販売、売上"
+        },
+        {
+          "word": "moment",
+          "pos": "名詞",
+          "meaningJa": "瞬間、その時"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the moment it happened",
+        "ja": "それが起きたその瞬間に"
+      },
+      "explanationJa": "「the moment + 主語 + 動詞」は「〜したその瞬間に」というつながりの表現です。接続詞のように使えます。"
+    },
+    {
+      "id": "sent-cash-register-bell-3",
+      "english": "In 1879, he patented a mechanical cash register with a small dial and a bell.",
+      "japanese": "1879年、彼は小さな文字盤とベルのついた機械式レジの特許を取りました。",
+      "additionalInfoEn": "He called it the \"Incorruptible Cashier,\" inspired by a device that counted a ship's propeller turns.",
+      "additionalInfoJa": "彼はそれを「汚れない会計係」と名付けました。ヒントは、船のプロペラの回転を数える装置でした。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 24,
+      "vocabulary": [
+        {
+          "word": "patented",
+          "pos": "動詞",
+          "meaningJa": "特許を取った"
+        },
+        {
+          "word": "mechanical",
+          "pos": "形容詞",
+          "meaningJa": "機械式の、機械の"
+        },
+        {
+          "word": "dial",
+          "pos": "名詞",
+          "meaningJa": "文字盤、ダイヤル"
+        },
+        {
+          "word": "bell",
+          "pos": "名詞",
+          "meaningJa": "ベル、鐘"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a cash register",
+        "ja": "レジ、金銭登録機"
+      },
+      "explanationJa": "「cash register」は日本語の「レジ」にあたる英語です。cash（現金）と register（登録機）の組み合わせです。"
+    },
+    {
+      "id": "sent-cash-register-bell-4",
+      "english": "Every time the drawer opened, a bell rang so the whole room could hear.",
+      "japanese": "引き出しが開くたびにベルが鳴り、部屋中の誰もが聞こえました。",
+      "additionalInfoEn": "The sound meant the owner could check a sale even from another room.",
+      "additionalInfoJa": "その音のおかげで、店主は別の部屋にいても売上を確認できました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "drawer",
+          "pos": "名詞",
+          "meaningJa": "引き出し"
+        },
+        {
+          "word": "rang",
+          "pos": "動詞",
+          "meaningJa": "鳴った（ringの過去形）"
+        },
+        {
+          "word": "whole",
+          "pos": "形容詞",
+          "meaningJa": "全体の、まるごとの"
+        },
+        {
+          "word": "hear",
+          "pos": "動詞",
+          "meaningJa": "聞こえる、聞く"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Every time the drawer opened",
+        "ja": "引き出しが開くたびに"
+      },
+      "explanationJa": "「every time + 主語 + 動詞」は「〜するたびに」という意味で、会話でもよく使われる形です。"
+    },
+    {
+      "id": "sent-cash-register-bell-5",
+      "english": "Other shop owners soon copied the idea, and cash registers spread across America.",
+      "japanese": "他の店主たちもすぐにこのアイデアをまねし、レジはアメリカ中に広がりました。",
+      "additionalInfoEn": "A few years later, the National Cash Register Company turned the machine into a global business.",
+      "additionalInfoJa": "数年後、ナショナル金銭登録機会社がこの機械を世界的なビジネスへと育てました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "copied",
+          "pos": "動詞",
+          "meaningJa": "まねした、コピーした"
+        },
+        {
+          "word": "idea",
+          "pos": "名詞",
+          "meaningJa": "アイデア、考え"
+        },
+        {
+          "word": "spread",
+          "pos": "動詞",
+          "meaningJa": "広がった"
+        },
+        {
+          "word": "owners",
+          "pos": "名詞",
+          "meaningJa": "所有者たち（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "spread across America",
+        "ja": "アメリカ中に広がった"
+      },
+      "explanationJa": "「spread」は過去形でも形が変わらない動詞です。広がる場所は「across + 場所」で表します。"
+    }
+  ]
+}
