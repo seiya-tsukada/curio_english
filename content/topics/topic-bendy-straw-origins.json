@@ -1,0 +1,177 @@
+{
+  "id": "topic-bendy-straw-origins",
+  "categoryId": "history",
+  "titleEn": "How the Bendy Straw Was Born",
+  "titleJa": "曲がるストローはこうして生まれた",
+  "subtitleJa": "草の茎から紙のストロー、そして曲がるストローが生まれるまで。",
+  "difficulty": "beginner",
+  "estimatedMinutes": 2,
+  "publishedAt": "2026-12-31",
+  "sentences": [
+    {
+      "id": "sent-bendy-straw-origins-1",
+      "english": "Long ago, people drank through thin, hollow stems called straws.",
+      "japanese": "昔の人々は、「ストロー」と呼ばれる細くて中が空洞の草の茎から飲み物を飲んでいました。",
+      "additionalInfoEn": "In the past, people used dried stalks of rye grass as drinking straws.",
+      "additionalInfoJa": "昔は、ライ麦などの草の茎を乾かしたものをストローとして使っていました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "drank",
+          "pos": "動詞",
+          "meaningJa": "飲んだ"
+        },
+        {
+          "word": "hollow",
+          "pos": "形容詞",
+          "meaningJa": "中が空洞の"
+        },
+        {
+          "word": "stems",
+          "pos": "名詞",
+          "meaningJa": "茎（複数形）"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "Long ago",
+        "ja": "昔は"
+      },
+      "explanationJa": "「called 〜」は「〜と呼ばれる」。名詞の後ろに置いて、説明をそえる形です。"
+    },
+    {
+      "id": "sent-bendy-straw-origins-2",
+      "english": "In 1888, an American inventor made the first paper straw.",
+      "japanese": "1888年、アメリカの発明家が最初の紙のストローを作りました。",
+      "additionalInfoEn": "His name was Marvin Stone, and people liked his straws because they had no grassy taste.",
+      "additionalInfoJa": "発明家の名前はマービン・ストーン。草の味がしないところが好まれました。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "inventor",
+          "pos": "名詞",
+          "meaningJa": "発明家"
+        },
+        {
+          "word": "first",
+          "pos": "形容詞",
+          "meaningJa": "最初の"
+        },
+        {
+          "word": "paper",
+          "pos": "名詞",
+          "meaningJa": "紙"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the first paper straw",
+        "ja": "最初の紙のストロー"
+      },
+      "explanationJa": "「the first 〜」は「最初の〜」。歴史の出来事を説明するときによく使う形です。"
+    },
+    {
+      "id": "sent-bendy-straw-origins-3",
+      "english": "He rolled thin strips of paper around a pencil and glued them together.",
+      "japanese": "彼は細く切った紙を鉛筆に巻きつけ、のりで貼り合わせました。",
+      "additionalInfoEn": "Wax was later added to the paper so the straw would not get soft in a drink.",
+      "additionalInfoJa": "後に紙にワックスが塗られ、飲み物でふやけないようになりました。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "rolled",
+          "pos": "動詞",
+          "meaningJa": "巻いた"
+        },
+        {
+          "word": "strips",
+          "pos": "名詞",
+          "meaningJa": "細長い切れ"
+        },
+        {
+          "word": "pencil",
+          "pos": "名詞",
+          "meaningJa": "鉛筆"
+        },
+        {
+          "word": "glued",
+          "pos": "動詞",
+          "meaningJa": "のりで貼った"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "strips of paper",
+        "ja": "細長く切った紙"
+      },
+      "explanationJa": "「roll A around B」で「AをBに巻きつける」。日本語の「巻く」と同じ感覚で使えます。"
+    },
+    {
+      "id": "sent-bendy-straw-origins-4",
+      "english": "Then in 1937, a father noticed his daughter's straw was too short.",
+      "japanese": "そして1937年、一人の父親が、娘のストローが短すぎることに気づきました。",
+      "additionalInfoEn": "His daughter was drinking a milkshake, but her straw could not reach the bottom of the glass.",
+      "additionalInfoJa": "娘はミルクシェイクを飲んでいましたが、ストローがグラスの底まで届きませんでした。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "noticed",
+          "pos": "動詞",
+          "meaningJa": "気づいた"
+        },
+        {
+          "word": "daughter's",
+          "pos": "名詞",
+          "meaningJa": "娘の"
+        },
+        {
+          "word": "short",
+          "pos": "形容詞",
+          "meaningJa": "短い"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "too short",
+        "ja": "短すぎる"
+      },
+      "explanationJa": "「too + 形容詞」は「〜すぎる」。「very」より「困るほど」というニュアンスがあります。"
+    },
+    {
+      "id": "sent-bendy-straw-origins-5",
+      "english": "He pushed a screw inside the straw to bend it, and the bendy straw was born.",
+      "japanese": "彼はストローの中にネジを押し込んで曲げ、曲がるストローが生まれました。",
+      "additionalInfoEn": "Joseph Friedman patented the bendy straw in 1939, and it is still used around the world today.",
+      "additionalInfoJa": "ジョセフ・フリードマンは1939年に曲がるストローの特許を取り、今も世界中で使われています。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "pushed",
+          "pos": "動詞",
+          "meaningJa": "押し込んだ"
+        },
+        {
+          "word": "screw",
+          "pos": "名詞",
+          "meaningJa": "ネジ"
+        },
+        {
+          "word": "bend",
+          "pos": "動詞",
+          "meaningJa": "曲げる"
+        },
+        {
+          "word": "bendy",
+          "pos": "形容詞",
+          "meaningJa": "曲がる、曲げられる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "was born",
+        "ja": "生まれた"
+      },
+      "explanationJa": "「was born」は「生まれた」。人だけでなく、物やアイデアの誕生を言うときにも使えます。"
+    }
+  ]
+}
