@@ -1,0 +1,192 @@
+{
+  "id": "topic-chinese-clock-gift-taboo",
+  "categoryId": "world-culture",
+  "titleEn": "Why Clocks Are a Bad Gift in China",
+  "titleJa": "中国で時計を贈るのが避けられる理由",
+  "subtitleJa": "言葉の響きを大切にする、贈り物のマナー。",
+  "difficulty": "elementary",
+  "estimatedMinutes": 2,
+  "publishedAt": "2027-01-02",
+  "sentences": [
+    {
+      "id": "sent-chinese-clock-gift-taboo-1",
+      "english": "In China, a clock is not a welcome gift for a friend.",
+      "japanese": "中国では、時計は友人への贈り物として喜ばれません。",
+      "additionalInfoEn": "Buying a clock for yourself is completely fine.",
+      "additionalInfoJa": "自分で使うために時計を買うのは、まったく問題ありません。",
+      "difficulty": "beginner",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "China",
+          "pos": "名詞",
+          "meaningJa": "中国"
+        },
+        {
+          "word": "clock",
+          "pos": "名詞",
+          "meaningJa": "時計"
+        },
+        {
+          "word": "welcome",
+          "pos": "形容詞",
+          "meaningJa": "喜ばれる、歓迎される"
+        },
+        {
+          "word": "friend",
+          "pos": "名詞",
+          "meaningJa": "友人"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "a welcome gift",
+        "ja": "喜ばれる贈り物"
+      },
+      "explanationJa": "「welcome」は動詞だけでなく、形容詞として「喜ばれる、歓迎される」という意味でも使えます。"
+    },
+    {
+      "id": "sent-chinese-clock-gift-taboo-2",
+      "english": "The Chinese phrase for \"giving a clock\" sounds like \"attending a funeral.\"",
+      "japanese": "「時計を贈る」という中国語の表現は、「葬式に参列する」と似た響きになります。",
+      "additionalInfoEn": "In Mandarin, the two phrases are pronounced exactly the same way.",
+      "additionalInfoJa": "標準中国語では、この2つの表現はまったく同じ発音になります。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 19,
+      "vocabulary": [
+        {
+          "word": "phrase",
+          "pos": "名詞",
+          "meaningJa": "表現、言い回し"
+        },
+        {
+          "word": "Chinese",
+          "pos": "形容詞",
+          "meaningJa": "中国の"
+        },
+        {
+          "word": "sounds",
+          "pos": "動詞",
+          "meaningJa": "〜のように聞こえる"
+        },
+        {
+          "word": "funeral",
+          "pos": "名詞",
+          "meaningJa": "葬式"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "sound like",
+        "ja": "〜のように聞こえる"
+      },
+      "explanationJa": "「sound like 〜」で「〜のように聞こえる」。like の後には名詞や文が来ます。"
+    },
+    {
+      "id": "sent-chinese-clock-gift-taboo-3",
+      "english": "Because of this, people avoid clocks as gifts for birthdays and weddings.",
+      "japanese": "そのため、誕生日や結婚式の贈り物として時計は避けられます。",
+      "additionalInfoEn": "Some people also avoid giving watches for the same reason.",
+      "additionalInfoJa": "同じ理由で腕時計を贈るのを避ける人もいます。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "people",
+          "pos": "名詞",
+          "meaningJa": "人々"
+        },
+        {
+          "word": "avoid",
+          "pos": "動詞",
+          "meaningJa": "避ける"
+        },
+        {
+          "word": "clocks",
+          "pos": "名詞",
+          "meaningJa": "時計"
+        },
+        {
+          "word": "gifts",
+          "pos": "名詞",
+          "meaningJa": "贈り物"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "because of this",
+        "ja": "このため、そのため"
+      },
+      "explanationJa": "「because of this」は前の文を受けて「そのため」。because of の後には名詞が来ます。"
+    },
+    {
+      "id": "sent-chinese-clock-gift-taboo-4",
+      "english": "The number four is also avoided, because it sounds like the word for death.",
+      "japanese": "数字の4も避けられます。死を意味する言葉と発音が似ているからです。",
+      "additionalInfoEn": "Some buildings in China do not have a fourth floor.",
+      "additionalInfoJa": "中国の一部の建物には、4階がありません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "number",
+          "pos": "名詞",
+          "meaningJa": "数字"
+        },
+        {
+          "word": "four",
+          "pos": "名詞",
+          "meaningJa": "4"
+        },
+        {
+          "word": "sounds",
+          "pos": "動詞",
+          "meaningJa": "聞こえる"
+        },
+        {
+          "word": "death",
+          "pos": "名詞",
+          "meaningJa": "死"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the word for",
+        "ja": "〜を意味する言葉"
+      },
+      "explanationJa": "「the word for 〜」で「〜という意味の言葉」。the number four は「数字の4」です。"
+    },
+    {
+      "id": "sent-chinese-clock-gift-taboo-5",
+      "english": "So in China, choosing a gift often depends on how words sound.",
+      "japanese": "ですから中国では、贈り物を選ぶとき、言葉の響きが基準になることがよくあります。",
+      "additionalInfoEn": "White flowers are often linked to funerals too, so they are not common gifts.",
+      "additionalInfoJa": "白い花も葬式と結びつけられることが多く、贈り物としてはあまり使いません。",
+      "difficulty": "elementary",
+      "estimatedSeconds": 19,
+      "vocabulary": [
+        {
+          "word": "choosing",
+          "pos": "動詞",
+          "meaningJa": "選ぶこと"
+        },
+        {
+          "word": "gift",
+          "pos": "名詞",
+          "meaningJa": "贈り物"
+        },
+        {
+          "word": "often",
+          "pos": "副詞",
+          "meaningJa": "よく、しばしば"
+        },
+        {
+          "word": "depends",
+          "pos": "動詞",
+          "meaningJa": "〜次第である、決まる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "depend on",
+        "ja": "〜によって決まる"
+      },
+      "explanationJa": "「depend on 〜」で「〜によって決まる、〜次第である」。how words sound は「言葉がどう響くか」です。"
+    }
+  ]
+}
