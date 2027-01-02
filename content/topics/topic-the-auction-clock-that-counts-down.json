@@ -1,0 +1,192 @@
+{
+  "id": "topic-the-auction-clock-that-counts-down",
+  "categoryId": "business-economy",
+  "titleEn": "The Auction Clock That Counts Down",
+  "titleJa": "値段が下がる「競りの時計」",
+  "subtitleJa": "高い値段から始まり、買い手がボタンを押した瞬間に売れる花の競り。",
+  "difficulty": "intermediate",
+  "estimatedMinutes": 2,
+  "publishedAt": "2027-01-02",
+  "sentences": [
+    {
+      "id": "sent-the-auction-clock-that-counts-down-1",
+      "english": "In the Netherlands, many flowers are sold at an auction where prices fall instead of rising.",
+      "japanese": "オランダでは、多くの花が、値段が上がるのではなく下がっていく競りで売られています。",
+      "additionalInfoEn": "This method is known as a Dutch auction.",
+      "additionalInfoJa": "この方法は「ダッチ・オークション」として知られています。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "Netherlands",
+          "pos": "名詞",
+          "meaningJa": "オランダ"
+        },
+        {
+          "word": "auction",
+          "pos": "名詞",
+          "meaningJa": "競り、オークション"
+        },
+        {
+          "word": "prices",
+          "pos": "名詞",
+          "meaningJa": "値段"
+        },
+        {
+          "word": "fall",
+          "pos": "動詞",
+          "meaningJa": "下がる、落ちる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "instead of rising",
+        "ja": "上がるのではなく"
+      },
+      "explanationJa": "「instead of + -ing」で「〜する代わりに、〜せずに」を表します。ここでは「上がるのではなく下がる」という対比になっています。"
+    },
+    {
+      "id": "sent-the-auction-clock-that-counts-down-2",
+      "english": "The auction clock starts at a high price and ticks downward.",
+      "japanese": "競りの時計は高い値段から始まり、下へ向かって刻みます。",
+      "additionalInfoEn": "The display usually shows the price per single flower stem.",
+      "additionalInfoJa": "表示には通常、花1本あたりの値段が出ます。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 17,
+      "vocabulary": [
+        {
+          "word": "clock",
+          "pos": "名詞",
+          "meaningJa": "時計"
+        },
+        {
+          "word": "starts",
+          "pos": "動詞",
+          "meaningJa": "始まる"
+        },
+        {
+          "word": "high",
+          "pos": "形容詞",
+          "meaningJa": "高い"
+        },
+        {
+          "word": "downward",
+          "pos": "副詞",
+          "meaningJa": "下へ向かって"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "at a high price",
+        "ja": "高い値段で"
+      },
+      "explanationJa": "「at a high price」は「高い値段で」という意味です。開始点を表す「at」に注目すると覚えやすくなります。"
+    },
+    {
+      "id": "sent-the-auction-clock-that-counts-down-3",
+      "english": "A buyer stops the clock by pressing a button and wins the batch.",
+      "japanese": "買い手はボタンを押して時計を止め、そのひと山を落札します。",
+      "additionalInfoEn": "Because many buyers watch at once, the sale can end instantly.",
+      "additionalInfoJa": "大勢の買い手が同時に見ているので、取引が一瞬で終わることもあります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 19,
+      "vocabulary": [
+        {
+          "word": "buyer",
+          "pos": "名詞",
+          "meaningJa": "買い手"
+        },
+        {
+          "word": "stops",
+          "pos": "動詞",
+          "meaningJa": "止める"
+        },
+        {
+          "word": "pressing",
+          "pos": "動詞",
+          "meaningJa": "押すこと"
+        },
+        {
+          "word": "batch",
+          "pos": "名詞",
+          "meaningJa": "ひと山、まとまり"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "by pressing a button",
+        "ja": "ボタンを押すことによって"
+      },
+      "explanationJa": "「by + -ing」は「〜することによって」という手段を表します。「press a button」で「ボタンを押す」です。"
+    },
+    {
+      "id": "sent-the-auction-clock-that-counts-down-4",
+      "english": "The winner then pays that price for the entire batch of flowers.",
+      "japanese": "勝った買い手は、その時点の値段で花のひと山全体の代金を支払います。",
+      "additionalInfoEn": "Unlike an ordinary auction, nobody waits for higher bids.",
+      "additionalInfoJa": "通常の競りと違い、より高い値段を待つ時間はありません。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 18,
+      "vocabulary": [
+        {
+          "word": "winner",
+          "pos": "名詞",
+          "meaningJa": "勝った人、落札者"
+        },
+        {
+          "word": "pays",
+          "pos": "動詞",
+          "meaningJa": "支払う"
+        },
+        {
+          "word": "entire",
+          "pos": "形容詞",
+          "meaningJa": "全体の"
+        },
+        {
+          "word": "batch",
+          "pos": "名詞",
+          "meaningJa": "ひと山、まとまり"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "the entire batch",
+        "ja": "ひと山全体"
+      },
+      "explanationJa": "「entire」は「全体の、全部の」という意味の形容詞です。「the entire batch」で「ひと山全体」を表します。"
+    },
+    {
+      "id": "sent-the-auction-clock-that-counts-down-5",
+      "english": "This rapid system helps sellers move delicate flowers before they wilt.",
+      "japanese": "この素早い仕組みは、傷みやすい花がしおれる前に売り手がさばくのを助けます。",
+      "additionalInfoEn": "Growers and buyers must act fast because flowers are highly perishable.",
+      "additionalInfoJa": "花はとても傷みやすいので、生産者も買い手も素早く動く必要があります。",
+      "difficulty": "intermediate",
+      "estimatedSeconds": 20,
+      "vocabulary": [
+        {
+          "word": "rapid",
+          "pos": "形容詞",
+          "meaningJa": "素早い"
+        },
+        {
+          "word": "system",
+          "pos": "名詞",
+          "meaningJa": "仕組み、システム"
+        },
+        {
+          "word": "sellers",
+          "pos": "名詞",
+          "meaningJa": "売り手"
+        },
+        {
+          "word": "wilt",
+          "pos": "動詞",
+          "meaningJa": "しおれる"
+        }
+      ],
+      "usefulPhrase": {
+        "en": "before they wilt",
+        "ja": "しおれる前に"
+      },
+      "explanationJa": "「before + 主語 + 動詞」で「〜する前に」という意味です。将来のことを話すときでも、beforeの後は現在形を使います。"
+    }
+  ]
+}
